@@ -1,11 +1,5 @@
 {
   "keys": {
-    "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-the-neon-demon|2026-07-28": "2026-07-27T12:08:21.795485+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-07-29": "2026-07-27T12:08:21.795485+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/helter-skelter|2026-07-29": "2026-07-27T12:08:21.795485+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-els-ulls-sense-rostre|2026-07-30": "2026-07-27T12:08:21.795485+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/simfonies-de-ciutat-projeccions-destiu|2026-07-30": "2026-07-27T12:08:21.795485+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-01": "2026-07-27T12:08:21.795485+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-paris-is-burning|2026-08-04": "2026-08-03T12:10:06.935397+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-05": "2026-08-03T12:10:06.935397+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-la-substancia|2026-08-05": "2026-08-03T12:10:06.935397+00:00",
@@ -331,7 +325,22 @@
     "cccb|https://www.cccb.org/ca/w/activitats/radial-4-underthepulse-jana-jacuka-carles-castano-i-sau-chin-wong|2026-11-28": "2026-11-23T20:41:24.810736+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/installacio-send-me-colors-mechanical-gestures-to-preserve-flowers|2026-11-29": "2026-11-23T20:41:24.810736+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/la-llum|2026-11-29": "2026-11-23T20:41:24.810736+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/masterclass-mes-enlla-de-lobsolescencia-des-duna-reconstruccio-del-color|2026-11-29": "2026-11-23T20:41:24.810736+00:00"
+    "cccb|https://www.cccb.org/ca/w/activitats/masterclass-mes-enlla-de-lobsolescencia-des-duna-reconstruccio-del-color|2026-11-29": "2026-11-23T20:41:24.810736+00:00",
+    "rss:hangar|https://hangar.org/ca/agenda-hangar/geometries-del-buit/|2026-11-30": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/michel-foucault|2026-11-30": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/txernobil-una-cronica-del-futur|2026-11-30": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/el-segle-xviii|2026-12-01": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/visita-a-lexposicio-lera-atomica-per-a-docents|2026-12-01": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/dubai-el-somni-del-segle-xxi|2026-12-02": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/salut-lexic-quotidia-de-filosofia-6|2026-12-02": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/visita-comentada-a-lexposicio-picasso-i-larquitectura-museu-picasso|2026-12-02": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/colum-mccann|2026-12-03": "2026-11-30T21:46:14.444171+00:00",
+    "guia_bcn|https://guia.barcelona.cat/ca/agenda/99400773685|2026-12-03": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/sobreviure-a-la-calor-la-ciutat-i-la-crisi-climatica|2026-12-03": "2026-11-30T21:46:14.444171+00:00",
+    "cidob|https://www.cidob.org/actividades/webinar-puede-india-convertirse-nueva-potencia-inteligencia-artificial|2026-12-03": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/descasada|2026-12-04": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/el-poder-de-compartir-les-nostres-histories|2026-12-04": "2026-11-30T21:46:14.444171+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/poetry-slam-barcelona-134|2026-12-05": "2026-11-30T21:46:14.444171+00:00"
   },
-  "updated_at": "2026-11-23T20:41:24.810995+00:00"
+  "updated_at": "2026-11-30T21:46:14.444390+00:00"
 }
