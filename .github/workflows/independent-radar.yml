@@ -1,0 +1,86 @@
+name: Intelect BCN · Public event feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 7 * * *"
+      timezone: Europe/Madrid
+
+permissions: {}
+concurrency:
+  group: intelect-public-event-feed
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.repository == 'Sotomr/intelect-bcn'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install existing project dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Test organizer parsing and public-output contract
+        run: python -m pytest -q tests/test_independent_radar.py tests/test_public_discovery.py tests/test_refresh_public_feed.py
+      - name: Fetch and validate first-party listings
+        run: python scripts/refresh_public_feed.py --days 45 --output /tmp/current-events.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-public-event-feed
+          path: /tmp/current-events.json
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    if: github.repository == 'Sotomr/intelect-bcn' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    needs: collect
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v5
+        with:
+          name: validated-public-event-feed
+          path: /tmp/validated-public-event-feed
+      - name: Revalidate data-only artifact
+        run: |
+          set -euo pipefail
+          feed=/tmp/validated-public-event-feed/current-events.json
+          test -f "$feed" && test ! -L "$feed"
+          python3 scripts/refresh_public_feed.py --validate "$feed"
+      - name: Update the dedicated public data branch
+        env:
+          GIT_CONFIG_NOSYSTEM: '1'
+        run: |
+          set -euo pipefail
+          branch=intelect-feed
+          feed=/tmp/validated-public-event-feed/current-events.json
+
+          # A new data ref must be orphaned, not a copy of the source tree.
+          branch_head=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [ -n "$branch_head" ]; then
+            git fetch --no-tags origin "refs/heads/$branch"
+            git checkout --detach FETCH_HEAD
+            test "$(git ls-tree --name-only HEAD)" = "current-events.json"
+          else
+            git switch --orphan "$branch"
+          fi
+          install -m 0644 "$feed" current-events.json
+          git add -- current-events.json
+          if git diff --cached --quiet; then
+            echo "Validated feed is unchanged."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Update the validated public Intelect BCN feed'
+          git push origin "HEAD:refs/heads/$branch"

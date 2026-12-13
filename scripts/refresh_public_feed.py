@@ -1,0 +1,440 @@
+"""Build the display-safe public Intelect BCN feed from bounded organizer pages.
+
+No raw HTML, organizer descriptions, private access notes, people details or social
+leads are exported. Source failures are distinct from an authoritative empty feed.
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+from datetime import date, datetime, timedelta, timezone
+from functools import lru_cache
+import hashlib
+import json
+from pathlib import Path
+import re
+import sys
+import unicodedata
+from urllib.error import HTTPError
+from urllib.parse import urlsplit, urlunsplit
+from urllib.request import build_opener, HTTPRedirectHandler, Request
+from zoneinfo import ZoneInfo
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+VERSION = 1
+MADRID = ZoneInfo("Europe/Madrid")
+MAX_DOCUMENT_BYTES = 2_500_000
+CONTEXT = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json'
+CONTENT_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed'
+BRANCH_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/branches/intelect-feed'
+MAX_BYTES = 500_000
+MAX_EVENTS = 300
+MAX_STALE_DAYS = 7
+TIME_RE = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d\Z")
+ISO_RE = re.compile(r"\d{4}-\d{2}-\d{2}\Z")
+FORBIDDEN_PATH = re.compile(r"(?:^|/)(?:login|sign.?in|account|private|admin|user|wp-admin)(?:/|$)", re.I)
+
+# (organizer label, fetch host, allowed crawler path regex, allowed event host/path).
+POLICY = {
+    "ateneu": ("Ateneu Barcelonès", "ateneubcn.cat", r"/programacio/?", "ateneubcn.cat", r"/activitats/[^/]+/?"),
+    "begudes-official": ("Begudes amb Classe", "begudesambclasse.cat", r"/", "ticketing.cat", r"/begudes-amb-classe-begudes-amb-classe/[^/]+/?"),
+    "deep-dive-lectures": ("Deep Dive Lectures", "www.deepdive-lectures.com", r"/", "www.deepdive-lectures.com", r"/prologue-[A-Za-z0-9-]+/?"),
+    "ateneu-enciclopedic": ("Ateneu Enciclopèdic Popular", "ateneuenciclopedicpopular.org", r"/activitats/llista/?", "ateneuenciclopedicpopular.org", r"/activitat/[^/]+/?"),
+    "canodrom": ("Comunitat Canòdrom", "comunitat.canodrom.barcelona", r"/meetings/?", "comunitat.canodrom.barcelona", r"/(?:assemblies|conferences|processes)/[A-Za-z0-9-]+/f/\d+/meetings/\d+/?"),
+    "cafes-ub": ("Cafès Científics UB", "lanitdelarecerca.cat", r"/", "lanitdelarecerca.cat", r"/[A-Za-z0-9-]+/?"),
+    "larc": ("Laboratori de Reflexió Cultural", "larc.cat", r"/es/?", "larc.cat", r"/es/[A-Za-z0-9-]+/?"),
+    "tertulia-atomica": ("CCCB · Tertulia Atómica", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?"),
+    "biap": ("BIAP", "biap.ub.edu", r"/wp-json/tribe/events/v1/events/?", "biap.ub.edu", r"/(?:event|events)/[^/]+/?"),
+    "can-carol": ("Can Carol", "cancarol.cat", r"/events(?:/[A-Za-z0-9-]+)?/?", "cancarol.cat", r"/events/[^/]+/?"),
+}
+EMPTY_CONFIRMS = {"begudes-official", "ateneu-enciclopedic"}
+INFO_FAILURE = {"unavailable", "partial", "scope_miss", "validation_rejected"}
+SOURCES_BY_NAME = {row[0]: k for k, row in POLICY.items()}
+
+
+def iso_day(value):
+    if not isinstance(value, str) or not ISO_RE.fullmatch(value):
+        return None
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        return None
+
+
+def iso_stamp(value):
+    try:
+        d = datetime.fromisoformat(value)
+        return d.astimezone(timezone.utc) if d.tzinfo else None
+    except (ValueError, TypeError):
+        return None
+
+
+def text(value, limit):
+    if not isinstance(value, str):
+        return ""
+    normalized = unicodedata.normalize("NFC", value)
+    if any((unicodedata.category(c) in {"Cf", "Cc"} and c not in "\t\r\n") or c in "<>" for c in normalized):
+        return ""
+    clipped = " ".join(normalized.split())
+    return clipped if len(clipped) <= limit else ""
+
+
+def normal_url(value, *, keep_query=False):
+    if (not isinstance(value, str) or len(value) > 400
+            or "\\" in value or any(c.isspace() or ord(c) < 33 for c in value)):
+        return None
+    try:
+        u = urlsplit(value)
+        if (u.scheme == "https" and u.hostname and not u.username and not u.password
+                and not u.port and u.netloc == u.hostname
+                and not FORBIDDEN_PATH.search(u.path)
+                and not re.search(r"%(?:00|0a|0d|2e|2f|5c)|(?:^|/)\.\.?(?:/|$)", u.path, re.I)):
+            return u if keep_query else u._replace(query="", fragment="")
+    except ValueError:
+        pass
+    return None
+
+
+def event_url(value, sid):
+    u = normal_url(value)
+    if u and sid in POLICY and u.hostname == POLICY[sid][3] and re.fullmatch(POLICY[sid][4], u.path):
+        return urlunsplit(u)
+    return ""
+
+
+def register_url(value, sid):
+    same = event_url(value, sid)
+    if same:
+        return same
+    u = normal_url(value)
+    if (u and sid == "deep-dive-lectures" and u.hostname == "luma.com"
+            and re.fullmatch(r"/[A-Za-z0-9][A-Za-z0-9-]{2,100}/?", u.path)):
+        return urlunsplit(u)
+    return ""
+
+
+def fetch_document(url, *, json_data=False):
+    """Check exact allowlisted endpoints and robots; never follow redirects."""
+    u = normal_url(url, keep_query=True)
+    if not u or not any(
+            u.hostname == row[1] and re.fullmatch(row[2], u.path)
+            for row in POLICY.values()):
+        raise ValueError("outside public feed endpoint allowlist")
+    if not robots_allowed(url):
+        raise ValueError("robots policy prohibits this organizer endpoint")
+    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Accept": "application/json" if json_data else "text/html"})
+    with build_opener(NoRedirect()).open(req, timeout=16) as resp:
+        b = resp.read(MAX_DOCUMENT_BYTES + 1)
+        if len(b) > MAX_DOCUMENT_BYTES:
+            raise ValueError("organizer response exceeds bound")
+        body = b.decode(resp.headers.get_content_charset() or "utf-8", errors="replace")
+    if json_data:
+        return json.loads(body)
+    from bs4 import BeautifulSoup
+    try:
+        from .public_discovery import check_page
+    except ImportError:
+        from public_discovery import check_page
+    doc = BeautifulSoup(body, "html.parser")
+    check_page(doc)
+    return doc
+
+
+@lru_cache(maxsize=32)
+def robots_allowed(url):
+    try:
+        from .public_discovery import allows
+    except ImportError:
+        from public_discovery import allows
+    return allows(url)
+
+
+def stable_id(sid, url, day, hh, title):
+    key = "\x1f".join((sid, url.rstrip("/"), day, hh, title.casefold()))
+    return hashlib.sha256(key.encode()).hexdigest()[:24]
+
+
+def candidate_fields(e, start, end, now):
+    sid = SOURCES_BY_NAME.get(e.get("source"))
+    if not sid or not text(e.get("evidence"), 160):
+        return None
+    title = text(e.get("title"), 200)
+    venue = text(e.get("venue"), 160)
+    day = iso_day(e.get("date"))
+    hh = e.get("time")
+    end_time = e.get("end_time") or ""
+    url = event_url(e.get("url"), sid)
+    if (not all((title, url, day, hh)) or not isinstance(hh, str)
+            or not TIME_RE.fullmatch(hh) or not start <= day <= end
+            or (day == now.date() and hh <= now.strftime("%H:%M"))):
+        return None
+    if not isinstance(end_time, str) or not TIME_RE.fullmatch(end_time) or end_time <= hh:
+        end_time = ""
+    if sid == "deep-dive-lectures" and e.get("door_time") == hh:
+        clock_kind = "doors"
+    else:
+        clock_kind = "starts"
+    # Missing/merely generic location remains blank; don't invent a venue.
+    return {
+        "id": stable_id(sid, url, day.isoformat(), hh, title), "source_id": sid,
+        "organizer": POLICY[sid][0], "title": title, "date": day.isoformat(), "time": hh,
+        "time_kind": clock_kind, "end_time": end_time, "venue": venue, "url": url,
+        "registration_url": register_url(e.get("registration"), sid),
+        "source_status": "current", "verified_at": now.astimezone(timezone.utc).isoformat(),
+    }
+
+
+def clean_records(records, start, end, now):
+    rows = {sid: [] for sid in POLICY}
+    rejected = {sid: 0 for sid in POLICY}
+    seen = set()
+    for e in records[:2000]:
+        if not isinstance(e, dict):
+            continue
+        sid = SOURCES_BY_NAME.get(e.get("source"))
+        if not sid:
+            continue
+        # Out-of-window and already passed listings are expected and not a validator failure.
+        d, hh = iso_day(e.get("date")), e.get("time")
+        if d and (not start <= d <= end or d == now.date() and isinstance(hh, str)
+                  and TIME_RE.fullmatch(hh) and hh <= now.strftime("%H:%M")):
+            continue
+        val = candidate_fields(e, start, end, now)
+        if not val:
+            rejected[sid] += 1
+            continue
+        if val["id"] not in seen:
+            rows[sid].append(val)
+            seen.add(val["id"])
+    return rows, rejected
+
+
+def fuzzy_token(value):
+    return re.sub(r"[^\w]+", " ", "".join(c for c in unicodedata.normalize("NFD", value.casefold())
+                                          if not unicodedata.combining(c))).strip()
+
+
+def dedupe(events):
+    """Prefer current over retained when each dated venue/title actually matches."""
+    unique = {}
+    for e in sorted(events, key=lambda x: (x["source_status"] != "current", not x["registration_url"], x["source_id"])):
+        key = (e["date"], e["time"], fuzzy_token(e["title"]), fuzzy_token(e["venue"])) if e["venue"] else (e["id"],)
+        unique.setdefault(key, e)
+    return sort_events(unique.values())
+
+
+def sort_events(values):
+    return sorted(values, key=lambda e: (e["date"], e["time"], e["source_id"], e["id"]))
+
+
+def active(e, start, end, now):
+    day = iso_day(e.get("date"))
+    return day and start <= day <= end and (
+        day != now.date() or e["time"] > now.strftime("%H:%M"))
+
+
+def update(raw, previous, now, days):
+    local = now.astimezone(MADRID)
+    checked = now.astimezone(timezone.utc).isoformat()
+    start, end = local.date(), local.date() + timedelta(days=days - 1)
+    rows, bad = clean_records(raw["candidates"], start, end, local)
+    prev_sources = {s["id"]: s for s in previous["sources"]} if previous else {}
+    new_sources = {s["id"]: s["status"] for s in raw["sources"] if s["id"] in POLICY}
+    prior_rows = {sid: [] for sid in POLICY}
+    if previous:
+        for e in previous["events"]:
+            prior_rows[e["source_id"]].append(e)
+    events, statuses, successes = [], [], 0
+    for sid, spec in POLICY.items():
+        state = new_sources.get(sid, "unavailable")
+        if state not in {"ok", "partial", "unavailable", "no_dated_candidates"}:
+            state = "unavailable"
+        if bad[sid] and state == "ok":
+            state = "partial" if rows[sid] else "validation_rejected"
+        if state == "no_dated_candidates" and sid not in EMPTY_CONFIRMS:
+            state = "scope_miss"
+        if state == "ok" and not rows[sid]:
+            # A structurally healthy source that returned only past sessions is still
+            # not evidence that all its prior public listings were withdrawn.
+            state = "scope_miss"
+        current = state in {"ok", "no_dated_candidates"}
+        old = prev_sources.get(sid, {})
+        last_success = checked if current else old.get("last_success_at", "")
+        fresh_existing = iso_stamp(last_success)
+        retained = []
+        if not current and fresh_existing and now - fresh_existing <= timedelta(days=MAX_STALE_DAYS):
+            ids = {e["id"] for e in rows[sid]}
+            retained = [{**e, "source_status": "last_known"} for e in prior_rows[sid]
+                        if e["id"] not in ids and active(e, start, end, local)]
+        accepted = rows[sid] if state in {"ok", "partial"} else []
+        if current or accepted:
+            successes += 1
+        events.extend([*accepted, *retained])
+        statuses.append({
+            "id": sid, "organizer": spec[0], "url": "https://" + spec[1],
+            "status": state, "checked_at": checked, "last_success_at": last_success,
+            "retained": len(retained), "count": len(accepted),
+        })
+    # Do not publish a fake empty current guide after a first-run total source outage.
+    if not successes and not previous:
+        raise ValueError("no publishable first-run observations: no feed produced; " +
+                         ", ".join(f"{s['id']}={s['status']}" for s in statuses))
+    feed = {
+        "schema_version": VERSION, "checked_at": checked, "timezone": "Europe/Madrid",
+        "window": {"start": start.isoformat(), "end": end.isoformat()},
+        "status": ("unavailable" if not successes else
+                   "partial" if any(s["status"] in INFO_FAILURE for s in statuses) else "current"),
+        "events": dedupe(events)[:MAX_EVENTS], "sources": statuses,
+    }
+    validate(feed)
+    return feed
+
+
+EVENT_KEYS = {"id", "source_id", "organizer", "title", "date", "time", "time_kind", "end_time", "venue",
+              "url", "registration_url", "source_status", "verified_at"}
+SOURCE_KEYS = {"id", "organizer", "url", "status", "checked_at", "last_success_at", "retained", "count"}
+FEED_KEYS = {"schema_version", "checked_at", "timezone", "window", "status", "events", "sources"}
+
+
+def validate(feed):
+    """Validate the artifact again in the separate publisher, before using write scope."""
+    if not isinstance(feed, dict) or set(feed) != FEED_KEYS or feed["schema_version"] != VERSION:
+        raise ValueError("unknown feed format")
+    if feed["timezone"] != "Europe/Madrid" or feed["status"] not in {"partial", "current", "unavailable"}:
+        raise ValueError("invalid feed timezone/status")
+    checked = iso_stamp(feed["checked_at"])
+    win = feed["window"]
+    if not checked or not isinstance(win, dict) or set(win) != {"start", "end"}:
+        raise ValueError("invalid checked date or window")
+    start, end = iso_day(win["start"]), iso_day(win["end"])
+    if not start or not end or not 1 <= (end-start).days <= 59 or start != checked.astimezone(MADRID).date():
+        raise ValueError("invalid date window")
+    events, sources = feed["events"], feed["sources"]
+    if not isinstance(events, list) or not isinstance(sources, list) or len(events) > MAX_EVENTS or len(sources) != len(POLICY):
+        raise ValueError("feed exceeds schema bounds")
+    seen = set()
+    for s in sources:
+        if not isinstance(s, dict) or set(s) != SOURCE_KEYS or s.get("id") not in POLICY or s["id"] in seen:
+            raise ValueError("invalid source fields")
+        row = POLICY[s["id"]]
+        last_s = iso_stamp(s["last_success_at"])
+        if (s["organizer"] != row[0] or s["url"] != "https://" + row[1] or s["checked_at"] != feed["checked_at"]
+                or (s["last_success_at"] != "" and (not last_s or last_s > checked))
+                or s["status"] not in INFO_FAILURE | {"ok", "no_dated_candidates"}
+                or any(type(s[k]) is not int or s[k] < 0 or s[k] > 2000 for k in ("count", "retained"))):
+            raise ValueError("invalid source values")
+        seen.add(s["id"])
+    seen = set()
+    smap = {s["id"]: s for s in sources}
+    for e in events:
+        if not isinstance(e, dict) or set(e) != EVENT_KEYS or e.get("source_id") not in POLICY:
+            raise ValueError("invalid event fields")
+        sid = e["source_id"]
+        stamp = iso_stamp(e["verified_at"])
+        if (not stamp or not isinstance(e["time"], str) or not TIME_RE.fullmatch(e["time"])
+                or (e["end_time"] != "" and (not isinstance(e["end_time"], str) or not TIME_RE.fullmatch(e["end_time"]) or e["end_time"] <= e["time"]))
+                or not active(e, start, end, checked.astimezone(MADRID))
+                or e["organizer"] != POLICY[sid][0] or not text(e["title"], 200)
+                or e["title"] != text(e["title"], 200) or e["venue"] != text(e["venue"], 160)
+                or e["url"] != event_url(e["url"], sid)
+                or not e["url"] or e["registration_url"] != register_url(e["registration_url"], sid)
+                or e["time_kind"] not in {"starts", "doors"}
+                or e["source_status"] not in {"current", "last_known"}
+                or (e["source_status"] == "current" and (
+                    stamp != checked or smap[sid]["status"] not in {"ok", "partial"}))
+                or (e["source_status"] == "last_known" and (
+                    stamp > checked or checked - stamp > timedelta(days=MAX_STALE_DAYS)
+                    or smap[sid]["status"] not in INFO_FAILURE))
+                or e["id"] != stable_id(sid, e["url"], e["date"], e["time"], e["title"])
+                or e["id"] in seen):
+            raise ValueError("invalid, stale, or untrusted event values")
+        seen.add(e["id"])
+    return feed
+
+
+def previous_response(url, max_bytes):
+    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Cache-Control": "no-cache"})
+    with build_opener(NoRedirect()).open(req, timeout=12) as res:
+        return res.read(max_bytes + 1)
+
+
+def previous_remote():
+    try:
+        return load_feed_bytes(previous_response(CONTEXT, MAX_BYTES))
+    except OSError:
+        # A CDN 404 can persist briefly after a valid branch publish. Fall back
+        # to GitHub's independent public API instead of treating 404 as no prior.
+        pass
+    try:
+        response = previous_response(CONTENT_API, MAX_BYTES * 2)
+    except HTTPError as err:
+        if err.code != 404:
+            raise
+        # Only a missing branch (not a missing file on an existing branch)
+        # qualifies as first run. Other transport failures stop publication.
+        try:
+            previous_response(BRANCH_API, 64_000)
+        except HTTPError as branch_error:
+            if branch_error.code == 404:
+                return None
+            raise
+        raise ValueError("existing feed branch has no readable prior feed")
+    if len(response) > MAX_BYTES * 2:
+        raise ValueError("prior feed API response exceeds bound")
+    obj = json.loads(response)
+    if (not isinstance(obj, dict) or obj.get("path") != "current-events.json"
+            or obj.get("encoding") != "base64" or not isinstance(obj.get("content"), str)):
+        raise ValueError("invalid prior feed API response")
+    return load_feed_bytes(base64.b64decode("".join(obj["content"].split()), validate=True))
+
+
+def load_feed_bytes(blob):
+    if len(blob) > MAX_BYTES:
+        raise ValueError("feed exceeds output size bound")
+    return validate(json.loads(blob))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--previous", type=Path, help="Local previous valid feed for a fixture/developer run")
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--validate", type=Path, help="Validate the feed only, no network")
+    parser.add_argument("--days", type=int, default=45)
+    args = parser.parse_args()
+    if args.validate:
+        out = load_feed_bytes(args.validate.read_bytes())
+        print(f"Valid feed: {len(out['events'])} events, {len(out['sources'])} sources, {out['status']}")
+        return
+    if not args.output or not 2 <= args.days <= 60:
+        parser.error("--output required and --days between 2 and 60")
+    now = datetime.now(timezone.utc)
+    today = now.astimezone(MADRID).date()
+    previous = load_feed_bytes(args.previous.read_bytes()) if args.previous else previous_remote()
+    if previous and iso_stamp(previous["checked_at"]) > now:
+        raise ValueError("previous public feed is newer than current run")
+    try:
+        from . import independent_radar as radar
+    except ImportError:
+        import independent_radar as radar
+    radar.read = fetch_document
+    raw = radar.collect(today, today + timedelta(days=args.days - 1))
+    feed = update(raw, previous, now, args.days)
+    body = (json.dumps(feed, indent=2, ensure_ascii=False) + "\n").encode()
+    load_feed_bytes(body)
+    args.output.write_bytes(body)
+    print(f"Prepared {len(feed['events'])} validated events across {len(feed['sources'])} sources; {feed['status']}.")
+    for s in feed["sources"]:
+        print(f"{s['id']}: {s['status']} {s['count']} current, {s['retained']} retained")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, ValueError) as err:
+        print(f"Feed not produced: {err}", file=sys.stderr)
+        raise SystemExit(1)
