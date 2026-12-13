@@ -1,0 +1,102 @@
+from datetime import datetime, timedelta, timezone
+from unittest.mock import patch
+import pytest
+
+from scripts import refresh_public_feed as f
+
+NOW = datetime(2026, 12, 13, 9, tzinfo=timezone.utc)
+BASE = {"source":"Ateneu Barcelonès", "title":"Tertúlia de filosofia", "url":"https://ateneubcn.cat/activitats/test-debat/",
+        "date":"2026-12-15","time":"19:00","end_time":"20:30","venue":"Ateneu",
+        "summary":"should never leave scanner", "evidence":"organizer structured calendar"}
+NEXT = {"source":"Deep Dive Lectures", "title":"Philosophy in a bar", "url":"https://www.deepdive-lectures.com/prologue-test",
+        "registration":"https://luma.com/test-lecture?utm=tracking", "date":"2026-12-16","time":"18:00",
+        "door_time":"18:00","venue":"","evidence":"official structured event"}
+
+
+def scan(rows=(), **kw):
+    return {"candidates":list(rows), "sources":[{"id":s,"status":status} for s,status in kw.items()]}
+
+
+def test_public_feed_first_good_and_sanitized():
+    out = f.update(scan([BASE, NEXT], ateneu="ok", **{"deep-dive-lectures":"ok"}), None, NOW, 45)
+    assert out["status"] == "partial"
+    assert out["window"] == {"start":"2026-12-13","end":"2027-01-26"}
+    assert len(out["events"]) == 2
+    assert "summary" not in out["events"][0]
+    assert out["events"][1]["time_kind"] == "doors"
+    assert out["events"][1]["venue"] == ""
+    assert out["events"][1]["registration_url"] == "https://luma.com/test-lecture"
+    assert f.validate(out) is out
+
+
+def test_upstream_outage_holds_per_source_not_fake_current():
+    out = f.update(scan([BASE], ateneu="ok"), None, NOW, 45)
+    second = f.update(scan([NEXT], ateneu="unavailable", **{"deep-dive-lectures":"ok"}), out, NOW + timedelta(days=1), 45)
+    by_id = {x["source_id"]: x for x in second["events"]}
+    assert by_id["ateneu"]["source_status"] == "last_known"
+    assert by_id["deep-dive-lectures"]["source_status"] == "current"
+    assert next(x for x in second["sources"] if x["id"]=="ateneu")["retained"] == 1
+
+
+def test_non_authoritative_empty_retains_and_flags_scope_miss():
+    out = f.update(scan([BASE], ateneu="ok"), None, NOW, 45)
+    second = f.update(scan(ateneu="no_dated_candidates"), out, NOW + timedelta(hours=5), 45)
+    assert second["status"] == "unavailable"
+    assert second["events"][0]["source_status"] == "last_known"
+    assert next(x for x in second["sources"] if x["id"]=="ateneu")["status"] == "scope_miss"
+
+
+def test_repeated_outages_never_extend_ttl_or_retain_ended_listings():
+    later = {**BASE, "date":"2026-12-23"}
+    out = f.update(scan([BASE, later], ateneu="ok"), None, NOW, 45)
+    retained = f.update(scan(ateneu="unavailable"), out, NOW + timedelta(days=4), 45)
+    assert [x["date"] for x in retained["events"]] == ["2026-12-23"]
+    expired = f.update(scan(ateneu="unavailable"), retained, NOW + timedelta(days=8), 45)
+    assert expired["events"] == []
+    assert expired["status"] == "unavailable"
+
+
+def test_no_false_success_after_first_total_outage():
+    with pytest.raises(ValueError,match="no publishable first-run"):
+        f.update(scan(ateneu="unavailable"), None, NOW, 45)
+
+
+def test_dedupe_same_inputs_venue_and_date_when_safely_comparable():
+    comparable = {**NEXT, **{x:BASE[x] for x in ("title","date","time","venue")}}
+    out = f.update(scan([BASE,BASE,comparable], ateneu="ok", **{"deep-dive-lectures":"ok"}), None,NOW,45)
+    assert len(out["events"]) == 1
+    assert out["events"][0]["source_id"] == "deep-dive-lectures"
+    separate = f.update(scan([BASE,{**comparable,"venue":""}], ateneu="ok", **{"deep-dive-lectures":"ok"}), None,NOW,45)
+    assert len(separate["events"]) == 2
+
+
+@pytest.mark.parametrize("attack", ["http://ateneubcn.cat/activitats/a/", "https://ateneubcn.cat.evil/activitats/a",
+  "https://a@ateneubcn.cat/activitats/a", "https://ateneubcn.cat/activitats/x%2fother", "https://ateneubcn.cat/login"])
+def test_untrusted_event_urls_are_rejected(attack):
+    assert f.event_url(attack,"ateneu") == ""
+
+
+def test_publisher_rechecks_strict_keys_and_output_paths():
+    out = f.update(scan([BASE], ateneu="ok"), None,NOW,45)
+    out["events"][0]["title"] = "<disallowed-tag>"
+    with pytest.raises(ValueError,match="untrusted"):
+        f.validate(out)
+    out = f.update(scan([BASE], ateneu="ok"), None,NOW,45)
+    out["events"][0]["private_member"] = "DONT-PUBLISH"
+    with pytest.raises(ValueError,match="event fields"):
+        f.validate(out)
+
+
+def test_non_allowlisted_fetch_never_checks_robots_or_http():
+    with patch.object(f,"robots_allowed") as robots, patch.object(f,"build_opener") as client:
+        with pytest.raises(ValueError,match="allowlist"):
+            f.fetch_document("https://ateneubcn.cat/private/stuff")
+    robots.assert_not_called()
+    client.assert_not_called()
+
+
+def test_robots_deny_never_fetches_page():
+    with patch.object(f,"robots_allowed",return_value=False), patch.object(f,"build_opener") as client:
+        with pytest.raises(ValueError,match="robots policy"):
+            f.fetch_document("https://ateneubcn.cat/programacio/")
+    client.assert_not_called()
