@@ -1,22 +1,19 @@
-# Intelect BCN: agenda i cercles
+# Intelect BCN: calendari, mapa i radar
 
-Primera edició editorial, contrastada el 13/12/2026. La carpeta `web/` funciona amb un servidor estàtic (`python -m http.server --directory web`). El mapa utilitza Leaflet 1.9.4 i OpenStreetMap; les adreces i la llista de seus continuen disponibles si no carreguen els mosaics. No necessita secrets ni cap model d'IA.
+## Experiència
 
-**Criteri:** text primari, treball d'investigació o pregunta ben delimitada; moderació o ponents identificats; format de participació explícit. Una xerrada i una tertúlia no són intercanviables. Es distingeix activitat amb data publicada d'un cercle que val la pena seguir però que encara no té nova data confirmada. La confirmació d'una activitat no garanteix plaça.
+`web/` conté l'agenda mòbil privada publicada separadament a Sites. Mostra set dies a partir d'avui i permet canviar de setmana o obrir totes les dates anunciades. Els filtres distingeixen disciplines, lectura, diàleg i xerrada. Les fitxes separen l'enfocament, la preparació i el tipus de participació quan són coneguts. El mapa no crea marcadors per a llocs pendents de confirmar. La icona i el manifest permeten afegir-la a la pantalla d'inici sense App Store; no hi ha còpia persistent automàtica de dades privades per al mode fora de línia.
 
-## Fonts que val la pena integrar
+Llista local: `python -m http.server --directory web`. El mapa utilitza Leaflet 1.9.4 i OpenStreetMap. Les adreces i el mapa extern continuen disponibles si no carreguen els mosaics.
 
-| Font canònica | Descoberta | Política d'entrada |
-| --- | --- | --- |
-| [Ateneu: agenda](https://ateneubcn.cat/programacio/) i [tertúlies](https://ateneubcn.cat/comunitat/tertulies/) | [Cafè Continental a xarxes](https://linktr.ee/cafecontinental) | Data i accés a la fitxa de la sessió; distingir soci/no soci i lectura prèvia. |
-| [CCCB](https://www.cccb.org/ca/calendari) i [Tertúlia Atòmica](https://www.cccb.org/es/w/actividades/tertulia-atomica) | Cicles i grups | Desglossar cada sessió d'un cicle; no duplicar la fitxa mare i la sessió. |
-| [Biblioteques de Barcelona](https://agenda500.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real_99400792959.html) | Agenda municipal | Prioritzar el cicle i ponent; validar adreça, hora, idioma i inscripció. |
-| [Socrates Café](https://www.meetup.com/es-es/socrates-cafe-barcelona/) i [Paso Ligero](https://www.meetup.com/paso-ligero-una-escuela-de-literatura-y-edicion/) | Meetup públic de l'organitzador | Importar la fitxa concreta, no inferir disponibilitat o idioma. |
-| [Growth Lab](https://growth-lab.live/), [BIAP](https://biap.ub.edu/calendar/) i [AI Socratic](https://aisocratic.org/events) | Luma, Instagram públic de l'organitzador i agendes de recerca | Xarxes com a radar; data i accés en fitxa pública. No s'incorporen noms de participants ni informació de grups privats. |
-| [Ateneu Enciclopèdic Popular](https://ateneuenciclopedicpopular.org/activitats/etiqueta/filosofia/llista/) | Web de l'entitat | No confondre amb l'Ateneu Barcelonès. No inventar una següent sessió. |
+## Criteri i fonts
 
-## Separació del bot i de la web
+La pestanya Círculos y fuentes conté 24 organitzadors i agendes amb enllaços públics. Alguns són comunitats on es pot tornar, no fonts de cites immediates. Exemplars: Begudes amb Classe i Deep Dive (recerca o humanitats al bar), Cafè Continental i Nits de Pàgines (programació explícita per a 18–30), Cronopios i Can Carol (debat participatiu), Altaïr/UB (ciència i ciutat), Canòdrom (tecnologia cívica), LARC (art), CIDOB (geopolítica), Casa Orlandai (economia i lectura) i La Model (història i memòria). Xarxes públiques serveixen per descobrir, no per inventar hora, sala o places. No s'obtenen perfils de participants ni contingut de grups privats.
 
-El workflow existent envia un digest setmanal a Telegram i actualitza `data/latest_snapshot.json`. La web és una edició manual inicial i no activa enviaments. El pas següent és una sortida diària **sense enviar Telegram** a partir de fonts verificades, i el digest setmanal des del mateix conjunt de dades. El web ha de mostrar l'hora de verificació real, retenir l'última edició vàlida si falla una font i no confondre dates encara no publicades amb absència d'activitats.
+## Extracció molt abans de publicar
 
-Model proposat: id de sessió i del cercle, URL original, inici i fi en Europe/Madrid, barri i seu normalitzats, idioma, preu, accés i preparació publicada, tipus de participació, evidència i data de verificació. Preferir la URL de l'organitzador, donar de baixa dates cancel·lades, mantenir el text editorial i els camps verificats separats. Cap canvi a `main` ni a Telegram en aquesta proposta.
+`python scripts/independent_radar.py --days 50 --output /tmp/intelect-radar.json` consulta les fonts compatibles i desa candidats i salut de cada font. No necessita secrets ni utilitza models. `python -m pytest -q tests/test_independent_radar.py` prova les dates locals, els canvis d'any i hora, les cancel·lacions i els estats de font.
+
+El radar consulta Ateneu, Can Carol, Cafès Científics UB, LARC, Canòdrom, CCCB Tertúlia Atòmica, BIAP i Ateneu Enciclopèdic Popular. Els estats `no_dated_candidates`, `unavailable` i `manual_watch` no signifiquen el mateix. Un lloc amb error no equival a cap activitat. Les xarxes i calendaris no verificats es mantenen com a fonts manuals, sense saltar controls d'accés. Els candidats no són una promesa de plaça i no apareixen automàticament a la guia fins que s'hagin contrastat.
+
+El workflow en aquesta branca prepara un artifact diari quan s'integri a la branca per defecte. No escriu a `main`, no publica la web, no envia avisos i no canvia el workflow existent de Telegram. Primera ampliació editorial: revisada 13/12/2026.
