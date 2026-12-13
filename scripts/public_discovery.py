@@ -9,7 +9,8 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, asdict
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+import unicodedata
 import json
 from pathlib import Path
 import re
@@ -208,11 +209,64 @@ def check_page(doc):
         raise Restricted("public page delivered an access challenge")
 
 
-def read_seed(seed):
+ACCESS_MODES = {
+    "invitation_after_review", "application_review", "members_only",
+    "paid_membership", "eligibility_review", "registration_only",
+}
+ACCESS_SCOPES = {"community", "cohort", "event"}
+ACCESS_STATUSES = {"route_published", "edition_closed", "no_active_call_verified", "availability_unknown"}
+ACCESS_LANES = {"founders", "policy", "public_thought", "civic_tech"}
+
+
+def normalize_access(seed):
+    a = seed.get("access")
+    if a is None:
+        return None
+    if not isinstance(a, dict) or a.get("mode") not in ACCESS_MODES or a.get("scope") not in ACCESS_SCOPES \
+            or a.get("status") not in ACCESS_STATUSES or a.get("lane") not in ACCESS_LANES:
+        raise ValueError("invalid scope, mode, status or lane for access evidence")
+    if not norm_secure("", a.get("evidence_url")) or a["evidence_url"] != seed["url"]:
+        raise ValueError("access evidence must be the exact public seed URL")
+    terms = a.get("rule_markers")
+    if not isinstance(terms, list) or not 1 <= len(terms) <= 6 or not all(isinstance(s, str) and 5 <= len(s) <= 100 for s in terms):
+        raise ValueError("missing bounded access-rule evidence markers")
+    try:
+        date.fromisoformat(a["checked_on"])
+        if a.get("deadline"):
+            date.fromisoformat(a["deadline"])
+    except (ValueError, KeyError) as err:
+        raise ValueError("invalid dated access evidence") from err
+    return {k: v for k, v in a.items() if k != "rule_markers"}
+
+
+def fold_text(text):
+    return " ".join("".join(c for c in unicodedata.normalize("NFKD", text.casefold())
+                           if not unicodedata.combining(c)).split())
+
+
+def access_result(seed, doc):
+    """Match curated evidence in organizer content; no rule inference or reusing it for an event."""
+    a = normalize_access(seed)
+    if a is None:
+        return None
+    for node in doc.select("script, style, form, nav, footer, [aria-hidden=true]"):
+        node.extract()
+    body = fold_text(doc.get_text(" ", strip=True))
+    present = all(fold_text(term) in body for term in seed["access"]["rule_markers"])
+    return {**a, "verification_state": "published_rule_seen" if present else "published_rule_not_reconfirmed",
+            "availability_verified": False}
+
+
+def fetch_seed(seed):
     if not allows(seed["url"]):
         raise Restricted("robots.txt disallows this page")
     s = BeautifulSoup(get(seed["url"]), "html.parser")
     check_page(s)
+    return s
+
+
+def read_seed(seed, doc=None):
+    s = fetch_seed(seed) if doc is None else doc
     results = {}
     canonical_seed = clean_link(seed["url"], seed["url"])
     for href, evidence, is_event in html_links(s, seed):
@@ -230,7 +284,7 @@ def read_seed(seed):
 
 
 def collect(registry):
-    approved = {"html_crosslinks", "telegram_public"}
+    approved = {"html_crosslinks", "telegram_public", "access_evidence"}
     seeds = [s for s in registry["sources"] if s["adapter"] in approved]
     seen = set()
     for s in registry["sources"]:
@@ -241,18 +295,33 @@ def collect(registry):
             )
         ) or (s["adapter"] in approved and u.hostname.removeprefix("www.") in {"instagram.com", "whatsapp.com", "tiktok.com", "facebook.com"}):
             raise ValueError("unsafe or duplicate discovery seed")
+        if s.get("access") is not None:
+            normalize_access(s)
         seen.add(s["id"])
 
     def run(seed):
         source = {"id": seed["id"], "name": seed["name"], "url": seed["url"],
                   "provenance": seed["provenance"], "adapter": seed["adapter"]}
+        a = normalize_access(seed)
+
+        def unavailable_access():
+            return {"access": {**a, "verification_state": "public_source_not_rechecked",
+                               "availability_verified": False}} if a else {}
+
         try:
+            if a:
+                doc = fetch_seed(seed)
+                rows = read_seed(seed, doc)
+                rule = access_result(seed, doc)
+                source = {**source, "access": rule}
+                state = "ok" if rows or rule["verification_state"] == "published_rule_seen" else "no_scoped_links"
+                return rows, {**source, "state": state, "count": len(rows)}
             rows = read_seed(seed)
             return rows, {**source, "state": "ok" if rows else "no_scoped_links", "count": len(rows)}
         except Restricted as err:
-            return [], {**source, "state": "restricted", "count": 0, "reason": str(err)}
+            return [], {**source, **unavailable_access(), "state": "restricted", "count": 0, "reason": str(err)}
         except (OSError, ValueError, UnicodeError) as err:
-            return [], {**source, "state": "unavailable", "count": 0, "reason": str(err)[:160]}
+            return [], {**source, **unavailable_access(), "state": "unavailable", "count": 0, "reason": str(err)[:160]}
 
     links, sources = {}, []
     with ThreadPoolExecutor(max_workers=4) as executor:
@@ -266,15 +335,21 @@ def collect(registry):
     sources += [{**s, "state": "manual_watch", "count": 0} for s in registry["sources"] if s["adapter"] not in approved]
     return {"checked_at": datetime.now(timezone.utc).isoformat(),
             "policy": "No date, ticket, organizer endorsement, venue, or availability verified by link discovery.",
-            "sources": sources, "leads": sorted(links.values(), key=lambda l: l["url"])}
+            "sources": sources, "leads": sorted(links.values(), key=lambda l: l["url"]),
+            "access_rules": [{"seed_id": s["id"], "name": s["name"], **s["access"]}
+                             for s in sources if s.get("access")]}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--registry", type=Path, default=DEFAULT)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--selective", action="store_true", help="Only check the selective/public-thought access lane")
     args = parser.parse_args()
-    result = collect(json.loads(args.registry.read_text(encoding="utf-8")))
+    registry = json.loads(args.registry.read_text(encoding="utf-8"))
+    if args.selective:
+        registry = {"sources": [s for s in registry["sources"] if s.get("access")]}
+    result = collect(registry)
     out = json.dumps(result, indent=2, ensure_ascii=False) + "\n"
     if args.output:
         args.output.write_text(out, encoding="utf-8")

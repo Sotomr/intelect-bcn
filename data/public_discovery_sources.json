@@ -90,6 +90,209 @@
       "url": "https://ateneubcn.cat/tertulies/cafe-continental/",
       "adapter": "html_crosslinks",
       "provenance": "First-party organizer listing hosted by Ateneu; separate from Linktree."
+    },
+    {
+      "id": "2day-founders",
+      "name": "2Day Founders",
+      "url": "https://2dayfounders.org/faq/",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "founders",
+        "scope": "community",
+        "mode": "invitation_after_review",
+        "status": "route_published",
+        "evidence_url": "https://2dayfounders.org/faq/",
+        "checked_on": "2026-12-13",
+        "note": "Founders/CTOs at Seed-stage or later and qualifying investors; earlier exceptions may apply. Private dinners are not public events.",
+        "rule_markers": [
+          "invite-only",
+          "seed-stage",
+          "review it"
+        ]
+      }
+    },
+    {
+      "id": "norrsken-barcelona",
+      "name": "Norrsken Club Barcelona",
+      "url": "https://www.norrsken.org/houses/barcelona",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "founders",
+        "scope": "community",
+        "mode": "application_review",
+        "status": "route_published",
+        "evidence_url": "https://www.norrsken.org/houses/barcelona",
+        "checked_on": "2026-12-13",
+        "note": "Membership team reviews applications weekly; social-club membership carries a 12-month minimum. Separate from public events.",
+        "rule_markers": [
+          "review applications each week",
+          "12-month minimum commitment"
+        ]
+      }
+    },
+    {
+      "id": "karisma-selekt",
+      "name": "Karisma Selekt",
+      "url": "https://www.karisma.club/",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "founders",
+        "scope": "community",
+        "mode": "eligibility_review",
+        "status": "route_published",
+        "evidence_url": "https://www.karisma.club/",
+        "checked_on": "2026-12-13",
+        "note": "Established founders; the organizer publishes revenue/funding/previous-exit alternatives and an interview process.",
+        "rule_markers": [
+          "candidate requirements",
+          "personally interviewed"
+        ]
+      }
+    },
+    {
+      "id": "founders-coffee-3",
+      "name": "Founders & Coffee #3 (past edition)",
+      "url": "https://luma.com/g22g6f0f",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "founders",
+        "scope": "event",
+        "mode": "application_review",
+        "status": "edition_closed",
+        "evidence_url": "https://luma.com/g22g6f0f",
+        "checked_on": "2026-12-13",
+        "note": "Published October edition reviewed every request and welcomed prospective founders. This says nothing about whether the next edition is open.",
+        "rule_markers": [
+          "past event",
+          "approval required",
+          "every application is reviewed"
+        ]
+      }
+    },
+    {
+      "id": "start-sprint",
+      "name": "START Barcelona Sprint",
+      "url": "https://startbarcelona.com/",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "founders",
+        "scope": "cohort",
+        "mode": "application_review",
+        "status": "edition_closed",
+        "evidence_url": "https://startbarcelona.com/",
+        "checked_on": "2026-12-13",
+        "note": "Students and young builders apply for the Sprint; the published November cohort had interviews and is closed.",
+        "rule_markers": [
+          "applications for this edition are closed",
+          "interviews"
+        ],
+        "deadline": "2026-11-06"
+      }
+    },
+    {
+      "id": "tocqueville-members",
+      "name": "Club Tocqueville membership",
+      "url": "https://clubtocqueville.com/socios",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "public_thought",
+        "scope": "community",
+        "mode": "paid_membership",
+        "status": "route_published",
+        "evidence_url": "https://clubtocqueville.com/socios",
+        "checked_on": "2026-12-13",
+        "note": "Paid membership is offered, including dinners and discussion; payment is not evidence of selective admission.",
+        "rule_markers": [
+          "encuentros y cenas",
+          "cuota anual"
+        ]
+      }
+    },
+    {
+      "id": "tocqueville-seminar",
+      "name": "IX Seminario Tocqueville 2026–27",
+      "url": "https://www.fundaciontatiana.com/formacion/ix-seminario-tocqueville-curso-2026-2027/",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "public_thought",
+        "scope": "event",
+        "mode": "registration_only",
+        "status": "availability_unknown",
+        "evidence_url": "https://www.fundaciontatiana.com/formacion/ix-seminario-tocqueville-curso-2026-2027/",
+        "checked_on": "2026-12-13",
+        "note": "Public seminar in political thought with an organizer registration contact; do not extend private club access rules to the seminar.",
+        "rule_markers": [
+          "inscripción",
+          "facultad de derecho"
+        ]
+      }
+    },
+    {
+      "id": "cidob-talent",
+      "name": "CIDOB Programa Talent Global, sixth edition",
+      "url": "https://www.cidob.org/noticias/sexta-edicion-del-programa-talent-global-cidob-fundacion-banco-sabadell-apuesta-por",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "policy",
+        "scope": "cohort",
+        "mode": "eligibility_review",
+        "status": "edition_closed",
+        "evidence_url": "https://www.cidob.org/noticias/sexta-edicion-del-programa-talent-global-cidob-fundacion-banco-sabadell-apuesta-por",
+        "checked_on": "2026-12-13",
+        "note": "2026 paid research stays for junior researchers under the specific call rules; this edition’s deadline has passed.",
+        "rule_markers": [
+          "15 de junio de 2026",
+          "jóvenes investigadores"
+        ],
+        "deadline": "2026-06-15"
+      }
+    },
+    {
+      "id": "thinktanker-school",
+      "name": "School for Thinktankers 2027",
+      "url": "https://onthinktanks.org/initiative/school/school-for-thinktankers/",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "policy",
+        "scope": "cohort",
+        "mode": "application_review",
+        "status": "availability_unknown",
+        "evidence_url": "https://onthinktanks.org/initiative/school/school-for-thinktankers/",
+        "checked_on": "2026-12-13",
+        "note": "Barcelona professional program for mid- to senior-level evidence and policy practitioners. The organizer advertises a published application route and fee; do not infer seats or deadline.",
+        "rule_markers": [
+          "mid- to senior-level professionals",
+          "application acceptance process"
+        ]
+      }
+    },
+    {
+      "id": "aspen-alumni",
+      "name": "Aspen Alumni Barcelona encounter",
+      "url": "https://aspeninstitute.es/diaryevents/encuentro-aspen-alumni/",
+      "adapter": "access_evidence",
+      "provenance": "Public primary organizer or program partner admission criteria; no member/private content.",
+      "access": {
+        "lane": "public_thought",
+        "scope": "event",
+        "mode": "members_only",
+        "status": "availability_unknown",
+        "evidence_url": "https://aspeninstitute.es/diaryevents/encuentro-aspen-alumni/",
+        "checked_on": "2026-12-13",
+        "note": "Organizer specifies Aspen alumni, not walk-in access. Use official agenda for any date or eligibility checks.",
+        "rule_markers": [
+          "para aspen alumni en barcelona"
+        ]
+      }
     }
   ]
 }

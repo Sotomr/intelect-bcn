@@ -72,3 +72,57 @@ def test_vetted_telegram_excludes_non_post_links():
     with patch.object(pub, "allows", return_value=True), patch.object(pub, "get", return_value=html):
         result = pub.collect({"sources": [seed]})
     assert {x["url"] for x in result["leads"]} == {"https://luma.com/talk123", "https://t.me/s/ExampleClub/22"}
+
+
+def selective_seed(scope="cohort"):
+    s = mk("selective")
+    s["adapter"] = "access_evidence"
+    s["access"] = {"lane": "founders", "scope": scope, "mode": "application_review",
+                   "status": "edition_closed", "evidence_url": s["url"],
+                   "checked_on": "2026-12-13", "deadline": "2026-11-06",
+                   "rule_markers": ["this edition is closed", "interviews"], "note": "prior cohort"}
+    return s
+
+
+def test_selective_rule_distinguishes_closed_from_generic_application_link():
+    s = selective_seed()
+    html = '''<a href="https://luma.com/another-event">Get tickets</a>
+      <main>The application for this edition is closed. Interviews were held in November.</main>'''
+    with patch.object(pub, "allows", return_value=True), patch.object(pub, "get", return_value=html):
+        result = pub.collect({"sources": [s]})
+    [rule] = result["access_rules"]
+    assert rule["scope"] == "cohort"
+    assert rule["status"] == "edition_closed"
+    assert rule["verification_state"] == "published_rule_seen"
+    assert rule["availability_verified"] is False
+    [lead] = result["leads"]
+    assert lead["state"] == "lead_only"
+    assert "mode" not in lead
+    assert "access" not in lead
+
+
+def test_selective_missing_markers_does_not_confirm_status():
+    with patch.object(pub, "allows", return_value=True), patch.object(pub, "get", return_value="<main>Apply now</main><footer>This edition is closed. Interviews</footer>"):
+        result = pub.collect({"sources": [selective_seed()]})
+    assert result["access_rules"][0]["verification_state"] == "published_rule_not_reconfirmed"
+    assert result["access_rules"][0]["availability_verified"] is False
+
+
+def test_selective_source_blocked_keeps_evidence_but_never_confirmed():
+    with patch.object(pub, "allows", return_value=False), patch.object(pub, "get") as get:
+        result = pub.collect({"sources": [selective_seed()]})
+    get.assert_not_called()
+    assert result["sources"][0]["state"] == "restricted"
+    assert result["access_rules"][0]["verification_state"] == "public_source_not_rechecked"
+    assert result["access_rules"][0]["availability_verified"] is False
+
+
+def test_selective_rejects_unscoped_secondary_evidence():
+    s = selective_seed()
+    s["access"]["evidence_url"] = "https://another.example.com/"
+    try:
+        pub.collect({"sources": [s]})
+    except ValueError as exc:
+        assert "exact public seed URL" in str(exc)
+    else:
+        raise AssertionError("secondary unscoped evidence must not enter access lane")
