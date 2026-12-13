@@ -1,0 +1,6 @@
+# Public social discovery
+Run `python scripts/public_discovery.py --output /tmp/intelect-leads.json` independently from `scripts/independent_radar.py`.
+
+This checks explicit organizer seeds in `data/public_discovery_sources.json`. It reads only public pages allowed by their robots policy; private feeds, membership links, login walls and CAPTCHA challenges are not read or circumvented. Each link keeps its referring organizer URL, identified platform, and evidence. Candidate events can be historic, rescheduled, not publicly bookable, or not actually in Barcelona. They must be checked against the official organizer or an official ticket link before entering an editorial agenda.
+
+Instagram and newsletters may be manually followed when needed; Instagram is never fetched by the job. The public Telegram adapter is available only for explicit, vetted `t.me/s` organizer channels (none configured yet), reads public-post links only and never follows member, comment, or invite links. Luma, Meetup, organizer calendars, ticketing and link hubs are surfaced as permitted; sites that prohibit access remain manual. The job does not follow discovered links, run recursively, schedule itself, edit calendars, send Telegram, or publish live data.

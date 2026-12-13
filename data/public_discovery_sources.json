@@ -1,0 +1,95 @@
+{
+  "sources": [
+    {
+      "id": "begudes",
+      "name": "Begudes amb Classe",
+      "url": "https://begudesambclasse.cat/",
+      "adapter": "html_crosslinks",
+      "provenance": "First-party program; website identifies the group's own Instagram and public Ticketing.cat seller."
+    },
+    {
+      "id": "deep-dive",
+      "name": "Deep Dive Lectures",
+      "url": "https://www.deepdive-lectures.com/",
+      "adapter": "html_crosslinks",
+      "provenance": "First-party organizer program and Schema.org ticket offers."
+    },
+    {
+      "id": "growth-lab",
+      "name": "Growth Lab",
+      "url": "https://growth-lab.live/",
+      "adapter": "html_crosslinks",
+      "provenance": "First-party science and philosophy talks website."
+    },
+    {
+      "id": "growth-luma",
+      "name": "Growth Lab public event calendar",
+      "url": "https://luma.com/growthlablive",
+      "adapter": "html_crosslinks",
+      "provenance": "Organizer-hosted calendar listed explicitly on public event pages."
+    },
+    {
+      "id": "socrates",
+      "name": "Socrates Café Barcelona",
+      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/",
+      "adapter": "html_crosslinks",
+      "provenance": "Public organizer Meetup page. Only fetch when its robots policy permits it."
+    },
+    {
+      "id": "libremente",
+      "name": "Libremente BCN",
+      "url": "https://linktr.ee/libremente_bcn",
+      "adapter": "html_crosslinks",
+      "provenance": "Public organizer link hub lists its recurring Documenta meetings and Luma links."
+    },
+    {
+      "id": "continental",
+      "name": "Cafè Continental",
+      "url": "https://linktr.ee/cafecontinental",
+      "adapter": "html_crosslinks",
+      "provenance": "Public organizer link hub cross-linked by the Ateneu circle."
+    },
+    {
+      "id": "crisi",
+      "name": "Crisi",
+      "url": "https://crisicoop.org/",
+      "adapter": "html_crosslinks",
+      "provenance": "First-party collective website about critical thought, literacy, arts and science."
+    },
+    {
+      "id": "canodrom",
+      "name": "Club de lectura del Canòdrom",
+      "url": "https://comunitat.canodrom.barcelona/assemblies/club-lectura?locale=es",
+      "adapter": "html_crosslinks",
+      "provenance": "Public community project site for critical digital culture reading group."
+    },
+    {
+      "id": "sobretaula",
+      "name": "La Sobretaula",
+      "url": "https://lasobretaula.substack.com/",
+      "adapter": "manual_watch",
+      "provenance": "First-party newsletter for the Barcelona club; publication date is not a session date."
+    },
+    {
+      "id": "begudes-ig",
+      "name": "Begudes amb Classe Instagram",
+      "url": "https://www.instagram.com/begudesambclasse/",
+      "adapter": "manual_watch",
+      "provenance": "Official site links this channel; no automated fetch or private profile inspection."
+    },
+    {
+      "id": "libremente-ig",
+      "name": "Libremente BCN Instagram",
+      "url": "https://www.instagram.com/libremente_bcn/",
+      "adapter": "manual_watch",
+      "provenance": "Cross-linked by its organizer hub; no automated fetch."
+    },
+    {
+      "id": "continental-official",
+      "name": "Cafè Continental official tertúlia",
+      "url": "https://ateneubcn.cat/tertulies/cafe-continental/",
+      "adapter": "html_crosslinks",
+      "provenance": "First-party organizer listing hosted by Ateneu; separate from Linktree."
+    }
+  ]
+}
