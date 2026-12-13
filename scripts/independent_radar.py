@@ -25,7 +25,7 @@ from bs4 import BeautifulSoup
 
 MADRID = ZoneInfo("Europe/Madrid")
 MAX_BYTES = 2_500_000
-TIMEOUT = 12
+TIMEOUT = 15
 MONTH = {s: i for i, words in enumerate((
     "gener enero january", "febrer febrero february", "marc marzo march",
     "abril april", "maig mayo may", "juny junio june", "juliol julio july",
@@ -132,6 +132,9 @@ class Event:
     language: str = ""
     price: str = ""
     registration: str = ""
+    speakers: str = ""
+    door_time: str = ""
+    ticket_status: str = ""
     evidence: str = ""
     needs_review: bool = True
 
@@ -175,6 +178,13 @@ def ld_events(soup, url, name):
             address = loc.get("address") or ""
             if isinstance(address, dict):
                 address = ", ".join(filter(None, (clean(address.get("streetAddress")), clean(address.get("addressLocality")))))
+            if fold(loc.get("name")).startswith(("venue to be announced", "venue tba", "lugar por anunciar")):
+                loc = {**loc, "name": ""}
+            people = j.get("performer") or []
+            people = people if isinstance(people, list) else [people]
+            who = ", ".join(clean(x.get("name")) for x in people if isinstance(x, dict) and clean(x.get("name")))
+            dd, door = iso_local(j.get("doorTime"))
+            lang = j.get("inLanguage")
             offers = j.get("offers") or {}
             if not isinstance(offers, dict):
                 offers = {}
@@ -185,7 +195,9 @@ def ld_events(soup, url, name):
             e = make(
                 name, j.get("name"), absolute(url, j.get("url") or url), d, time=t,
                 end_time=end if d == ed else "", venue=clean(loc.get("name")),
-                address=clean(address), price=price,
+                address=clean(address), price=price, speakers=who, door_time=door if dd == d else "",
+                language=clean(lang) if isinstance(lang, str) else "",
+                ticket_status=clean(offers.get("availability")).split("/")[-1],
                 summary=excerpt(txt(BeautifulSoup(clean(j.get("description")), "html.parser"))),
                 registration=absolute(url, offers.get("url"), same_host=False) if offers.get("url") else "",
                 evidence="organizer JSON-LD Event",
@@ -336,6 +348,98 @@ def get_tribe(base, name, start, end, predicate=None):
     return records
 
 
+def cards_tribe_aep(doc, base, start, end):
+    """The organizer's REST route can 404 while its Events Calendar HTML is public."""
+    if not doc.select_one(".tribe-events-calendar-list, .tribe-events-calendar-latest-past"):
+        raise ValueError("AEP events calendar structure not found")
+    records = []
+    for card in doc.select("article.tribe-events-calendar-list__event"):
+        a = card.select_one("a.tribe-events-calendar-list__event-title-link[href]")
+        stamp = card.select_one("time.tribe-events-calendar-list__event-datetime[datetime]")
+        title = txt(a)
+        if not a or not stamp or not TOPICS.search(fold(title)):
+            continue
+        d, machine_time = iso_local(stamp["datetime"])
+        if not d or not start <= d <= end:
+            continue
+        hs = hours(txt(stamp))
+        if e := make("Ateneu Enciclopèdic Popular", title, absolute(base, a["href"]), d,
+                     time=machine_time or (hs[0] if hs else ""),
+                     end_time=hs[1] if len(hs) > 1 else "",
+                     venue=txt(card.select_one(".tribe-events-calendar-list__event-venue-title")),
+                     address=txt(card.select_one(".tribe-events-calendar-list__event-venue-address")),
+                     summary=excerpt(txt(card.select_one(".tribe-events-calendar-list__event-description"))),
+                     evidence="official Events Calendar HTML event card"):
+            records.append(e)
+    return records
+
+
+def cards_deep_dive(doc, base, start, end):
+    events = ld_events(doc, base, "Deep Dive Lectures")
+    if not events and not doc.select_one("a[href*='luma.com/']"):
+        raise ValueError("Deep Dive organizer event structure not found")
+    return [Event(**{**asdict(e), "format": "Bar lecture + Q&A",
+                     "evidence": "organizer JSON-LD Event with official ticket link"})
+            for e in events if start.isoformat() <= e.date <= end.isoformat()]
+
+
+# Convert only the organizer's array-of-flat-object literals. Never execute site JavaScript,
+# use DOM evaluation, process private social pages, or accept an unrecognized literal shape.
+JS_TOKEN = re.compile(r'\s*(?:"(?:\\.|[^"\\])*"|[A-Za-z_]\w*|[0-9]+|[][{}:,])')
+BEGUDES_TICKETS = "https://ticketing.cat/begudes-amb-classe-begudes-amb-classe/"
+
+
+def begudes_records(doc):
+    block = next((str(s.string) for s in doc.select("script:not([src])")
+                  if s.string and re.search(r"\bconst\s+SESSIONS\s*=", s.string)), "")
+    if not block:
+        raise ValueError("Begudes organizer SESSIONS source missing")
+    m = re.search(r"\bconst\s+SESSIONS\s*=\s*(\[[\s\S]*?^\s*\])\s*;", block, re.M)
+    if not m:
+        raise ValueError("unsupported Begudes SESSIONS structure")
+    literal, tokens, pos = m[1], [], 0
+    while pos < len(literal):
+        tok = JS_TOKEN.match(literal, pos)
+        if not tok:
+            raise ValueError("unknown token in public Begudes schedule")
+        raw = tok[0].strip()
+        tokens.append(raw)
+        pos = tok.end()
+    serialized = []
+    for i, t in enumerate(tokens):
+        after = tokens[i + 1] if i + 1 < len(tokens) else None
+        if t == "," and after in ("]", "}"):
+            continue
+        if after == ":" and re.fullmatch(r"[A-Za-z_]\w*", t):
+            t = json.dumps(t)
+        serialized.append(t)
+    rows = json.loads("".join(serialized))
+    if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+        raise ValueError("Begudes schedule did not contain event records")
+    return rows
+
+
+def cards_begudes(doc, base, start, end):
+    records = []
+    for row in begudes_records(doc):
+        d, _ = iso_local(row.get("data"))
+        registration = absolute(base, row.get("entrades"), same_host=False)
+        if not d or not start <= d <= end or not registration.startswith(BEGUDES_TICKETS):
+            continue
+        ts = hours(row.get("hora"))
+        ds = hours(row.get("portes"))
+        if e := make("Begudes amb Classe", row.get("titol"), registration, d,
+                     time=ts[0] if ts else "", door_time=ds[0] if ds else "",
+                     speakers=clean(row.get("ponent")), venue=clean(row.get("local")),
+                     address=clean(row.get("adreca")), price=clean(row.get("preu")),
+                     format="Classe magistral en un bar", language="ca",
+                     registration=registration,
+                     ticket_status="SoldOut" if row.get("exhaurit") is True else "",
+                     evidence="organizer's public announced SESSIONS literal + Ticketing.cat URL"):
+            records.append(e)
+    return records
+
+
 def from_doc(url, parser, start, end):
     return parser(read(url), url, start, end)
 
@@ -375,6 +479,9 @@ def from_can_carol(start, end):
 
 SOURCES = {
     "ateneu": ("https://ateneubcn.cat/programacio/", cards_ateneu),
+    "begudes-official": ("https://begudesambclasse.cat/", cards_begudes),
+    "deep-dive-lectures": ("https://www.deepdive-lectures.com/", cards_deep_dive),
+    "ateneu-enciclopedic": ("https://ateneuenciclopedicpopular.org/activitats/llista/", cards_tribe_aep),
     "canodrom": ("https://comunitat.canodrom.barcelona/meetings?locale=es", cards_canodrom),
     "cafes-ub": ("https://lanitdelarecerca.cat/", cards_ub),
     "larc": ("https://larc.cat/es/", cards_larc),
@@ -382,12 +489,8 @@ SOURCES = {
 }
 TRIBE = {
     "biap": ("https://biap.ub.edu/wp-json/tribe/events/v1/events", "BIAP", None),
-    "ateneu-enciclopedic": ("https://ateneuenciclopedicpopular.org/wp-json/tribe/events/v1/events",
-                            "Ateneu Enciclopèdic Popular", lambda s: bool(TOPICS.search(fold(s)))),
 }
 WATCH = {
-    "begudes-official": "https://begudesambclasse.cat/",
-    "deep-dive-lectures": "https://www.deepdive-lectures.com/",
     "la-sobretaula": "https://lasobretaula.substack.com/p/sobre-nosaltres",
     "club-cronopios": "https://www.atrapalo.com/entradas/debate-filosofico_e4947045/",
     "begudes-amb-classe": "https://www.instagram.com/begudesambclasse/",

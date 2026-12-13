@@ -91,3 +91,53 @@ class TestIndependentRadar(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
+
+
+class IndependentSourceCoverage(unittest.TestCase):
+    def setUp(self):
+        self.start, self.end = date(2026, 12, 13), date(2027, 1, 31)
+
+    def test_begudes_can_read_real_literal_structure_without_fabricating_talk_time(self):
+        doc = soup('''<script>
+const SESSIONS = [
+  { data: "2026-12-17", portes: "18:30", titol: "Què en sabem d’allò?", ponent: "Ana", local: "Cafè", exhaurit: true,
+    entrades: "https://ticketing.cat/begudes-amb-classe-begudes-amb-classe/exemple" },
+  { data: "2026-12-18", titol: "No publicada", portes: "18:00" },
+  { data: "2026-12-19", titol: "Other organizer",
+    entrades: "https://ticketing.cat/una-altra-organitzacio/fake" },
+];
+              </script>''')
+        [e] = r.cards_begudes(doc,"https://begudesambclasse.cat/",self.start,self.end)
+        self.assertEqual((e.date,e.time,e.door_time,e.speakers,e.ticket_status),
+                         ("2026-12-17","","18:30","Ana","SoldOut"))
+
+    def test_begudes_stays_fail_closed_for_executable_literal(self):
+        doc = soup('<script>const SESSIONS = [{ data: getTime(), titol: "Unclear" }\n];</script>')
+        with self.assertRaises(ValueError):
+            r.cards_begudes(doc,"https://begudesambclasse.cat/",self.start,self.end)
+
+    def test_deep_dive_recognizes_doors_speakers_and_tba(self):
+        doc = soup('''<script type="application/ld+json">{"@graph":[
+        {"@type":"Event","name":"Brain","startDate":"2027-01-13T18:30:00+01:00",
+         "endDate":"2027-01-13T20:00:00+01:00","doorTime":"2027-01-13T18:30:00+01:00",
+         "inLanguage":"en","performer":{"name":"Dr Jan"},"url":"/speaker",
+         "location":{"name":"Venue to be announced, Barcelona","address":{"addressLocality":"Barcelona"}},
+         "offers":{"url":"https://luma.com/brain/","price":19.48,"priceCurrency":"EUR"}}
+        ]}</script>''')
+        [e] = r.cards_deep_dive(doc,"https://www.deepdive-lectures.com/",self.start,self.end)
+        self.assertEqual((e.date,e.venue,e.time,e.door_time,e.speakers,e.language,e.price),
+                         ("2027-01-13","","18:30","18:30","Dr Jan","en","19.48 EUR"))
+
+    def test_aep_accepts_only_scoped_upcoming_cards(self):
+        doc = soup('''<div class="tribe-events-calendar-list">
+        <time datetime="2026-12-13">Date picker, not event</time>
+        <article class="tribe-events-calendar-list__event">
+          <time class="tribe-events-calendar-list__event-datetime" datetime="2026-12-15">
+            15 de desembre, 19:00 - 21:00</time>
+          <a class="tribe-events-calendar-list__event-title-link" href="/activitat/debat/">
+            Debat sobre pensament crític</a>
+          <span class="tribe-events-calendar-list__event-venue-title">Sala Xirgu</span>
+        </article>
+        <article class="tribe-events-calendar-latest-past__event">Archived material</article></div>''')
+        [e] = r.cards_tribe_aep(doc,"https://ateneuenciclopedicpopular.org/activitats/llista/",self.start,self.end)
+        self.assertEqual((e.date,e.time,e.end_time,e.venue),("2026-12-15","19:00","21:00","Sala Xirgu"))
