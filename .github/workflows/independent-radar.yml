@@ -1,9 +1,6 @@
 name: Intelect BCN · Public event feed
 
 on:
-  push:
-    branches:
-      - intelect-feed-automation-v8
   workflow_dispatch:
   schedule:
     - cron: "23 7 * * *"
@@ -42,7 +39,7 @@ jobs:
           retention-days: 7
 
   publish:
-    if: github.repository == 'Sotomr/intelect-bcn' && ((github.ref == 'refs/heads/intelect-feed-automation-v8' && github.event_name == 'push') || (github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')))
+    if: github.repository == 'Sotomr/intelect-bcn' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 4
     needs: collect
