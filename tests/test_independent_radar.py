@@ -4,7 +4,7 @@ from unittest.mock import patch
 
 from bs4 import BeautifulSoup
 try:
-    from scripts from scripts import independent_radar as r
+    from scripts import independent_radar as r
 except ModuleNotFoundError:
     import independent_radar as r
 
