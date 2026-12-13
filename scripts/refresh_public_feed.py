@@ -7,6 +7,7 @@ leads are exported. Source failures are distinct from an authoritative empty fee
 from __future__ import annotations
 
 import argparse
+import base64
 from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 import hashlib
@@ -28,7 +29,9 @@ class NoRedirect(HTTPRedirectHandler):
 VERSION = 1
 MADRID = ZoneInfo("Europe/Madrid")
 MAX_DOCUMENT_BYTES = 2_500_000
-CONTEXT = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/intelect-feed/current-events.json'
+CONTEXT = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json'
+CONTENT_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed'
+BRANCH_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/branches/intelect-feed'
 MAX_BYTES = 500_000
 MAX_EVENTS = 300
 MAX_STALE_DAYS = 7
@@ -354,15 +357,40 @@ def validate(feed):
     return feed
 
 
+def previous_response(url, max_bytes):
+    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Cache-Control": "no-cache"})
+    with build_opener(NoRedirect()).open(req, timeout=12) as res:
+        return res.read(max_bytes + 1)
+
+
 def previous_remote():
     try:
-        req = Request(CONTEXT, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Cache-Control": "no-cache"})
-        with build_opener(NoRedirect()).open(req, timeout=12) as res:
-            return load_feed_bytes(res.read(MAX_BYTES + 1))
+        return load_feed_bytes(previous_response(CONTEXT, MAX_BYTES))
+    except OSError:
+        # A CDN 404 can persist briefly after a valid branch publish. Fall back
+        # to GitHub's independent public API instead of treating 404 as no prior.
+        pass
+    try:
+        response = previous_response(CONTENT_API, MAX_BYTES * 2)
     except HTTPError as err:
-        if err.code == 404:
-            return None
-        raise
+        if err.code != 404:
+            raise
+        # Only a missing branch (not a missing file on an existing branch)
+        # qualifies as first run. Other transport failures stop publication.
+        try:
+            previous_response(BRANCH_API, 64_000)
+        except HTTPError as branch_error:
+            if branch_error.code == 404:
+                return None
+            raise
+        raise ValueError("existing feed branch has no readable prior feed")
+    if len(response) > MAX_BYTES * 2:
+        raise ValueError("prior feed API response exceeds bound")
+    obj = json.loads(response)
+    if (not isinstance(obj, dict) or obj.get("path") != "current-events.json"
+            or obj.get("encoding") != "base64" or not isinstance(obj.get("content"), str)):
+        raise ValueError("invalid prior feed API response")
+    return load_feed_bytes(base64.b64decode("".join(obj["content"].split()), validate=True))
 
 
 def load_feed_bytes(blob):

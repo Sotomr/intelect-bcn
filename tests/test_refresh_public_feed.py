@@ -100,3 +100,31 @@ def test_robots_deny_never_fetches_page():
         with pytest.raises(ValueError,match="robots policy"):
             f.fetch_document("https://ateneubcn.cat/programacio/")
     client.assert_not_called()
+
+
+def test_prior_falls_back_to_public_contents_api_when_raw_cache_404():
+    import base64
+    import json
+    from urllib.error import HTTPError
+
+    old = f.update(scan([BASE], ateneu="ok"), None, NOW, 45)
+    miss = HTTPError(f.CONTEXT, 404, "cached miss", {}, None)
+    payload = {"path": "current-events.json", "encoding": "base64",
+               "content":base64.b64encode(json.dumps(old).encode()).decode()}
+    with patch.object(f, "previous_response", side_effect=[miss,json.dumps(payload).encode()]) as get:
+        assert f.previous_remote() == old
+    assert [row.args[0] for row in get.call_args_list] == [f.CONTEXT, f.CONTENT_API]
+
+
+def test_prior_assumes_bootstrap_only_when_branch_itself_is_missing():
+    from urllib.error import HTTPError
+
+    def missing(url):
+        return HTTPError(url,404,"missing",{},None)
+
+    with patch.object(f, "previous_response", side_effect=[missing(f.CONTEXT),missing(f.CONTENT_API),b"{}"]):
+        with pytest.raises(ValueError,match="existing feed branch"):
+            f.previous_remote()
+    with patch.object(f, "previous_response", side_effect=[
+            missing(f.CONTEXT),missing(f.CONTENT_API),missing(f.BRANCH_API)]):
+        assert f.previous_remote() is None
