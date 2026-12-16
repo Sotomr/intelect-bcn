@@ -444,6 +444,111 @@ def from_doc(url, parser, start, end):
     return parser(read(url), url, start, end)
 
 
+UB_SUFFIX = re.compile(r"\s*\(\s*caf[eè]s\s+cient[ií]fics\s+ub\s*\)\s*$", re.I)
+UB_HOUR = re.compile(r"data i hora\s*:?\s*(\d{1,2})/(\d{1,2})/(\d{4})\s+a les\s+([01]?\d|2[0-3])[:.]([0-5]\d)")
+
+
+def from_cafes_ub(start, end):
+    """Listing cards carry only the date; the detail page states the starting hour."""
+    base = "https://lanitdelarecerca.cat/"
+    cards = cards_ub(read(base), base, start, end)[:8]
+    records, failures = [], 0
+    for e in cards:
+        sleep(0.35)
+        try:
+            m = UB_HOUR.search(fold(txt(read(e.url))))
+        except (OSError, ValueError):
+            failures += 1
+            continue
+        if not m:
+            continue
+        try:
+            same_day = date(int(m[3]), int(m[2]), int(m[1])).isoformat() == e.date
+        except ValueError:
+            same_day = False
+        if same_day:
+            records.append(Event(**{**asdict(e), "title": UB_SUFFIX.sub("", e.title),
+                                    "time": f"{int(m[4]):02d}:{m[5]}",
+                                    "evidence": e.evidence + " + detail page date and hour"}))
+    if cards and failures == len(cards):
+        raise ValueError("all scoped detail pages unavailable")
+    return records, ("partial" if failures else "ok"), f"{len(cards)} detail pages attempted"
+
+
+# CCCB publishes a single calendar for exhibitions, cinema, paid courses and talks.
+# Keep open talks, debates, lectures and reading clubs; leave multi-session courses out.
+CCCB_KEEP = re.compile(r"debat|conferenc|institut d.humanitats$|klub de lectura|club de lectura|pensament critic|lectura")
+CCCB_SKIP = re.compile(r"curs|taller|audiovisual|xcentric|festival|visit|exposic|familie|infant")
+CCCB_SESSION = re.compile(r"(\d{1,2})\s+(?:de\s+|d['’])?([a-z]+)(?:\s+(?:de\s+)?\d{4})?,?\s+([01]?\d|2[0-3])[:.]([0-5]\d)(?:\s*h)?(?:\s*-\s*([01]?\d|2[0-3])[:.]([0-5]\d))?")
+CCCB_ONLY_HOURS = re.compile(r"^\s*([01]?\d|2[0-3])[:.]([0-5]\d)(?:\s*h)?(?:\s*-\s*([01]?\d|2[0-3])[:.]([0-5]\d))?")
+
+
+def cccb_calendar(doc, base, start, end):
+    month, rows = None, []
+    for node in doc.find_all(["h2", "div"]):
+        if node.name == "h2":
+            parts = fold(txt(node)).split()
+            if len(parts) >= 2 and parts[0] in MONTH and parts[-1].isdigit():
+                month = (int(parts[-1]), MONTH[parts[0]])
+            continue
+        if "agenda-card-row" not in (node.get("class") or []) or not month:
+            continue
+        try:
+            d = date(month[0], month[1], int(txt(node.select_one(".agenda-card-date-num")) or "0"))
+        except ValueError:
+            continue
+        if not start <= d <= end:
+            continue
+        for a in node.select("a[href*='/ca/w/activitats/']"):
+            title = clean(a.get("title")) or txt(a.select_one(".agenda-card-title"))
+            label = fold(txt(a.select_one(".agenda-card-pretitle")))
+            url = absolute(base, a.get("href"))
+            if (title and url and CCCB_KEEP.search(label) and not CCCB_SKIP.search(label)
+                    and "tertulia atomica" not in fold(title)):
+                rows.append((d, title, url))
+    return list(dict.fromkeys(rows))
+
+
+def cccb_session(doc, day):
+    """Find the start/end hour stated for this exact day in the activity's 'Data i horari' block."""
+    body = fold(txt(doc))
+    i = body.find("data i horari")
+    if i < 0:
+        return "", ""
+    block = re.split(r"\b(?:preus?|inscripci|espai\s*:|idioma\s*:|mes informacio)", body[i + 13:i + 1500])[0]
+    for m in CCCB_SESSION.finditer(block):
+        if m[2] in MONTH and MONTH[m[2]] == day.month and int(m[1]) == day.day:
+            return f"{int(m[3]):02d}:{m[4]}", (f"{int(m[5]):02d}:{m[6]}" if m[5] else "")
+    only = CCCB_ONLY_HOURS.match(block)
+    if only and not CCCB_SESSION.search(block):
+        return f"{int(only[1]):02d}:{only[2]}", (f"{int(only[3]):02d}:{only[4]}" if only[3] else "")
+    return "", ""
+
+
+def from_cccb(start, end):
+    base = "https://www.cccb.org/ca/calendari"
+    rows = cccb_calendar(read(base), base, start, end)
+    pages, records, failures = {}, [], 0
+    for d, title, url in rows[:30]:
+        if url not in pages:
+            sleep(0.3)
+            try:
+                pages[url] = read(url)
+            except (OSError, ValueError):
+                pages[url] = None
+                failures += 1
+        doc = pages[url]
+        if doc is None:
+            continue
+        hh, until = cccb_session(doc, d)
+        if hh and (e := make("CCCB", title, url, d, time=hh, end_time=until if until > hh else "",
+                             venue="CCCB", evidence="official CCCB calendar + activity timetable")):
+            records.append(e)
+    if pages and failures == len(pages):
+        raise ValueError("all scoped CCCB activity pages unavailable")
+    return records, ("partial" if failures else "ok"), f"{len(pages)} activity pages attempted"
+
+
 def from_can_carol(start, end):
     base = "https://cancarol.cat/events/"
     home = read(base)
@@ -483,7 +588,6 @@ SOURCES = {
     "deep-dive-lectures": ("https://www.deepdive-lectures.com/", cards_deep_dive),
     "ateneu-enciclopedic": ("https://ateneuenciclopedicpopular.org/activitats/llista/", cards_tribe_aep),
     "canodrom": ("https://comunitat.canodrom.barcelona/meetings?locale=es", cards_canodrom),
-    "cafes-ub": ("https://lanitdelarecerca.cat/", cards_ub),
     "larc": ("https://larc.cat/es/", cards_larc),
     "tertulia-atomica": ("https://www.cccb.org/es/w/actividades/tertulia-atomica", cccb_sessions),
 }
@@ -509,6 +613,8 @@ def collect(start, end):
     jobs.update({k: (url, partial(get_tribe, url, title, start, end, p))
                  for k, (url, title, p) in TRIBE.items()})
     jobs["can-carol"] = ("https://cancarol.cat/events/", partial(from_can_carol, start, end))
+    jobs["cafes-ub"] = ("https://lanitdelarecerca.cat/", partial(from_cafes_ub, start, end))
+    jobs["cccb"] = ("https://www.cccb.org/ca/calendari", partial(from_cccb, start, end))
 
     def run(job):
         key, (url, func) = job

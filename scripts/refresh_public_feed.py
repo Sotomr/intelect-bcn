@@ -46,11 +46,12 @@ POLICY = {
     "deep-dive-lectures": ("Deep Dive Lectures", "www.deepdive-lectures.com", r"/", "www.deepdive-lectures.com", r"/prologue-[A-Za-z0-9-]+/?"),
     "ateneu-enciclopedic": ("Ateneu Enciclopèdic Popular", "ateneuenciclopedicpopular.org", r"/activitats/llista/?", "ateneuenciclopedicpopular.org", r"/activitat/[^/]+/?"),
     "canodrom": ("Comunitat Canòdrom", "comunitat.canodrom.barcelona", r"/meetings/?", "comunitat.canodrom.barcelona", r"/(?:assemblies|conferences|processes)/[A-Za-z0-9-]+/f/\d+/meetings/\d+/?"),
-    "cafes-ub": ("Cafès Científics UB", "lanitdelarecerca.cat", r"/", "lanitdelarecerca.cat", r"/[A-Za-z0-9-]+/?"),
+    "cafes-ub": ("Cafès Científics UB", "lanitdelarecerca.cat", r"/(?:[A-Za-z0-9-]+/?)?", "lanitdelarecerca.cat", r"/[A-Za-z0-9-]+/?"),
     "larc": ("Laboratori de Reflexió Cultural", "larc.cat", r"/es/?", "larc.cat", r"/es/[A-Za-z0-9-]+/?"),
     "tertulia-atomica": ("CCCB · Tertulia Atómica", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?"),
     "biap": ("BIAP", "biap.ub.edu", r"/wp-json/tribe/events/v1/events/?", "biap.ub.edu", r"/(?:event|events)/[^/]+/?"),
     "can-carol": ("Can Carol", "cancarol.cat", r"/events(?:/[A-Za-z0-9-]+)?/?", "cancarol.cat", r"/events/[^/]+/?"),
+    "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
 }
 EMPTY_CONFIRMS = {"begudes-official", "ateneu-enciclopedic"}
 INFO_FAILURE = {"unavailable", "partial", "scope_miss", "validation_rejected"}
@@ -301,8 +302,12 @@ SOURCE_KEYS = {"id", "organizer", "url", "status", "checked_at", "last_success_a
 FEED_KEYS = {"schema_version", "checked_at", "timezone", "window", "status", "events", "sources"}
 
 
-def validate(feed):
-    """Validate the artifact again in the separate publisher, before using write scope."""
+def validate(feed, *, complete=True):
+    """Validate the artifact again in the separate publisher, before using write scope.
+
+    A previous feed (complete=False) may predate a newly added source; every
+    feed this script writes or publishes must list every current source.
+    """
     if not isinstance(feed, dict) or set(feed) != FEED_KEYS or feed["schema_version"] != VERSION:
         raise ValueError("unknown feed format")
     if feed["timezone"] != "Europe/Madrid" or feed["status"] not in {"partial", "current", "unavailable"}:
@@ -315,7 +320,8 @@ def validate(feed):
     if not start or not end or not 1 <= (end-start).days <= 59 or start != checked.astimezone(MADRID).date():
         raise ValueError("invalid date window")
     events, sources = feed["events"], feed["sources"]
-    if not isinstance(events, list) or not isinstance(sources, list) or len(events) > MAX_EVENTS or len(sources) != len(POLICY):
+    if (not isinstance(events, list) or not isinstance(sources, list) or len(events) > MAX_EVENTS
+            or len(sources) > len(POLICY) or (complete and len(sources) != len(POLICY))):
         raise ValueError("feed exceeds schema bounds")
     seen = set()
     for s in sources:
@@ -332,7 +338,7 @@ def validate(feed):
     seen = set()
     smap = {s["id"]: s for s in sources}
     for e in events:
-        if not isinstance(e, dict) or set(e) != EVENT_KEYS or e.get("source_id") not in POLICY:
+        if not isinstance(e, dict) or set(e) != EVENT_KEYS or e.get("source_id") not in smap:
             raise ValueError("invalid event fields")
         sid = e["source_id"]
         stamp = iso_stamp(e["verified_at"])
@@ -365,7 +371,7 @@ def previous_response(url, max_bytes):
 
 def previous_remote():
     try:
-        return load_feed_bytes(previous_response(CONTEXT, MAX_BYTES))
+        return load_feed_bytes(previous_response(CONTEXT, MAX_BYTES), complete=False)
     except OSError:
         # A CDN 404 can persist briefly after a valid branch publish. Fall back
         # to GitHub's independent public API instead of treating 404 as no prior.
@@ -390,13 +396,13 @@ def previous_remote():
     if (not isinstance(obj, dict) or obj.get("path") != "current-events.json"
             or obj.get("encoding") != "base64" or not isinstance(obj.get("content"), str)):
         raise ValueError("invalid prior feed API response")
-    return load_feed_bytes(base64.b64decode("".join(obj["content"].split()), validate=True))
+    return load_feed_bytes(base64.b64decode("".join(obj["content"].split()), validate=True), complete=False)
 
 
-def load_feed_bytes(blob):
+def load_feed_bytes(blob, *, complete=True):
     if len(blob) > MAX_BYTES:
         raise ValueError("feed exceeds output size bound")
-    return validate(json.loads(blob))
+    return validate(json.loads(blob), complete=complete)
 
 
 def main():
@@ -414,7 +420,7 @@ def main():
         parser.error("--output required and --days between 2 and 60")
     now = datetime.now(timezone.utc)
     today = now.astimezone(MADRID).date()
-    previous = load_feed_bytes(args.previous.read_bytes()) if args.previous else previous_remote()
+    previous = load_feed_bytes(args.previous.read_bytes(), complete=False) if args.previous else previous_remote()
     if previous and iso_stamp(previous["checked_at"]) > now:
         raise ValueError("previous public feed is newer than current run")
     try:
