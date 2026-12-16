@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f3">
+<meta name="description" content="Programa setmanal de debats, xerrades, clubs de lectura i ciència a Barcelona.">
+<title>Intelect BCN</title>
+<link rel="icon" href="/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="/leaflet.css">
+<link rel="stylesheet" href="/programa-v25.css">
+</head>
+<body>
+<a href="#programa" class="skip" data-t="skip"></a>
+
+<header class="top">
+  <a href="/" class="mark" aria-label="Intelect BCN">Intelect <b>BCN</b></a>
+  <nav class="views" data-t-label="views">
+    <button type="button" data-view="lista" aria-pressed="true" data-t="navList"></button>
+    <button type="button" data-view="mapa" aria-pressed="false" data-t="navMap"></button>
+    <button type="button" data-view="guardados" aria-pressed="false"><span data-t="navSaved"></span><span class="count" id="saved-count" hidden></span></button>
+  </nav>
+  <nav class="more" data-t-label="more">
+    <a href="/ciencia/" data-t="moreScience"></a>
+    <a href="/para-participar/" data-t="moreGroups"></a>
+    <a href="/recorrido/" data-t="moreRoute"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="ca" aria-pressed="true" title="Català">CA</button>
+    <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="mast" aria-labelledby="titular">
+    <p class="kicker"><span id="week-range"></span> <span id="week-total"></span></p>
+    <h1 id="titular"></h1>
+    <p class="lede" data-t="lede"></p>
+  </section>
+
+  <section class="controls" data-t-label="filters">
+    <div class="week-nav">
+      <div class="days" id="days" role="group"></div>
+    </div>
+    <div class="topics" id="topics" role="group"></div>
+  </section>
+
+  <section id="programa" class="programa" aria-live="polite"></section>
+
+  <section id="mapa" class="mapa" hidden>
+    <div id="map"></div>
+    <div class="map-list" id="map-list"></div>
+  </section>
+
+  <footer class="foot"><p data-t="footer"></p><p id="feed-note" hidden></p></footer>
+</main>
+
+<dialog id="ficha" aria-labelledby="ficha-title">
+  <div class="ficha-inner" id="ficha-body"></div>
+</dialog>
+
+<script src="/leaflet.js"></script>
+<script src="/data-v7.js"></script>
+<script src="/programa-v25.js" defer></script>
+</body>
+</html>
