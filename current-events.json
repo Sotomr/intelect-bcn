@@ -1,103 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T02:02:31.786539+00:00",
+  "checked_at": "2026-12-16T02:27:09.212885+00:00",
   "timezone": "Europe/Madrid",
   "window": {
-    "start": "2026-12-15",
-    "end": "2027-01-28"
+    "start": "2026-12-16",
+    "end": "2027-01-29"
   },
   "status": "partial",
   "events": [
-    {
-      "id": "4112f7df7698a54b50b5c8f7",
-      "source_id": "ateneu",
-      "organizer": "Ateneu Barcelonès",
-      "title": "Una mirada a la realitat de les dones que viuen al carrer a Barcelona [Dones a la Palestra (dinar-tertúlia)]",
-      "date": "2026-12-15",
-      "time": "14:00",
-      "time_kind": "starts",
-      "end_time": "",
-      "venue": "Sala Pompeu Fabra",
-      "url": "https://ateneubcn.cat/activitats/una-mirada-a-la-realitat-de-les-dones-que-viuen-al-carrer-a-barcelona-dones-a-la-palestra-dinar-tertulia/",
-      "registration_url": "",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
-    {
-      "id": "1afbe380b7414d6b4a4bdab1",
-      "source_id": "ateneu",
-      "organizer": "Ateneu Barcelonès",
-      "title": "Seminari de Filosofia Moderna",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "time_kind": "starts",
-      "end_time": "",
-      "venue": "Zona d'aules",
-      "url": "https://ateneubcn.cat/activitats/seminari-de-filosofia-moderna-24/",
-      "registration_url": "",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
-    {
-      "id": "cece9bb2472640a533b4f3dd",
-      "source_id": "ateneu",
-      "organizer": "Ateneu Barcelonès",
-      "title": "El modernisme de La passejada: una lectura creuada de Walser i Deleuze [Aula Deleuze]",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "time_kind": "starts",
-      "end_time": "",
-      "venue": "Sala Sagarra",
-      "url": "https://ateneubcn.cat/activitats/el-modernisme-de-la-passejada-una-lectura-creuada-de-walser-i-deleuze-aula-deleuze/",
-      "registration_url": "",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
-    {
-      "id": "8bf558f76945604ef51d2e6a",
-      "source_id": "ateneu",
-      "organizer": "Ateneu Barcelonès",
-      "title": "La novel·la que ve",
-      "date": "2026-12-15",
-      "time": "18:30",
-      "time_kind": "starts",
-      "end_time": "",
-      "venue": "Auditori Oriol Bohigas",
-      "url": "https://ateneubcn.cat/activitats/la-novella-que-ve/",
-      "registration_url": "",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
-    {
-      "id": "902b9d103f6bdb546d091b4c",
-      "source_id": "ateneu",
-      "organizer": "Ateneu Barcelonès",
-      "title": "'L’abstracció horitzontal' - Visita guiada",
-      "date": "2026-12-15",
-      "time": "18:30",
-      "time_kind": "starts",
-      "end_time": "",
-      "venue": "Espais Volart de la Fundació Vila Casas",
-      "url": "https://ateneubcn.cat/activitats/labstraccio-horitzontal/",
-      "registration_url": "",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
-    {
-      "id": "c4b6f843f7345a9d3499b4cb",
-      "source_id": "ateneu",
-      "organizer": "Ateneu Barcelonès",
-      "title": "'Coses petites com aquesta' [Club de lectura jove Nits de pàgines]",
-      "date": "2026-12-15",
-      "time": "18:30",
-      "time_kind": "starts",
-      "end_time": "",
-      "venue": "Sala Montserrat Roig",
-      "url": "https://ateneubcn.cat/activitats/coses-petites-com-aquesta-club-de-lectura-jove-nits-de-pagines/",
-      "registration_url": "",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
     {
       "id": "10bb4cea991ee79b3da103b0",
       "source_id": "ateneu",
@@ -111,7 +21,7 @@
       "url": "https://ateneubcn.cat/activitats/concert-de-nadal-pau-casals-150-anys/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "eda5bab7827555c249b22765",
@@ -126,7 +36,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-tertulia-aula-shakespeare-2/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "aa4599f203678c670620e767",
@@ -141,7 +51,7 @@
       "url": "https://ateneubcn.cat/activitats/la-vida-com-a-font-de-saviesa-tertulia-borralleras/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "0f4ee8d5756467a9514e2058",
@@ -156,7 +66,7 @@
       "url": "https://ateneubcn.cat/activitats/projeccio-de-el-mar-de-blai-bonet-dirigida-per-agusti-villaronga/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "766900816c027a77a08c9333",
@@ -167,11 +77,11 @@
       "time": "18:30",
       "time_kind": "doors",
       "end_time": "20:00",
-      "venue": "",
+      "venue": "Keanu Izakaya Bar",
       "url": "https://www.deepdive-lectures.com/prologue-calabria",
       "registration_url": "https://luma.com/deepdive-bilinguals",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "fa2e087fcf226e7082372585",
@@ -186,7 +96,7 @@
       "url": "https://cancarol.cat/events/tertulia-filosofica-tardor26/",
       "registration_url": "https://cancarol.cat/events/tertulia-filosofica-tardor26/",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "c7f783901bf1969c2318b6a1",
@@ -201,7 +111,7 @@
       "url": "https://ateneubcn.cat/activitats/lectura-del-llibre-etica-grup-destudis-spinozians-24/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "acdaea87bfee299ff14e5955",
@@ -216,7 +126,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-de-la-versio-digital-del-diccionari-erotic-i-sexual-de-la-llengua-catalana/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "6c0b11f8aa0ea72cd336e322",
@@ -231,7 +141,7 @@
       "url": "https://ateneubcn.cat/activitats/escacs-a-la-placa-del-rei/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "59165aa9185f115792d6f604",
@@ -246,7 +156,7 @@
       "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "2337dffccf615bb21bd0e21f",
@@ -261,7 +171,7 @@
       "url": "https://cancarol.cat/events/discoforum-amb-la-murga-2/",
       "registration_url": "https://cancarol.cat/events/discoforum-amb-la-murga-2/",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "18d14461da43e18c38e69e06",
@@ -276,7 +186,7 @@
       "url": "https://ateneubcn.cat/activitats/el-retrato-de-dorian-grey-doscar-wilde-ab-llibre-forum/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "194174ea6cd6da3aed7b11f4",
@@ -291,7 +201,7 @@
       "url": "https://ateneubcn.cat/activitats/lextrema-dreta-actual-normalitzacio-i-estigma/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "277ce86c37198b325aa2f6b0",
@@ -306,7 +216,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-algorisme-orfeu-rafel-jaume/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "f45d759a85c69f39981afbb3",
@@ -321,7 +231,7 @@
       "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "f074e9f4b38efe733981a634",
@@ -336,22 +246,7 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-90/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
-    },
-    {
-      "id": "7595412f3135112c898e96f7",
-      "source_id": "deep-dive-lectures",
-      "organizer": "Deep Dive Lectures",
-      "title": "Build a Baby: How Much Do Your Genes Reveal, and Could You Design Your Future Kid?",
-      "date": "2026-12-29",
-      "time": "18:30",
-      "time_kind": "doors",
-      "end_time": "20:00",
-      "venue": "",
-      "url": "https://www.deepdive-lectures.com/prologue-marfany",
-      "registration_url": "https://luma.com/deepdive-designer-babies",
-      "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "574ceff3121e8a5b0c7abf42",
@@ -366,7 +261,7 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-91/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "375f6f630a223bace73cb405",
@@ -381,7 +276,7 @@
       "url": "https://www.deepdive-lectures.com/prologue-degee",
       "registration_url": "https://luma.com/deepdive-smart-drugs",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "4477fc93760772cb5b3204f4",
@@ -396,7 +291,22 @@
       "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
+    },
+    {
+      "id": "db3964c5834d4e32cba142e4",
+      "source_id": "deep-dive-lectures",
+      "organizer": "Deep Dive Lectures",
+      "title": "Build a Baby: How Much Do Your Genes Reveal, and Could You Design Your Future Kid?",
+      "date": "2027-01-20",
+      "time": "18:30",
+      "time_kind": "doors",
+      "end_time": "20:00",
+      "venue": "Pharmacy Cocktail Bar",
+      "url": "https://www.deepdive-lectures.com/prologue-marfany",
+      "registration_url": "https://luma.com/deepdive-designer-babies",
+      "source_status": "current",
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     },
     {
       "id": "d16757f3dcc3e8a6b4a25a8a",
@@ -407,11 +317,11 @@
       "time": "18:30",
       "time_kind": "doors",
       "end_time": "20:00",
-      "venue": "",
+      "venue": "Mint Bar",
       "url": "https://www.deepdive-lectures.com/prologue-ribas",
       "registration_url": "https://luma.com/where-is-everybody",
       "source_status": "current",
-      "verified_at": "2026-12-15T02:02:31.786539+00:00"
+      "verified_at": "2026-12-16T02:27:09.212885+00:00"
     }
   ],
   "sources": [
@@ -420,18 +330,18 @@
       "organizer": "Ateneu Barcelonès",
       "url": "https://ateneubcn.cat",
       "status": "ok",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
-      "last_success_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
+      "last_success_at": "2026-12-16T02:27:09.212885+00:00",
       "retained": 0,
-      "count": 19
+      "count": 13
     },
     {
       "id": "begudes-official",
       "organizer": "Begudes amb Classe",
       "url": "https://begudesambclasse.cat",
       "status": "no_dated_candidates",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
-      "last_success_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
+      "last_success_at": "2026-12-16T02:27:09.212885+00:00",
       "retained": 0,
       "count": 0
     },
@@ -440,8 +350,8 @@
       "organizer": "Deep Dive Lectures",
       "url": "https://www.deepdive-lectures.com",
       "status": "ok",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
-      "last_success_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
+      "last_success_at": "2026-12-16T02:27:09.212885+00:00",
       "retained": 0,
       "count": 4
     },
@@ -450,8 +360,8 @@
       "organizer": "Ateneu Enciclopèdic Popular",
       "url": "https://ateneuenciclopedicpopular.org",
       "status": "no_dated_candidates",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
-      "last_success_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
+      "last_success_at": "2026-12-16T02:27:09.212885+00:00",
       "retained": 0,
       "count": 0
     },
@@ -460,7 +370,7 @@
       "organizer": "Comunitat Canòdrom",
       "url": "https://comunitat.canodrom.barcelona",
       "status": "scope_miss",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -470,7 +380,7 @@
       "organizer": "Cafès Científics UB",
       "url": "https://lanitdelarecerca.cat",
       "status": "validation_rejected",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -480,7 +390,7 @@
       "organizer": "Laboratori de Reflexió Cultural",
       "url": "https://larc.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -490,8 +400,8 @@
       "organizer": "CCCB · Tertulia Atómica",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
-      "last_success_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
+      "last_success_at": "2026-12-16T02:27:09.212885+00:00",
       "retained": 0,
       "count": 2
     },
@@ -500,7 +410,7 @@
       "organizer": "BIAP",
       "url": "https://biap.ub.edu",
       "status": "scope_miss",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -510,8 +420,8 @@
       "organizer": "Can Carol",
       "url": "https://cancarol.cat",
       "status": "ok",
-      "checked_at": "2026-12-15T02:02:31.786539+00:00",
-      "last_success_at": "2026-12-15T02:02:31.786539+00:00",
+      "checked_at": "2026-12-16T02:27:09.212885+00:00",
+      "last_success_at": "2026-12-16T02:27:09.212885+00:00",
       "retained": 0,
       "count": 2
     }
