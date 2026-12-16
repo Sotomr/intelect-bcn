@@ -463,6 +463,9 @@
     if (feedChecked) el.textContent = t().checked(new Intl.DateTimeFormat(lang === 'ca' ? 'ca-ES' : 'en-GB', { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(feedChecked));
   }
 
+  /* Science, Groups and Walks pages exist only on the Sites deployment that ships data-v7.js. */
+  if (!window.INTELECT) document.querySelector('.more')?.remove();
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
   if (/^#(mapa|guardados)$/.test(location.hash)) state.view = location.hash.slice(1);
   load();
   render();

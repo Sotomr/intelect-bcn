@@ -1,14 +1,14 @@
 {
-  "id": "/",
+  "id": "./",
   "name": "Intelect BCN",
   "short_name": "Intelect BCN",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f7f0",
-  "theme_color": "#191c18",
-  "lang": "es",
-  "description": "Agenda semanal y mapa de conversaciones intelectuales en Barcelona",
+  "background_color": "#faf8f3",
+  "theme_color": "#faf8f3",
+  "lang": "ca",
+  "description": "Programa setmanal de debats, xerrades, clubs de lectura i ciència a Barcelona",
   "icons": [
     {
       "src": "icon-192.png",
