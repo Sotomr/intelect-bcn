@@ -1,0 +1,985 @@
+{
+ "note": "Organisers, groups and agendas the editorial agent checks. Edit freely.",
+ "platforms": [
+  "https://luma.com/barcelona",
+  "https://www.meetup.com/find/?location=es--Barcelona",
+  "https://guia.barcelona.cat/",
+  "https://bibliotecavirtual.diba.cat/",
+  "https://ateneubcn.cat/programacio/",
+  "https://www.cccb.org/ca/calendari"
+ ],
+ "organisers": [
+  {
+   "name": "Begudes amb Classe",
+   "about": "Bares históricos · catalán · experto y preguntas",
+   "url": "https://begudesambclasse.cat/",
+   "channel": "https://www.instagram.com/begudesambclasse/",
+   "group": "independiente"
+  },
+  {
+   "name": "Deep Dive Lectures",
+   "about": "Bares · ciencia y humanidades · inglés / catalán según sesión",
+   "url": "https://www.deepdive-lectures.com/",
+   "channel": "https://www.instagram.com/deepdive.bcn/",
+   "group": "independiente"
+  },
+  {
+   "name": "Cafè Continental",
+   "about": "Ideas públicas · tertulia joven",
+   "url": "https://ateneubcn.cat/tertulies/cafe-continental/",
+   "channel": "https://linktr.ee/cafecontinental",
+   "group": "joven"
+  },
+  {
+   "name": "Nits de Pàgines",
+   "about": "Literatura · mensual · 18 a 30 años",
+   "url": "https://ateneubcn.cat/tertulies/nits_pagines/",
+   "channel": "https://linktr.ee/nitsdepagines",
+   "group": "joven"
+  },
+  {
+   "name": "Club Cronopios",
+   "about": "Filosofía · debate en un bar · 18+",
+   "url": "https://www.atrapalo.com/entradas/debate-filosofico_e4947045/",
+   "channel": "https://www.instagram.com/clubcronopios/",
+   "group": "independiente"
+  },
+  {
+   "name": "Tertulia filosófica de Can Carol",
+   "about": "Filosofía · barrio · conversación moderada",
+   "url": "https://cancarol.cat/events/tertulia-filosofica-tardor26/",
+   "group": "independiente"
+  },
+  {
+   "name": "La Sobretaula",
+   "about": "Literatura · club independiente y cena",
+   "url": "https://lasobretaula.substack.com/p/sobre-nosaltres",
+   "channel": "https://www.instagram.com/_lasobretaula/",
+   "group": "independiente"
+  },
+  {
+   "name": "Pint of Science Barcelona",
+   "about": "Ciencia · investigadores en bares",
+   "url": "https://pintofscience.es/events/barcelona/",
+   "group": "independiente"
+  },
+  {
+   "name": "Cafès Científics UB",
+   "about": "Ciudad, ciencia y salud · preguntas al final",
+   "url": "https://lanitdelarecerca.cat/",
+   "group": "agenda"
+  },
+  {
+   "name": "Canòdrom",
+   "about": "Tecnología cívica · IA y democracia",
+   "url": "https://comunitat.canodrom.barcelona/meetings?locale=es",
+   "channel": "https://t.me/s/canodrombcn",
+   "group": "agenda"
+  },
+  {
+   "name": "LARC",
+   "about": "Arte · teoría crítica · espacios independientes",
+   "url": "https://larc.cat/es/",
+   "group": "independiente"
+  },
+  {
+   "name": "Argumenta",
+   "about": "Ciudad, historia, sociedad · centros cívicos",
+   "url": "https://guia.barcelona.cat/es/detall/cicle-argumenta_99400745192.html",
+   "group": "agenda"
+  },
+  {
+   "name": "Casa Orlandai",
+   "about": "Economía, literatura e historia local · Sarrià",
+   "url": "https://guia.barcelona.cat/detall/centre-civic-casa-orlandai_99400180423.html",
+   "group": "agenda"
+  },
+  {
+   "name": "La Model",
+   "about": "Historia, memoria y escritura · Eixample",
+   "url": "https://www.lamodel.barcelona/es/agenda",
+   "group": "agenda"
+  },
+  {
+   "name": "Barcelona Pensa",
+   "about": "Filosofía · festival y red local",
+   "url": "https://www.barcelonapensa.cat/",
+   "channel": "https://www.instagram.com/barcelona.pensa/",
+   "group": "agenda"
+  },
+  {
+   "name": "CIDOB",
+   "about": "Geopolítica · presentaciones y debates",
+   "url": "https://www.cidob.org/actividades",
+   "group": "agenda"
+  },
+  {
+   "name": "Instituto de Humanidades",
+   "about": "Humanidades · cursos presenciales",
+   "url": "https://www.instituthumanitats.org/es/",
+   "group": "agenda"
+  },
+  {
+   "name": "Grup d’Estudis Spinozians",
+   "about": "Filosofía · mensual · lectura exigente",
+   "url": "https://ateneubcn.cat/tertulies/grup-destudis-spinozians/"
+  },
+  {
+   "name": "Tertulia Atómica",
+   "about": "Ciencia y sociedad · mensual · participativa",
+   "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica"
+  },
+  {
+   "name": "Socrates Café",
+   "about": "Filosofía · recurrente · sin lectura previa",
+   "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/"
+  },
+  {
+   "name": "Paso Ligero",
+   "about": "Literatura · cinco sesiones · lectura previa",
+   "url": "https://www.meetup.com/paso-ligero-una-escuela-de-literatura-y-edicion/"
+  },
+  {
+   "name": "BIAP Open Conversations",
+   "about": "Filosofía académica · calendario para seguir",
+   "url": "https://biap.ub.edu/calendar/"
+  },
+  {
+   "name": "AI Socratic Barcelona",
+   "about": "IA y filosofía · lectura técnica · normalmente inglés",
+   "url": "https://aisocratic.org/events"
+  },
+  {
+   "name": "Ateneu Enciclopèdic Popular",
+   "about": "Filosofía política · talleres",
+   "url": "https://ateneuenciclopedicpopular.org/activitats/etiqueta/filosofia/llista/"
+  },
+  {
+   "name": "Club dels Llunàtics i Llunàtiques",
+   "about": "Ciencia · intercambio",
+   "url": "https://museuciencies.cat/activitats/2027-01-21_club/",
+   "group": "independiente"
+  },
+  {
+   "name": "Deba-t.org",
+   "about": "Política, economía y tecnología · juvenil",
+   "url": "https://www.deba-t.org/",
+   "channel": "https://www.instagram.com/debat_org/",
+   "group": "joven"
+  },
+  {
+   "name": "Col·lectiu Iguana",
+   "about": "Cine · cinefórum mensual",
+   "url": "https://guia.barcelona.cat/ca/detall/activitat-cineforum_99400691673.html",
+   "group": "independiente"
+  },
+  {
+   "name": "Cineclub Tesoro",
+   "about": "Cine · conversación independiente",
+   "url": "https://luma.com/cineclubtesoro",
+   "group": "independiente"
+  },
+  {
+   "name": "Cineclub IMPACTE!",
+   "about": "Cine y política · debate",
+   "url": "https://quedeque.barcelona/agenda/cineclub-impacte-35-ceuta-migracio-i-xenofobia",
+   "channel": "https://www.instagram.com/impactefilmfest/",
+   "group": "independiente"
+  },
+  {
+   "name": "Convoca-la BCN",
+   "about": "Agenda comunitaria · centros autogestionados",
+   "url": "https://bcn.convoca.la/",
+   "channel": "https://t.me/s/bcn_convoca_la",
+   "group": "agenda"
+  },
+  {
+   "name": "RETEENA",
+   "about": "Cine joven · audiovisual",
+   "url": "https://reteena.com/inici/activitats/",
+   "channel": "https://www.instagram.com/reteena/",
+   "group": "joven"
+  },
+  {
+   "name": "Backstory English Bookshop",
+   "about": "Literatura · clubes en inglés",
+   "url": "https://www.backstorybookshop.com/events",
+   "channel": "https://www.instagram.com/backstorybookshop/",
+   "group": "independiente"
+  },
+  {
+   "name": "Club de lectura feminista UPCArts",
+   "about": "Literatura · universidad",
+   "url": "https://etseib.upc.edu/ca/esdeveniments/3a-edicio-club-de-lectura-feminista",
+   "group": "agenda"
+  },
+  {
+   "name": "Lectura Democràtica",
+   "about": "Política · grupo independiente",
+   "url": "https://lecturademocratica.cat/lectures/",
+   "group": "independiente"
+  },
+  {
+   "name": "Foto Colectania",
+   "about": "Fotografía · visitas y mediación",
+   "url": "https://fotocolectania.org/",
+   "channel": "https://www.instagram.com/fotocolectania/",
+   "group": "agenda"
+  },
+  {
+   "name": "Club de fotolibros Agustí Centelles",
+   "about": "Fotografía · club mensual",
+   "url": "https://bibliotecavirtual.diba.cat/ca/club-detalle/-/detall/YNmTqQq7Iyoi/CLUB_DE_LECTURA/442130/334179217",
+   "channel": "https://s2.puntxarxa.org/cbb/cursos/llista_cursos.php?centre=30",
+   "group": "agenda"
+  },
+  {
+   "name": "AI Engineers Barcelona",
+   "about": "Tecnología · trabajo entre pares",
+   "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/",
+   "group": "independiente"
+  },
+  {
+   "name": "Agenda IA",
+   "about": "Tecnología · radar de Hug Prat",
+   "url": "https://file.cat/agenda/",
+   "group": "agenda"
+  },
+  {
+   "name": "Convent de Sant Agustí",
+   "about": "Creación sonora · talleres y sesiones",
+   "url": "https://conventagusti.com/tallers-hivern-2027/",
+   "group": "agenda"
+  },
+  {
+   "name": "AVL BCN Session View",
+   "about": "Música y sonido · comunidad",
+   "url": "https://avlbcn.com/agenda/#session-view",
+   "group": "independiente"
+  },
+  {
+   "name": "Club de lectura de filosofía de Gràcia",
+   "about": "Filosofía · grupo mensual",
+   "url": "https://bibliotecavirtual.diba.cat/ca/club-detalle/-/detall/YNmTqQq7Iyoi/CLUB_DE_LECTURA/347228/334594617",
+   "group": "agenda"
+  },
+  {
+   "name": "Club Fundación Asimov",
+   "about": "Ciencia ficción · Les Corts",
+   "url": "https://bibliotecavirtual.diba.cat/ca/club-detalle/-/detall/YNmTqQq7Iyoi/CLUB_DE_LECTURA/346767/357172866",
+   "group": "agenda"
+  },
+  {
+   "name": "Club Lletraferida",
+   "about": "Ensayo y ficción en bares",
+   "url": "https://www.eventbrite.com/e/entradas-club-lletraferida-pajaritos-prenados-2003282548028",
+   "group": "independiente"
+  },
+  {
+   "name": "Practical Philosophy Club",
+   "about": "Filosofía en un bar",
+   "url": "https://www.meetup.com/es-es/practical-philosophy-club-barcelona/",
+   "group": "independiente"
+  },
+  {
+   "name": "Cinc Cèntims",
+   "about": "Agenda alternativa · colectivo joven",
+   "url": "https://cincentims.hotglue.me/contacte",
+   "channel": "https://linktr.ee/cincentims",
+   "group": "agenda"
+  },
+  {
+   "name": "Bivac",
+   "about": "Comisariado y pensamiento · 18–25",
+   "url": "https://www.cccb.org/ca/w/projectes/bivac",
+   "group": "joven"
+  },
+  {
+   "name": "Libremente",
+   "about": "Lectura social sin pantallas",
+   "url": "https://linktr.ee/libremente_bcn",
+   "channel": "https://www.instagram.com/libremente_bcn/",
+   "group": "independiente"
+  },
+  {
+   "name": "Equipo Europa Catalunya",
+   "about": "Política europea · red joven",
+   "url": "https://equipoeuropa.org/",
+   "group": "joven"
+  },
+  {
+   "name": "CRAJ · Agenda asociativa",
+   "about": "Asociaciones juveniles de barrio",
+   "url": "https://www.crajbcn.cat/agenda-associativa/",
+   "group": "agenda"
+  },
+  {
+   "name": "JovESS · Bloc4BCN",
+   "about": "Economía social · 18–30",
+   "url": "https://bloc4.coop/jovess/",
+   "group": "joven"
+  },
+  {
+   "name": "Converses amb… · Palau Macaya",
+   "about": "Ideas y cocreación · 18–30",
+   "url": "https://palaumacaya.fundacionlacaixa.org/ca/p/converses-amb...-macaya",
+   "group": "joven"
+  },
+  {
+   "name": "crisi",
+   "about": "Humanidades y pensamiento crítico",
+   "url": "https://crisicoop.org/",
+   "group": "independiente"
+  },
+  {
+   "name": "Escèptics al Pub",
+   "about": "Ciencia y pensamiento crítico",
+   "url": "https://www.meetup.com/escepticspub-barcelona-meetup/",
+   "group": "independiente"
+  },
+  {
+   "name": "Jaŋde × La Carbonera",
+   "about": "Lectura y pensamiento social",
+   "url": "https://carbonera.cat/jande/",
+   "channel": "https://www.instagram.com/_lacarbonera/",
+   "group": "independiente"
+  },
+  {
+   "name": "Veus Pròpies Editorial",
+   "about": "Literatura · red editorial emergente",
+   "url": "https://veuspropies.com/agenda/",
+   "group": "agenda"
+  },
+  {
+   "name": "La Sullivan",
+   "about": "Comisariado cultural",
+   "url": "https://www.lasullivan.org/es/quisom/",
+   "group": "agenda"
+  },
+  {
+   "name": "Col·lectiu Liminal",
+   "about": "Cocina, arte y comunidad",
+   "url": "https://fundaciojoanbrossa.cat/arxiu-pensament/ralet-ralet-radio/",
+   "channel": "https://www.instagram.com/liimiinal/",
+   "group": "independiente"
+  },
+  {
+   "name": "NovaVeu",
+   "about": "Crítica joven de artes escénicas",
+   "url": "https://jovesperiodistes.recomana.cat/2026/06/25/la-quarta-edicio-de-jpc-ha-arribat-als-260-textos/",
+   "channel": "https://linktr.ee/novaveu",
+   "group": "joven"
+  },
+  {
+   "name": "L’Última Merda Col·lectiu",
+   "about": "Artes vivas y debate performativo",
+   "url": "https://www.cccb.org/ca/w/collectius/lultima-merda",
+   "channel": "https://linktr.ee/lultimamerda",
+   "group": "joven"
+  },
+  {
+   "name": "Catàrsia",
+   "about": "Arte, identidad y pensamiento crítico",
+   "url": "https://www.cccb.org/ca/w/collectius/catarsia",
+   "channel": "https://linktr.ee/catarsiabcn",
+   "group": "joven"
+  },
+  {
+   "name": "Ciempiés · Cine Club Secreto",
+   "about": "Cine de género y debate",
+   "url": "https://www.meetup.com/club-de-cine-una-peli-una-bebida-una-charla/",
+   "channel": "https://www.instagram.com/ciempies.talleres/",
+   "group": "independiente"
+  },
+  {
+   "name": "A las Musas",
+   "about": "Historia del arte en grupo",
+   "url": "https://www.entrees.es/index.php/it/event/ext/club-de-lectura-sobre-historia-del-arte-a-las-musas-en-barcelona---------biglietti",
+   "group": "independiente"
+  },
+  {
+   "name": "The Good Books Club",
+   "about": "Lectura social en Sant Andreu",
+   "url": "https://www.meetup.com/es-es/the-good-books-club/",
+   "group": "independiente"
+  },
+  {
+   "name": "@lletra_ferides",
+   "about": "Pista literaria de Cafè Continental",
+   "url": "https://linktr.ee/cafecontinental",
+   "channel": "https://www.instagram.com/lletra_ferides/",
+   "group": "agenda"
+  },
+  {
+   "name": "Itnig",
+   "about": "Empresa · producto · inversión",
+   "url": "https://itnig.net/events/",
+   "channel": "https://itnig.net/podcast/",
+   "group": "independiente"
+  },
+  {
+   "name": "HackBarna",
+   "about": "Laboratorios · prototipos de IA",
+   "url": "https://www.hackbcn.com/en",
+   "group": "independiente"
+  },
+  {
+   "name": "Tech Barcelona",
+   "about": "Startups y ecosistema",
+   "url": "https://www.techbarcelona.com/agenda/",
+   "group": "agenda"
+  },
+  {
+   "name": "Sarao IA Barcelona",
+   "about": "IA · agenda independiente",
+   "url": "https://saraoia.com/barcelona",
+   "group": "agenda"
+  },
+  {
+   "name": "AI Builders Barcelona",
+   "about": "Demos de builders · IA",
+   "url": "https://luma.com/bcn-jan21",
+   "group": "independiente"
+  },
+  {
+   "name": "BarcelonaJS",
+   "about": "JavaScript y diseño de sistemas",
+   "url": "https://luma.com/iez3qbrm",
+   "group": "independiente"
+  },
+  {
+   "name": "Claude Community Barcelona",
+   "about": "IA aplicada",
+   "url": "https://luma.com/claude-4qpg",
+   "group": "independiente"
+  },
+  {
+   "name": "BSC AI Factory",
+   "about": "Formación · HPC · IA",
+   "url": "https://bsc-aifactory.eu/training/agents-from-theoretical-foundations-to-deployment-and-mlops/",
+   "group": "independiente"
+  },
+  {
+   "name": "ELLIS Unit Barcelona",
+   "about": "Aprendizaje automático · investigación",
+   "url": "https://ellis.eu/events/ellis-sites-neurips-2026-barcelona",
+   "group": "independiente"
+  },
+  {
+   "name": "Luma Tech Barcelona",
+   "about": "Calendarios de organizadores",
+   "url": "https://luma.com/discover/barcelona/tech",
+   "group": "agenda"
+  },
+  {
+   "name": "2Day Founders",
+   "about": "Demos de herramientas de founders",
+   "url": "https://luma.com/oh4ie4rm",
+   "group": "independiente"
+  },
+  {
+   "name": "AI Growth Lab",
+   "about": "Go-to-market y producto",
+   "url": "https://luma.com/u4yfb4po",
+   "group": "independiente"
+  },
+  {
+   "name": "Esade eWorks · Founders Meetup",
+   "about": "Red de founders",
+   "url": "https://luma.com/kqem1c8g",
+   "group": "agenda"
+  },
+  {
+   "name": "Founder Hang",
+   "about": "Founders y operadores",
+   "url": "https://tanyavangastel.com/founder-hang/",
+   "group": "agenda"
+  },
+  {
+   "name": "Barcelona Activa · Emprendimiento",
+   "about": "Creación de empresa",
+   "url": "https://emprenedoria.barcelonactiva.cat/es/",
+   "group": "agenda"
+  },
+  {
+   "name": "Barcelona Entrepreneurs and Startups",
+   "about": "Empresa · red internacional",
+   "url": "https://www.meetup.com/es-es/barcelona-entrepreneurs-and-startups/",
+   "group": "independiente"
+  },
+  {
+   "name": "codebar Barcelona",
+   "about": "Mentoría de programación",
+   "url": "https://codebar.io/workshops/3954",
+   "group": "independiente"
+  },
+  {
+   "name": "Barcelona Game Creators",
+   "about": "Videojuegos y programación",
+   "url": "https://www.meetup.com/es-es/barcelona-game-creators/",
+   "group": "independiente"
+  },
+  {
+   "name": "CNCF · KubeCon Europe",
+   "about": "Infraestructura cloud-native",
+   "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/schedule/",
+   "group": "independiente"
+  },
+  {
+   "name": "4YFN",
+   "about": "Congreso de startups",
+   "url": "https://www.4yfn.com/",
+   "group": "agenda"
+  },
+  {
+   "name": "Talent Arena",
+   "about": "Ingeniería y retos técnicos",
+   "url": "https://talentarena.tech/",
+   "group": "agenda"
+  },
+  {
+   "name": "Youth Economic Circle Barcelona",
+   "about": "Economía · Política · Founders",
+   "url": "https://barcelona.youtheconomiccircle.com/?next=%2F&tt_action=signup",
+   "group": "independiente"
+  },
+  {
+   "name": "AI Safety Barcelona",
+   "about": "Tecnología · Ideas",
+   "url": "https://www.aisbar.org/join",
+   "group": "independiente"
+  },
+  {
+   "name": "Barcelona Founders Forge",
+   "about": "Founders · Tecnología",
+   "url": "https://luma.com/founders-forge?k=c",
+   "group": "independiente"
+  },
+  {
+   "name": "Barcelona SaaS Founders Circle",
+   "about": "Founders · Tecnología",
+   "url": "https://www.meetup.com/es-es/saas-founder-meetup/",
+   "group": "independiente"
+  },
+  {
+   "name": "Karisma Selekt",
+   "about": "Founders",
+   "url": "https://www.karisma.club/",
+   "group": "independiente"
+  },
+  {
+   "name": "EO Accelerator Barcelona",
+   "about": "Founders · Economía",
+   "url": "https://eobarcelona.org/accelerator",
+   "group": "independiente"
+  },
+  {
+   "name": "Norrsken House Barcelona",
+   "about": "Founders · Tecnología · Economía",
+   "url": "https://www.norrsken.org/houses/barcelona",
+   "group": "independiente"
+  },
+  {
+   "name": "Cercle Obert · Cercle d’Economia",
+   "about": "Economía · Política · Ideas",
+   "url": "https://cercledeconomia.com/lang-es/pag/el-cercle/",
+   "group": "independiente"
+  },
+  {
+   "name": "Club Tocqueville",
+   "about": "Política · Ideas",
+   "url": "https://clubtocqueville.com/socios",
+   "group": "independiente"
+  },
+  {
+   "name": "Club Financiero Comodato",
+   "about": "Economía · Política",
+   "url": "https://clubcomodato.com/unete",
+   "group": "independiente"
+  },
+  {
+   "name": "Cercle Ostrom",
+   "about": "Economía · Política",
+   "url": "https://institutostrom.org/fes-te-soci/",
+   "group": "independiente"
+  },
+  {
+   "name": "Seminari d’Economia Crítica Taifa",
+   "about": "Economía · Ideas · Política",
+   "url": "https://seminaritaifa.org/taifa/grups/",
+   "group": "independiente"
+  },
+  {
+   "name": "IDRA × ACTE · Aprofundir per avançar",
+   "about": "Economía · Ideas · Política",
+   "url": "https://idrabcn.com/escola/aprofundir-per-avancar/",
+   "group": "independiente"
+  },
+  {
+   "name": "Barcelona Global · Chapter Young",
+   "about": "Economía · Founders · Política",
+   "url": "https://www.barcelonaglobal.org/es/hazte-socio/",
+   "group": "independiente"
+  },
+  {
+   "name": "Grup Eulàlia",
+   "about": "Economía · Política · Ideas",
+   "url": "https://www.icab.es/ca/actualitat/noticies/noticia/NOTA-DE-PREMSA-Simpulsa-el-Grup-Eulalia-per-enfortir-la-veu-i-la-presencia-dels-joves-en-la-societat/",
+   "group": "independiente"
+  },
+  {
+   "name": "LOGOS · filosofía analítica UB",
+   "about": "Ideas",
+   "url": "https://www.ub.edu/grc_logos/activities/",
+   "group": "independiente"
+  },
+  {
+   "name": "Ateneu Barcelonès · grupos de debate",
+   "about": "Ideas · Política · Economía",
+   "url": "https://ateneubcn.cat/form-alta-socis/",
+   "group": "independiente"
+  },
+  {
+   "name": "On Think Tanks · red y conferencia",
+   "about": "Política · Ideas · Economía",
+   "url": "https://onthinktanks.org/conference/ott-conference-2027/",
+   "group": "independiente"
+  },
+  {
+   "name": "School for Thinktankers",
+   "about": "Política · Ideas",
+   "url": "https://onthinktanks.org/initiative/school/school-for-thinktankers/",
+   "group": "independiente"
+  },
+  {
+   "name": "Societat Catalana de Filosofia (IEC)",
+   "about": "Ideas",
+   "url": "https://scf.iec.cat/feu-vos-en-socia/",
+   "group": "independiente"
+  }
+ ],
+ "known_venues": {
+  "opera": {
+   "name": "Cafè de l’Òpera",
+   "address": "La Rambla, 74",
+   "area": "Gòtic",
+   "lat": 41.3805,
+   "lng": 2.1738
+  },
+  "ateneu": {
+   "name": "Ateneu Barcelonès",
+   "address": "Carrer de la Canuda, 6",
+   "area": "Gòtic",
+   "lat": 41.3845,
+   "lng": 2.1725
+  },
+  "cover": {
+   "name": "The Cover",
+   "address": "Carrer del Rosselló, 265",
+   "area": "Eixample",
+   "lat": 41.397,
+   "lng": 2.1608
+  },
+  "drassanes": {
+   "name": "Centre Cívic Drassanes",
+   "address": "Carrer Nou de la Rambla, 43",
+   "area": "Raval",
+   "lat": 41.3773,
+   "lng": 2.1717
+  },
+  "cccb": {
+   "name": "CCCB",
+   "address": "Carrer de Montalegre, 5",
+   "area": "Raval",
+   "lat": 41.3832,
+   "lng": 2.1677
+  },
+  "lata": {
+   "name": "Lata Peinada",
+   "address": "Carrer de la Verge, 10",
+   "area": "Raval",
+   "lat": 41.3843,
+   "lng": 2.1658
+  },
+  "poblenou": {
+   "name": "Biblioteca El Poblenou – Manuel Arranz",
+   "address": "Carrer del Joncar, 35",
+   "area": "Poblenou",
+   "lat": 41.4015,
+   "lng": 2.2037
+  },
+  "cronopios": {
+   "name": "Club Cronopios",
+   "address": "Carrer de Ferlandina, 16",
+   "area": "Raval",
+   "lat": 41.38254,
+   "lng": 2.16679
+  },
+  "carol": {
+   "name": "Casal de Barri Can Carol",
+   "address": "Carrer de Cambrils, 26–28",
+   "area": "Vallcarca",
+   "lat": 41.41616,
+   "lng": 2.14465
+  },
+  "altair": {
+   "name": "Llibreria Altaïr",
+   "address": "Gran Via de les Corts Catalanes, 616",
+   "area": "Eixample",
+   "lat": 41.38942,
+   "lng": 2.16763
+  },
+  "mint": {
+   "name": "Mint Bar",
+   "address": "Passeig d’Isabel II, 4",
+   "area": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": 41.38218,
+   "lng": 2.18361
+  },
+  "orlandai": {
+   "name": "Casa Orlandai",
+   "address": "Carrer de Jaume Piquet, 23",
+   "area": "Sarrià",
+   "lat": 41.40043,
+   "lng": 2.1206
+  },
+  "model": {
+   "name": "La Model",
+   "address": "Carrer d’Entença, 155",
+   "area": "Nova Esquerra de l’Eixample",
+   "lat": 41.38504,
+   "lng": 2.14748
+  },
+  "torre": {
+   "name": "Centre Cívic Torre Llobeta",
+   "address": "Carrer de Santa Fe, 2",
+   "area": "Vilapicina i la Torre Llobeta",
+   "lat": 41.428,
+   "lng": 2.173
+  },
+  "martorell": {
+   "name": "Centre Martorell d’Exposicions",
+   "address": "Passeig de Picasso, s/n · Parc de la Ciutadella",
+   "area": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": 41.3870405,
+   "lng": 2.1844876
+  },
+  "urania": {
+   "name": "Centre Cívic Vil·la Urània",
+   "address": "Carrer de Saragossa, 29",
+   "area": "El Putxet i el Farró",
+   "lat": 41.4014491,
+   "lng": 2.1498168
+  },
+  "colectania": {
+   "name": "Foto Colectania",
+   "address": "Passeig de Picasso, 14",
+   "area": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": 41.3876113,
+   "lng": 2.1826998
+  },
+  "centelles": {
+   "name": "Biblioteca Agustí Centelles",
+   "address": "Comte d’Urgell, 145–147",
+   "area": "Esquerra de l’Eixample",
+   "lat": 41.386758,
+   "lng": 2.152171
+  },
+  "convent": {
+   "name": "Convent de Sant Agustí",
+   "address": "Carrer del Comerç, 36",
+   "area": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": 41.3873877,
+   "lng": 2.1817084
+  },
+  "alice": {
+   "name": "Alice Secret Garden",
+   "address": "Carrer de Pau Claris, 90",
+   "area": "Dreta de l’Eixample",
+   "lat": 41.3901892,
+   "lng": 2.1708409
+  },
+  "calabria": {
+   "name": "Espai Veïnal Calàbria 66",
+   "address": "Carrer de Calàbria, 66",
+   "area": "Sant Antoni",
+   "lat": 41.3783853,
+   "lng": 2.157219
+  },
+  "backstory": {
+   "name": "Backstory English Bookshop",
+   "address": "Carrer de Mallorca, 330",
+   "area": "Dreta de l’Eixample",
+   "lat": 41.3981649,
+   "lng": 2.168528
+  },
+  "bigotes": {
+   "name": "Bigotes Música",
+   "address": "Carrer de Pujades, 68",
+   "area": "El Parc i la Llacuna del Poblenou",
+   "lat": 41.3950327,
+   "lng": 2.1920837
+  },
+  "labase": {
+   "name": "Ateneu La Base",
+   "address": "Carrer de les Hortes, 10",
+   "area": "Poble-sec",
+   "lat": 41.3727957,
+   "lng": 2.1670614
+  },
+  "upc": {
+   "name": "ETSEIB · Àgora Isabel Trabal",
+   "address": "Avinguda Diagonal, 647",
+   "area": "Les Corts",
+   "lat": 41.3842777,
+   "lng": 2.116106
+  },
+  "balmes": {
+   "name": "MOOBY Balmes",
+   "address": "Carrer de Balmes, 422–424",
+   "area": "Sant Gervasi – La Bonanova",
+   "lat": 41.4072057,
+   "lng": 2.1386251
+  },
+  "avl": {
+   "name": "AVL BCN",
+   "address": "Carrer de Joan d’Àustria, 116",
+   "area": "El Parc i la Llacuna del Poblenou",
+   "lat": 41.3955541,
+   "lng": 2.1884159
+  },
+  "bota": {
+   "name": "Bar La Bota",
+   "address": "Carrer de Blai, 29",
+   "area": "Poble-sec",
+   "lat": 41.3736838,
+   "lng": 2.1643681
+  },
+  "carbon": {
+   "name": "La Carbonera",
+   "address": "Carrer de Blai, 40",
+   "area": "Poble-sec",
+   "lat": 41.374109,
+   "lng": 2.1635705
+  },
+  "documenta": {
+   "name": "Llibreria Documenta",
+   "address": "Carrer de Pau Claris, 144",
+   "area": "Dreta de l’Eixample",
+   "lat": 41.3939898,
+   "lng": 2.1658666
+  },
+  "bloc4": {
+   "name": "Bloc4BCN",
+   "address": "Carrer de la Constitució, 19",
+   "area": "La Bordeta",
+   "lat": 41.3682681,
+   "lng": 2.1383928
+  },
+  "crisi": {
+   "name": "crisi",
+   "address": "Carrer de Floridablanca, 90",
+   "area": "Sant Antoni",
+   "lat": 41.3789523,
+   "lng": 2.1592883
+  },
+  "macba": {
+   "name": "MACBA",
+   "address": "Plaça dels Àngels, 1",
+   "area": "Raval",
+   "lat": 41.3828093,
+   "lng": 2.1664756
+  },
+  "itnig": {
+   "name": "Itnig Café",
+   "address": "Carrer de Pujades, 100",
+   "area": "El Parc i la Llacuna del Poblenou",
+   "lat": 41.3965047,
+   "lng": 2.1941864
+  },
+  "factorial": {
+   "name": "Factorial",
+   "address": "Carrer de la Llacuna, 56, edificio C",
+   "area": "Poblenou",
+   "lat": 41.4011307,
+   "lng": 2.1991063
+  },
+  "ai-campus": {
+   "name": "AI Campus Barcelona",
+   "address": "Carrer de Jesús, 3",
+   "area": "Vila de Gràcia",
+   "lat": 41.3988475,
+   "lng": 2.1572894
+  },
+  "edreams": {
+   "name": "eDreams ODIGEO",
+   "address": "Carrer de Bailèn, 67",
+   "area": "Dreta de l’Eixample",
+   "lat": 41.3953644,
+   "lng": 2.1724898
+  },
+  "bsc": {
+   "name": "BSC-Repsol · Sala 1-3-2",
+   "address": "Plaça d’Eusebi Güell, 1–3",
+   "area": "Pedralbes",
+   "lat": 41.3897809,
+   "lng": 2.1163849
+  },
+  "upcnord": {
+   "name": "UPC Campus Nord",
+   "address": "Campus Nord, UPC",
+   "area": "Pedralbes",
+   "lat": 41.3880839,
+   "lng": 2.1142634
+  },
+  "fira-gran": {
+   "name": "Fira Gran Via",
+   "address": "Recinto Fira Barcelona Gran Via",
+   "area": "L’Hospitalet de Llobregat",
+   "lat": 41.35448,
+   "lng": 2.12698
+  },
+  "fira-north": {
+   "name": "Fira Gran Via · acceso norte",
+   "address": "Carrer del Foc, 37",
+   "area": "Barcelona / L’Hospitalet",
+   "lat": 41.3536023,
+   "lng": 2.1347763
+  },
+  "fira-mont": {
+   "name": "Fira Montjuïc",
+   "address": "Avinguda de la Reina Maria Cristina",
+   "area": "Montjuïc",
+   "lat": 41.3719298,
+   "lng": 2.1517909
+  },
+  "flona": {
+   "name": "isolutions · planta 2, mesa 28",
+   "address": "Carrer de Trafalgar, 6",
+   "area": "Ciutat Vella",
+   "lat": 41.3888632,
+   "lng": 2.1745219
+  },
+  "cotxeres": {
+   "name": "Cotxeres de Sants · planta 4",
+   "address": "Plaça de Bonet i Muixí, 7",
+   "area": "Sants",
+   "lat": 41.3752336,
+   "lng": 2.1367128
+  },
+  "king": {
+   "name": "King",
+   "address": "Carrer de la Ciutat de Granada, 150",
+   "area": "Poblenou",
+   "lat": 41.4032975,
+   "lng": 2.1919202
+  },
+  "tenis-yec": {
+   "name": "Real Club de Tenis Barcelona",
+   "address": "Passeig d’Anna Rúbies, 35",
+   "area": "Pedralbes",
+   "lat": 41.3925877,
+   "lng": 2.1175754
+  }
+ }
+}
