@@ -3,7 +3,11 @@ name: Intelect BCN · Public event feed
 on:
   workflow_dispatch:
   schedule:
+    # Twice a day: GitHub can delay or drop a scheduled run, and the app only
+    # trusts a feed checked in the last 72 hours.
     - cron: "23 7 * * *"
+      timezone: Europe/Madrid
+    - cron: "41 17 * * *"
       timezone: Europe/Madrid
 
 permissions: {}

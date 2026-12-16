@@ -128,3 +128,15 @@ def test_prior_assumes_bootstrap_only_when_branch_itself_is_missing():
     with patch.object(f, "previous_response", side_effect=[
             missing(f.CONTEXT),missing(f.CONTENT_API),missing(f.BRANCH_API)]):
         assert f.previous_remote() is None
+
+
+def test_previous_feed_from_before_a_new_source_still_loads():
+    import json
+    old = f.update(scan([BASE], ateneu="ok"), None, NOW, 45)
+    old["sources"] = [s for s in old["sources"] if s["id"] != "cccb"]
+    blob = json.dumps(old).encode()
+    with pytest.raises(ValueError, match="schema bounds"):
+        f.load_feed_bytes(blob)
+    assert f.load_feed_bytes(blob, complete=False)["events"]
+    nxt = f.update(scan(ateneu="unavailable"), f.load_feed_bytes(blob, complete=False), NOW + timedelta(days=1), 45)
+    assert {s["id"] for s in nxt["sources"]} == set(f.POLICY)

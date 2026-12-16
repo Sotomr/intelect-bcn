@@ -54,9 +54,11 @@ def test_migrate_from_snapshot():
 
 
 def test_prune_old_keys():
+    from datetime import datetime, timedelta, timezone
+    recent = datetime.now(timezone.utc) - timedelta(days=2)
     seen = {
         "old": "2020-01-01T00:00:00+00:00",
-        "new": "2026-03-01T00:00:00+00:00",
+        "new": recent.isoformat(),
     }
     out = prune_seen_keys(seen, max_age_days=30)
     assert "old" not in out

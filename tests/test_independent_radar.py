@@ -141,3 +141,39 @@ const SESSIONS = [
         <article class="tribe-events-calendar-latest-past__event">Archived material</article></div>''')
         [e] = r.cards_tribe_aep(doc,"https://ateneuenciclopedicpopular.org/activitats/llista/",self.start,self.end)
         self.assertEqual((e.date,e.time,e.end_time,e.venue),("2026-12-15","19:00","21:00","Sala Xirgu"))
+
+
+class TestNewSources(unittest.TestCase):
+    def setUp(self):
+        self.start, self.end = date(2026, 12, 13), date(2027, 1, 31)
+
+    def test_cccb_calendar_keeps_talks_and_skips_courses_and_cinema(self):
+        doc = soup('''<h2>Gener 2027</h2>
+        <div class="agenda-card-row"><span class="agenda-card-date-num">14</span>
+          <a href="https://www.cccb.org/ca/w/activitats/haraway" title="Donna Haraway i Helen Torres">
+            <span class="agenda-card-pretitle">Debats</span></a>
+          <a href="https://www.cccb.org/ca/w/activitats/odissea" title="L'Odissea">
+            <span class="agenda-card-pretitle">Cursos i tallers Institut d'Humanitats</span></a>
+          <a href="https://www.cccb.org/ca/w/activitats/circ" title="Anem al circ!">
+            <span class="agenda-card-pretitle">Audiovisuals Xcèntric</span></a>
+        </div>
+        <h2>Febrer 2027</h2>
+        <div class="agenda-card-row"><span class="agenda-card-date-num">02</span>
+          <a href="https://www.cccb.org/ca/w/activitats/later" title="Out of window">
+            <span class="agenda-card-pretitle">Debats</span></a></div>''')
+        rows = r.cccb_calendar(doc, "https://www.cccb.org/ca/calendari", self.start, self.end)
+        self.assertEqual([(d.isoformat(), t) for d, t, _ in rows], [("2027-01-14", "Donna Haraway i Helen Torres")])
+
+    def test_cccb_session_matches_exact_day_including_year(self):
+        doc = soup('<p>Data i horari</p><p>17 de desembre 18:30 - 20:00 h</p><p>14 de gener 2027 19:00 - 20:30</p><p>Preus 4 €</p>')
+        self.assertEqual(r.cccb_session(doc, date(2027, 1, 14)), ("19:00", "20:30"))
+        self.assertEqual(r.cccb_session(doc, date(2027, 1, 15)), ("", ""))
+
+    def test_ub_detail_hour_and_title_suffix(self):
+        listing = soup('''<article class="et_pb_post"><h2 class="entry-title">
+          <a href="https://lanitdelarecerca.cat/primor/">La cultura de la primor (Cafès Científics UB)</a></h2>
+          <div class="post-content-inner"><p>Barcelona | 13/01/2027 | Llibreria Altaïr (Gran Via, 616) | Experts.</p></div></article>''')
+        detail = soup("<p>Data i hora : 13/01/2027 a les 18:30 h Lloc : Llibreria Altaïr</p>")
+        with patch.object(r, "read", side_effect=[listing, detail]), patch.object(r, "sleep"):
+            [e], status, _ = r.from_cafes_ub(self.start, self.end)
+        self.assertEqual((e.title, e.time, e.venue, status), ("La cultura de la primor", "18:30", "Llibreria Altaïr", "ok"))
