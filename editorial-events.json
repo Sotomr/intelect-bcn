@@ -1,8 +1,50 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Madrid",
-  "generated_at": "2026-12-18T19:01:10.817Z",
+  "generated_at": "2026-12-18T19:30:03.130Z",
   "events": [
+    {
+      "id": "ai-engineers-bcn-20261221",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "end_time": "22:00",
+      "title": "AI Engineers Barcelona",
+      "organizer": "AI Engineers Barcelona",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "Alice Secret Garden",
+        "address": "Carrer de Pau Claris, 90",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "",
+      "summary": "Trobada de desenvolupadors i fundadors tècnics: porta un portàtil i un projecte d’IA per treballar-hi i compartir-lo.",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/mstmbvyjcqbcc/",
+      "language": ""
+    },
+    {
+      "id": "alibri-quimono-20261221",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "end_time": "",
+      "title": "La dona del quimono: presentació amb Victòria Coll",
+      "organizer": "Alibri Llibreria",
+      "kind": "charla",
+      "topic": "Literatura",
+      "venue": {
+        "name": "Alibri Llibreria",
+        "address": "Carrer de Balmes, 26",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Entrada lliure fins a completar aforament",
+      "summary": "Presentació d’una novel·la de misteri ambientada als peus del Montseny.",
+      "url": "https://www.bookish.org/eventos/3537/la-dona-del-quimono",
+      "language": ""
+    },
     {
       "id": "practical-philosophy-20261221",
       "date": "2026-12-21",
@@ -44,6 +86,90 @@
       "summary": "Presentació i conversa amb Meritxell Colell i Valentina Viso després de la pel·lícula de 2026.",
       "url": "https://cinemesgirona.cat/lejos-de-los-arboles",
       "language": ""
+    },
+    {
+      "id": "socrates-cafe-20261222",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "end_time": "21:00",
+      "title": "Sòcrates Cafè: conversa filosòfica en castellà",
+      "organizer": "Socrates Café Barcelona",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Cafè de l’Òpera",
+        "address": "La Rambla, 74",
+        "area": "Ciutat Vella",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Cal demanar una consumició",
+      "summary": "Els assistents proposen una pregunta i voten què volen discutir. No cal formació prèvia. Inscripció via Meetup.",
+      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/316833269/",
+      "language": "Castellà"
+    },
+    {
+      "id": "ai-engineers-bcn-20261228",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "end_time": "22:00",
+      "title": "AI Engineers Barcelona",
+      "organizer": "AI Engineers Barcelona",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "Alice Secret Garden",
+        "address": "Carrer de Pau Claris, 90",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "",
+      "summary": "Trobada de desenvolupadors i fundadors tècnics: porta un portàtil i un projecte d’IA per treballar-hi i compartir-lo.",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/mstmbvyjcqblc/",
+      "language": ""
+    },
+    {
+      "id": "saas-founders-20261229",
+      "date": "2026-12-29",
+      "time": "18:30",
+      "end_time": "20:30",
+      "title": "Barcelona SaaS Founders Meetup",
+      "organizer": "Barcelona SaaS Founders Circle",
+      "kind": "dialogo",
+      "topic": "Empresa y producto",
+      "venue": {
+        "name": "La Textil Collective",
+        "address": "Carrer de Casp, 33B",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Entrada gratuïta · el local demana una consumició",
+      "summary": "Trobada per a fundadors o cofundadors que desenvolupen o gestionen un SaaS. Conversa en grups petits, sobretot sobre B2B. Cal confirmar assistència.",
+      "url": "https://www.meetup.com/es-es/saas-founder-meetup/events/317836159/?eventOrigin=group_upcoming_events",
+      "language": "Anglès"
+    },
+    {
+      "id": "socrates-cafe-20261229",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "end_time": "21:00",
+      "title": "Sòcrates Cafè: conversa filosòfica en castellà",
+      "organizer": "Socrates Café Barcelona",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Cafè de l’Òpera",
+        "address": "La Rambla, 74",
+        "area": "Ciutat Vella",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Cal demanar una consumició",
+      "summary": "Els assistents proposen una pregunta i voten què volen discutir. No cal formació prèvia. Inscripció via Meetup.",
+      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/vprxwtyjcqbmc/",
+      "language": "Castellà"
     },
     {
       "id": "ai-engineers-bcn-20270104",
@@ -109,6 +235,69 @@
       "language": ""
     },
     {
+      "id": "argumenta-art-discursos-odi-20270114",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Creació i discursos d’odi: l’art com a camp de batalla",
+      "organizer": "Barcelona Districte Cultural · Argumenta",
+      "kind": "dialogo",
+      "topic": "Arte y sociedad",
+      "venue": {
+        "name": "Centre Cívic Torre Llobeta",
+        "address": "Carrer de Santa Fe, 2B",
+        "area": "Vilapicina i la Torre Llobeta",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Paula Artés, Las Huecas i Març Llinàs Belliure parlen d’estratègies artístiques contra els discursos d’odi.",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xerrada-present-continu-idees-que-travessen-creacio-i-discussio-d-odi-l-art-com-a-camp-de-batalla_99400687883.html",
+      "language": ""
+    },
+    {
+      "id": "scb-salut-mental-20270120",
+      "date": "2027-01-20",
+      "time": "16:30",
+      "end_time": "",
+      "title": "Jornada Santa Llúcia: recerca en salut mental",
+      "organizer": "Societat Catalana de Biologia",
+      "kind": "congreso",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Institut d’Estudis Catalans · Sala Pi i Sunyer",
+        "address": "Carrer del Carme, 47",
+        "area": "Raval",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Inscripció via l’IEC",
+      "summary": "Jornada de divulgació i preguntes als ponents sobre les bases biològiques i la recerca en salut mental.",
+      "url": "https://scb.iec.cat/xx-jornada-santa-llucia-recerca-en-salut-mental/",
+      "language": ""
+    },
+    {
+      "id": "orlandai-el-capital-20270120",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Taller de lectura d’El capital",
+      "organizer": "Centre Cívic Casa Orlandai",
+      "kind": "lectura",
+      "topic": "Economía",
+      "venue": {
+        "name": "Centre Cívic Casa Orlandai",
+        "address": "Carrer de Jaume Piquet, 23",
+        "area": "Sarrià",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Lectura col·lectiva de Marx, amb capítols preparats prèviament per a cada trobada. Consulta el centre per conèixer els capítols de la sessió.",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/es/detall/taller-de-lectura-el-capital_99400792519.html",
+      "language": ""
+    },
+    {
       "id": "guinardo-telescopi-20270121",
       "date": "2027-01-21",
       "time": "19:00",
@@ -169,6 +358,27 @@
       "price": "Gratuït · aforament limitat",
       "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
       "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
+      "language": ""
+    },
+    {
+      "id": "orlandai-retornar-natura-20270127",
+      "date": "2027-01-27",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Retornar la natura: renaturalitzar les ciutats",
+      "organizer": "Centre Cívic Casa Orlandai · Les Veus de la República",
+      "kind": "dialogo",
+      "topic": "Ciudad y arquitectura",
+      "venue": {
+        "name": "Centre Cívic Casa Orlandai",
+        "address": "Carrer de Jaume Piquet, 23",
+        "area": "Sarrià",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Debat amb Gisela Loran i Jordi Mazón sobre biodiversitat urbana i el cas de Viladecans.",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/es/detall/xerrada-retornar-la-natura_99400749691.html",
       "language": ""
     },
     {
