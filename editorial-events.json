@@ -205,8 +205,8 @@
         "name": "Centre Cívic Vil·la Urània",
         "address": "Carrer de Saragossa, 29",
         "area": "El Putxet i el Farró",
-        "lat": null,
-        "lng": null
+        "lat": 41.40144911965885,
+        "lng": 2.149816841793133
       },
       "price": "Gratuït · inscripció prèvia",
       "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
@@ -422,6 +422,27 @@
       "summary": "Segon programa de la carta blanca de la cineasta, amb obres com NYC RGB i Leaving Light.",
       "url": "https://www.cccb.org/ca/w/activitats/ella-escampa-els-seus-colors-pertot-arreu-les-pellicules-i-les-companyes-de-viktoria-schmid",
       "language": ""
+    },
+    {
+      "id": "guinardo-jazz-fisica-2027-01-29",
+      "title": "Com sona l’univers? Un diàleg entre jazz i física",
+      "organizer": "Centre Cívic Guinardó · IFAE",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "end_time": "",
+      "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
+      "kind": "charla",
+      "topic": "Física, mates y universo",
+      "language": "",
+      "price": "Gratuït; inscripció a partir del 14 de gener. Places no confirmades.",
+      "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
+      "venue": {
+        "name": "Centre Cívic Guinardó",
+        "address": "Ronda del Guinardó, 113–133",
+        "area": "El Guinardó",
+        "lat": 41.41607687588995,
+        "lng": 2.1733610333293782
+      }
     },
     {
       "id": "vapor-vell-techno-rebels-20270202",
