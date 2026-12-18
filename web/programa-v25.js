@@ -24,7 +24,7 @@
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
       h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'] },
       fromToday: 'Set dies',
-      checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
+      checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
       until: t => `fins a les ${t}`, tbc: 'Hora per confirmar',
       dayHead: (d, m) => `${d} ${m}`,
@@ -54,7 +54,7 @@
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
       h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'] },
       fromToday: 'Seven days',
-      checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
+      checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
       until: t => `until ${t}`, tbc: 'Time to be confirmed',
       dayHead: (d, m) => `${m} ${d}`,
@@ -356,7 +356,7 @@
   const FEED_MAX_AGE = 72 * 3600e3, FEED_MAX_BYTES = 550000;
   const SOURCE_PLACE = { ateneu: 'ateneu', cccb: 'cccb', 'tertulia-atomica': 'cccb', 'can-carol': 'carol', 'cafes-ub': 'altair' };
   const ROOM = /^(sala|auditori|aula|zona|biblioteca|jard[ií]|pati|espai)\b/i;
-  let feedChecked = null;
+  let feedChecked = null, showingFeedCache = false;
   const norm = s => String(s ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const isDay = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s);
   const isTime = s => typeof s === 'string' && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(s) ? s : '';
@@ -382,7 +382,7 @@
       }
     }
     const home = SOURCE_PLACE[sid];
-    if (home && (!venue || (sid === 'ateneu' && ROOM.test(venue)) || sid !== 'ateneu')) {
+    if (home && places[home] && (!venue || (sid === 'ateneu' && ROOM.test(venue)) || sid !== 'ateneu')) {
       if (!venue || norm(places[home]?.[0]) === v) return home;
       const key = home + '--' + v.replace(/ /g, '-').slice(0, 60);
       if (!places[key]) { const h = places[home]; places[key] = [h[0] + ', ' + venue, h[1], h[2], h[3], h[4]]; }
@@ -396,10 +396,7 @@
   const EDITORIAL = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-editorial/editorial-events.json';
   const EDITORIAL_MAX_AGE = 9 * 864e5;
   const KINDS = new Set(Object.keys(T.ca.kinds));
-  function mergeEditorial(feed) {
-    if (!feed || feed.schema_version !== 1 || feed.timezone !== 'Europe/Madrid' || !Array.isArray(feed.events) || feed.events.length > 250) throw new Error('schema');
-    const stamp = Date.parse(feed.generated_at);
-    if (!Number.isFinite(stamp) || stamp > Date.now() + 300e3 || Date.now() - stamp > EDITORIAL_MAX_AGE) throw new Error('stale');
+  function mergeEditorial(feed, fromCache) {
     const seenId = new Set(D.events.map(e => e[0]));
     const seenUrl = new Set(D.events.map(e => e[1] + ' ' + linkKey(e[12])));
     const seenTitle = new Set(D.events.map(e => e[1] + ' ' + norm(e[4])));
@@ -419,14 +416,11 @@
       }
       const end = isTime(e.end_time);
       D.events.push([id, e.date, start, end > start ? end : '', title, org, KINDS.has(e.kind) ? e.kind : 'charla',
-        str(e.topic, 60), key, str(e.language, 60), str(e.price, 160), str(e.summary, 300), url, {}]);
+        str(e.topic, 60), key, str(e.language, 60), str(e.price, 160), str(e.summary, 300), url, fromCache ? { auto: { lastKnown: true } } : {}]);
       seenId.add(id); seenUrl.add(e.date + ' ' + linkKey(url)); seenTitle.add(e.date + ' ' + norm(title));
     }
   }
-  function mergeFeed(feed) {
-    if (!feed || feed.schema_version !== 1 || feed.timezone !== 'Europe/Madrid' || !Array.isArray(feed.events) || feed.events.length > 600) throw new Error('schema');
-    const stamp = Date.parse(feed.checked_at);
-    if (!Number.isFinite(stamp) || stamp > Date.now() + 300e3 || Date.now() - stamp > FEED_MAX_AGE) throw new Error('stale');
+  function mergeFeed(feed, fromCache) {
     const seenId = new Set(D.events.map(e => e[0]));
     const seenUrl = new Set(D.events.map(e => e[1] + ' ' + linkKey(e[12])));
     const seenTitle = new Set(D.events.map(e => e[1] + ' ' + norm(e[4])));
@@ -439,12 +433,12 @@
       const doors = e.time_kind === 'doors' ? isTime(e.time) : '';
       const start = doors ? '' : isTime(e.time), end = isTime(e.end_time);
       const [kind, topic] = taxonomy(sid, title);
-      const extra = { auto: { lastKnown: e.source_status === 'last_known', doors } };
+      const extra = { auto: { lastKnown: fromCache || e.source_status === 'last_known', doors } };
       const booking = httpsUrl(e.registration_url);
       D.events.push([id, e.date, start, start && end > start ? end : '', title, org, kind, topic, placeFor(sid, str(e.venue, 170)), '', '', '', booking && booking !== url ? booking : url, extra]);
       seenId.add(id); seenUrl.add(e.date + ' ' + linkKey(url)); seenTitle.add(e.date + ' ' + norm(title));
     }
-    feedChecked = new Date(stamp);
+    if (!fromCache) feedChecked = new Date(feed.checked_at);
   }
   async function getJson(url, headers = {}) {
     const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 6000);
@@ -456,11 +450,60 @@
       return JSON.parse(raw);
     } finally { clearTimeout(timer); }
   }
+  // Keep the last successfully validated public edition per feed, never the private
+  // Site data. Measured from the publisher's verification (not the browser visit):
+  // organizer copies expire at 7 days total, editorial at 12 days total.
+  const dayMs = 864e5;
+  const feeds = [
+    { key: 'intelect-public-editorial-v1', urls: [[EDITORIAL]], stamp: 'generated_at', cap: 250,
+      fresh: EDITORIAL_MAX_AGE, expires: 12 * dayMs, merge: mergeEditorial },
+    { key: 'intelect-public-organizers-v1', urls: [[FEED], [FEED_API, { Accept: 'application/vnd.github.raw+json' }]], stamp: 'checked_at', cap: 600,
+      fresh: FEED_MAX_AGE, expires: 7 * dayMs, merge: mergeFeed },
+  ];
+  function validFeed(data, spec, maxAge) {
+    if (!data || data.schema_version !== 1 || data.timezone !== TZ || !Array.isArray(data.events) || data.events.length > spec.cap) throw new Error('schema');
+    const stamp = Date.parse(data[spec.stamp]), age = Date.now() - stamp;
+    if (!Number.isFinite(stamp) || age < -300e3 || age > maxAge) throw new Error('stale');
+    const active = [];
+    for (const e of data.events) {
+      if (e && (e.status === 'cancelled' || e.status === 'canceled' || e.source_status === 'cancelled' || e.source_status === 'canceled')) continue;
+      if (!e || !isDay(e.date) || !str(e.id, 120) || !str(e.title, 230) || !str(e.organizer, 140) || !httpsUrl(e.url)
+        || (spec.stamp === 'generated_at' ? !isTime(e.time) : !str(e.source_id, 60) || !['current', 'last_known'].includes(e.source_status))) throw new Error('row');
+      if (e.date >= TODAY) active.push(e);
+    }
+    return { schema_version: 1, timezone: TZ, [spec.stamp]: data[spec.stamp], events: active };
+  }
+  function readFeedCache(spec) {
+    try {
+      const raw = localStorage.getItem(spec.key);
+      if (!raw || raw.length > FEED_MAX_BYTES) return null;
+      const data = validFeed(JSON.parse(raw), spec, spec.expires);
+      const now = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date());
+      data.events = data.events.filter(e => e.date > TODAY || ((isTime(e.end_time) || isTime(e.time)) > now));
+      return data;
+    } catch { try { localStorage.removeItem(spec.key); } catch {} return null; }
+  }
+  async function loadPublicFeed(spec) {
+    for (const [url, headers] of spec.urls) {
+      try {
+        const data = validFeed(await getJson(url, headers), spec, spec.fresh);
+        try {
+          const raw = JSON.stringify(data);
+          if (raw.length <= FEED_MAX_BYTES) localStorage.setItem(spec.key, raw);
+          else localStorage.removeItem(spec.key);
+        } catch {}
+        return { spec, data, fromCache: false };
+      } catch {}
+    }
+    const data = readFeedCache(spec);
+    return data?.events.length ? { spec, data, fromCache: true } : null;
+  }
   function renderChecked() {
     const el = $('#feed-note');
     if (!el) return;
-    el.hidden = !feedChecked;
-    if (feedChecked) el.textContent = t().checked(new Intl.DateTimeFormat(lang === 'ca' ? 'ca-ES' : 'en-GB', { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(feedChecked));
+    el.hidden = !feedChecked && !showingFeedCache;
+    const fresh = feedChecked ? t().checked(new Intl.DateTimeFormat(lang === 'ca' ? 'ca-ES' : 'en-GB', { dateStyle: 'long', timeStyle: 'short', timeZone: TZ }).format(feedChecked)) : '';
+    el.textContent = [fresh, showingFeedCache ? t().cacheNotice : ''].filter(Boolean).join(' ');
   }
 
   /* Science, Groups and Walks pages exist only on the Sites deployment that ships data-v7.js. */
@@ -469,13 +512,14 @@
   if (/^#(mapa|guardados)$/.test(location.hash)) state.view = location.hash.slice(1);
   load();
   render();
-  Promise.allSettled([
-    getJson(EDITORIAL),
-    getJson(FEED).catch(() => getJson(FEED_API, { Accept: 'application/vnd.github.raw+json' })),
-  ]).then(([editorial, feed]) => {
-    let changed = false;
-    if (editorial.status === 'fulfilled') { try { mergeEditorial(editorial.value); changed = true; } catch {} }
-    if (feed.status === 'fulfilled') { try { mergeFeed(feed.value); changed = true; } catch {} }
-    if (changed) { load(); render(); }
+  Promise.all(feeds.map(loadPublicFeed)).then(results => {
+    const available = results.filter(Boolean);
+    // Dates seen in a fresh source win over stale duplicates in the other feed.
+    for (const entry of available.sort((a, b) => Number(a.fromCache) - Number(b.fromCache))) {
+      const before = D.events.length;
+      entry.spec.merge(entry.data, entry.fromCache);
+      if (entry.fromCache && D.events.length > before) showingFeedCache = true;
+    }
+    if (available.length) { load(); render(); }
   });
 })();
