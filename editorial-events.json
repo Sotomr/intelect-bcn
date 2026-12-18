@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Madrid",
+  "generated_at": "2026-12-18T18:58:54.825Z",
+  "events": [
+    {
+      "id": "practical-philosophy-20261221",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "end_time": "21:30",
+      "title": "Practical Philosophy Meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Bar La Bota",
+        "address": "Carrer de Blai, 29",
+        "area": "Poble-sec",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · reserva via Meetup",
+      "summary": "Debat en grup petit sobre un tema de filosofia pràctica. No cal preparar lectures. Confirma la seu a la fitxa de la sessió.",
+      "url": "https://www.meetup.com/es-es/practical-philosophy-club-barcelona/events/gcdtbvyjcqbcc/",
+      "language": ""
+    },
+    {
+      "id": "lejos-girona-colloqui-20261222",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "end_time": "",
+      "title": "Lejos de los árboles: projecció i col·loqui",
+      "organizer": "Cinemes Girona",
+      "kind": "cineforo",
+      "topic": "Cine y medios",
+      "venue": {
+        "name": "Cinemes Girona",
+        "address": "Carrer de Girona, 175",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Amb entrada",
+      "summary": "Presentació i conversa amb Meritxell Colell i Valentina Viso després de la pel·lícula de 2026.",
+      "url": "https://cinemesgirona.cat/lejos-de-los-arboles",
+      "language": ""
+    },
+    {
+      "id": "guinardo-telescopi-20270121",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Observació amb telescopi per a adults",
+      "organizer": "Centre Cívic Guinardó",
+      "kind": "taller",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Centre Cívic Guinardó",
+        "address": "Carrer de Brussel·les, 34–40",
+        "area": "Guinardó",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Observació guiada amb Jaume Mas; les inscripcions s’obren quinze dies abans i les places són limitades.",
+      "url": "https://guia.barcelona.cat/ca/detall/sessio-dobservacio-amb-telescopi-per-a-adults_99400791783.html",
+      "language": ""
+    },
+    {
+      "id": "icrea-xai-20270126",
+      "date": "2027-01-26",
+      "time": "18:00",
+      "end_time": "",
+      "title": "XAI in the physical sciences and the quest for rigor",
+      "organizer": "ICREA",
+      "kind": "charla",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "FCRI",
+        "address": "Passeig de Lluís Companys, 23",
+        "area": "Ciutat Vella",
+        "lat": null,
+        "lng": null
+      },
+      "price": "",
+      "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
+      "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
+      "language": ""
+    },
+    {
+      "id": "poblenou-quantica-20270126",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Què és real? Aproximacions a la realitat segons la física quàntica",
+      "organizer": "Biblioteques de Barcelona",
+      "kind": "charla",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Biblioteca El Poblenou – Manuel Arranz",
+        "address": "Carrer del Joncar, 35",
+        "area": "Poblenou",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · aforament limitat",
+      "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
+      "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
+      "language": ""
+    },
+    {
+      "id": "xcentric-schmid-20270128",
+      "date": "2027-01-28",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Viktoria Schmid: She Shoots Her Colours All Around (sessió 1)",
+      "organizer": "CCCB · Xcèntric",
+      "kind": "proyeccion",
+      "topic": "Arte y fotografía",
+      "venue": {
+        "name": "Auditori CCCB",
+        "address": "Carrer de Montalegre, 5",
+        "area": "Raval",
+        "lat": null,
+        "lng": null
+      },
+      "price": "5 € (general)",
+      "summary": "Primera de dues sessions de cinema experimental, amb la cineasta; inclou Rojo Žalia Blau en 35 mm.",
+      "url": "https://www.cccb.org/ca/w/activitats/ella-escampa-els-seus-colors-pertot-arreu-les-pellicules-i-les-companyes-de-viktoria-schmid",
+      "language": ""
+    },
+    {
+      "id": "xcentric-schmid-20270129",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Viktoria Schmid: She Shoots Her Colours All Around (sessió 2)",
+      "organizer": "CCCB · Xcèntric",
+      "kind": "proyeccion",
+      "topic": "Arte y fotografía",
+      "venue": {
+        "name": "Auditori CCCB",
+        "address": "Carrer de Montalegre, 5",
+        "area": "Raval",
+        "lat": null,
+        "lng": null
+      },
+      "price": "5 € (general)",
+      "summary": "Segon programa de la carta blanca de la cineasta, amb obres com NYC RGB i Leaving Light.",
+      "url": "https://www.cccb.org/ca/w/activitats/ella-escampa-els-seus-colors-pertot-arreu-les-pellicules-i-les-companyes-de-viktoria-schmid",
+      "language": ""
+    },
+    {
+      "id": "vapor-vell-techno-rebels-20270202",
+      "date": "2027-02-02",
+      "time": "18:30",
+      "end_time": "",
+      "title": "De Detroit a Berlín: club de lectura de Techno Rebels",
+      "organizer": "Biblioteques de Barcelona",
+      "kind": "lectura",
+      "topic": "Música y sonido",
+      "venue": {
+        "name": "Biblioteca Vapor Vell",
+        "address": "Passatge del Vapor Vell, 1",
+        "area": "Sants",
+        "lat": null,
+        "lng": null
+      },
+      "price": "",
+      "summary": "Primera sessió del club de lectura musical amb Eva Sebastián; debat a partir del llibre de Dan Sicko. Inscripció via la biblioteca.",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/es/clubs-de-lectura/de-detroit-berlin-literatura-techno-y-cultura-segunda-edicion-bibvaporvell",
+      "language": ""
+    }
+  ]
+}
