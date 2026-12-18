@@ -191,6 +191,20 @@
       "state": "no-future-verified",
       "checked_date": "2026-12-18",
       "last_confirmed_future_event": null
+    },
+    {
+      "organizer": "Centre Cívic Guinardó · Xerrades de ciència",
+      "url": "https://ajuntament.barcelona.cat/ccivics/guinardo/category/aula-141/xerrades-de-ciencia/",
+      "themes": [
+        "science",
+        "astronomy",
+        "participatory talks"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-29",
+      "access_note": "Use this year's dated event detail and check signup. The festival microsite may show the preceding edition."
     }
   ]
 }
