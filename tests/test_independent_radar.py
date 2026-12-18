@@ -196,3 +196,46 @@ def test_itnig_calendar_filters_expired_cancelled_and_out_of_town():
     rows, state, _ = r.itnig_calendar(Calendar.from_ical(data.encode()), date(2026, 12, 13), date(2027, 1, 31))
     assert state == "ok"
     assert [(e.title, e.time, e.end_time) for e in rows] == [("Debat amb DeepMind", "17:00", "19:00")]
+
+
+def test_icrea_requires_matching_agenda_date_and_local_venue():
+    url = "https://www.icrea.cat/test-colloquium/"
+    home = soup('<div class="col-text"><div class="date">26 Jan 2027</div>'
+                '<a href="/test-colloquium/"><h2>Explainable AI in physics</h2></a></div>')
+    d = date(2027, 1, 26)
+    assert r.icrea_links(home, d, d) == {url: (d, "Explainable AI in physics")}
+    page = soup('<div class="page-when"><p>Tuesday, 26 January 2027, 18:00h</p></div>'
+                '<div class="page-where-map"><p>FCRI, Barcelona</p></div>')
+    assert r.icrea_detail(page, url, d, "Explainable AI in physics").time == "18:00"
+    assert r.icrea_detail(page, url, date(2027, 1, 27), "Mismatched date") is None
+
+
+def test_crm_grid_ignores_breaks_and_never_guesses_multiday_times():
+    url = "https://www.crm.cat/mathematics-course/"
+    home = soup('<div class="element-wrapper"><div class="top-content">'
+                '<a href="/mathematics-course/">Mathematics in AI</a>'
+                '<div class="date">From December 17, 2026 to December 22, 2026</div></div></div>')
+    start, end = date(2026, 12, 18), date(2026, 12, 25)
+    a, b, title = r.crm_links(home, start, end)[url]
+    page = soup('<section id="schedule"><div class="crm-v3-day"><h3>Monday 21 December</h3>'
+                '<div class="crm-v3-slot is-break"><span class="crm-v3-time">11:00</span>'
+                '<div class="crm-v3-session"><strong>Break</strong></div></div>'
+                '<div class="crm-v3-slot"><span class="crm-v3-time">12:00–13:30</span>'
+                '<div class="crm-v3-session"><strong>Generative modelling</strong></div></div>'
+                '</div></section>')
+    [e] = r.crm_grid(page, url, a, b, title, start, end)
+    assert (e.date, e.time, e.end_time, e.title) == (
+        "2026-12-21", "12:00", "13:30", "Mathematics in AI: Generative modelling")
+    assert r.crm_grid(soup("<h2>All week workshop</h2>"), url, a, b, title, start, end) == []
+
+
+def test_urania_requires_an_individual_public_science_date_and_explicit_hour():
+    card = ('<div class="row-fluid border2"><h2>'
+            '<a href="/ccivics/vil.laurania/p/72368/mirant-el-cel">Xerrada: Radioastronomia</a></h2>'
+            '<p class="notice"><strong><i class="icon-time"></i> De 18 a 19.30 h<br>'
+            '<i class="icon-calendar"></i> 13/01/2027<br>Entrada gratuïta</strong></p></div>')
+    a, b = date(2027, 1, 1), date(2027, 1, 31)
+    [e] = r.urania_cards(soup(card), r.URANIA_AGENDA, a, b)
+    assert (e.date, e.time, e.end_time) == ("2027-01-13", "18:00", "19:30")
+    assert not r.urania_cards(soup(card.replace("13/01/2027", "13/01/2027 a 19/01/2027")), r.URANIA_AGENDA, a, b)
+    assert not r.urania_cards(soup(card.replace("De 18 a 19.30 h", "Hora per confirmar")), r.URANIA_AGENDA, a, b)
