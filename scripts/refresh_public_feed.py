@@ -52,6 +52,7 @@ POLICY = {
     "tertulia-atomica": ("CCCB · Tertulia Atómica", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?"),
     "biap": ("BIAP", "biap.ub.edu", r"/wp-json/tribe/events/v1/events/?", "biap.ub.edu", r"/(?:event|events)/[^/]+/?"),
     "can-carol": ("Can Carol", "cancarol.cat", r"/events(?:/[A-Za-z0-9-]+)?/?", "cancarol.cat", r"/events/[^/]+/?"),
+    "itnig": ("Itnig", "itnig.net", r"/api/events/calendar/?", "itnig.net", r"/events/(?:ev_\d+|[\da-fA-F-]{36})/?"),
     "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
 }
 EMPTY_CONFIRMS = set()  # No current parser attests that an empty listing is authoritative.
@@ -120,7 +121,7 @@ def register_url(value, sid):
     return ""
 
 
-def fetch_document(url, *, json_data=False):
+def fetch_document(url, *, json_data=False, calendar_data=False):
     """Check exact allowlisted endpoints and robots; never follow redirects."""
     u = normal_url(url, keep_query=True)
     if not u or not any(
@@ -129,12 +130,15 @@ def fetch_document(url, *, json_data=False):
         raise ValueError("outside public feed endpoint allowlist")
     if not robots_allowed(url):
         raise ValueError("robots policy prohibits this organizer endpoint")
-    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Accept": "application/json" if json_data else "text/html"})
+    accept = "text/calendar" if calendar_data else "application/json" if json_data else "text/html"
+    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Accept": accept})
     with build_opener(NoRedirect()).open(req, timeout=16) as resp:
         b = resp.read(MAX_DOCUMENT_BYTES + 1)
         if len(b) > MAX_DOCUMENT_BYTES:
             raise ValueError("organizer response exceeds bound")
         body = b.decode(resp.headers.get_content_charset() or "utf-8", errors="replace")
+    if calendar_data:
+        return b
     if json_data:
         return json.loads(body)
     from bs4 import BeautifulSoup
