@@ -2,6 +2,28 @@ name: Intelect BCN · Public event feed
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/refresh_public_feed.py
+      - scripts/independent_radar.py
+      - scripts/public_discovery.py
+      - tests/test_refresh_public_feed.py
+      - tests/test_independent_radar.py
+      - tests/test_public_discovery.py
+      - requirements.txt
+      - .github/workflows/independent-radar.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/refresh_public_feed.py
+      - scripts/independent_radar.py
+      - scripts/public_discovery.py
+      - tests/test_refresh_public_feed.py
+      - tests/test_independent_radar.py
+      - tests/test_public_discovery.py
+      - requirements.txt
+      - .github/workflows/independent-radar.yml
   schedule:
     # Twice a day: GitHub can delay or drop a scheduled run, and the app only
     # trusts a feed checked in the last 72 hours.
@@ -12,7 +34,7 @@ on:
 
 permissions: {}
 concurrency:
-  group: intelect-public-event-feed
+  group: intelect-public-event-feed-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
   cancel-in-progress: false
 
 jobs:
@@ -43,7 +65,7 @@ jobs:
           retention-days: 7
 
   publish:
-    if: github.repository == 'Sotomr/intelect-bcn' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    if: github.repository == 'Sotomr/intelect-bcn' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
     runs-on: ubuntu-latest
     timeout-minutes: 4
     needs: collect
