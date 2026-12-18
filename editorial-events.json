@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Madrid",
-  "generated_at": "2026-12-18T18:58:54.825Z",
+  "generated_at": "2026-12-18T19:01:10.817Z",
   "events": [
     {
       "id": "practical-philosophy-20261221",
@@ -43,6 +43,69 @@
       "price": "Amb entrada",
       "summary": "Presentació i conversa amb Meritxell Colell i Valentina Viso després de la pel·lícula de 2026.",
       "url": "https://cinemesgirona.cat/lejos-de-los-arboles",
+      "language": ""
+    },
+    {
+      "id": "ai-engineers-bcn-20270104",
+      "date": "2027-01-04",
+      "time": "19:00",
+      "end_time": "22:00",
+      "title": "AI Engineers Barcelona",
+      "organizer": "AI Engineers Barcelona",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "Alice Secret Garden",
+        "address": "Carrer de Pau Claris, 90",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "",
+      "summary": "Trobada pràctica per a gent que desenvolupa projectes d’IA. Porta portàtil i un projecte per compartir.",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317544006/?eventOrigin=group_upcoming_events",
+      "language": ""
+    },
+    {
+      "id": "vilaurania-radioastronomia-20270113",
+      "date": "2027-01-13",
+      "time": "18:00",
+      "end_time": "19:30",
+      "title": "Radioastronomia, ¿qué onda?",
+      "organizer": "Centre Cívic Vil·la Urània",
+      "kind": "charla",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Centre Cívic Vil·la Urània",
+        "address": "Carrer de Saragossa, 29",
+        "area": "El Putxet i el Farró",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
+      "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368",
+      "language": ""
+    },
+    {
+      "id": "ai-circle-after-20270113",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "end_time": "23:00",
+      "title": "AI AFTER: trobada de fundadors i emprenedors",
+      "organizer": "BCN: AI Circle for Entrepreneurs",
+      "kind": "dialogo",
+      "topic": "Empresa y producto",
+      "venue": {
+        "name": "Cervecería Ogham",
+        "address": "Gran Via de les Corts Catalanes, 604",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · cal RSVP",
+      "summary": "Trobada informal per parlar de projectes d’IA entre fundadors i persones que en desenvolupen. No hi ha xerrades ni presentacions.",
+      "url": "https://www.meetup.com/es-es/bcn-ai-circle-for-entrepreneurs/events/317856194/",
       "language": ""
     },
     {
