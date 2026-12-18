@@ -1,8 +1,10 @@
 /* Intelect BCN, programa setmanal (v25) */
 (() => {
   'use strict';
-  const D = window.INTELECT || { events: [], places: {} };
-  const places = D.places || {};
+  const baseEvents = Array.isArray(window.INTELECT?.events) ? window.INTELECT.events.slice() : [];
+  const basePlaces = window.INTELECT?.places || {};
+  const D = { events: baseEvents.slice() };
+  let places = { ...basePlaces };
   const SAVE_KEY = 'intelect-saved-v10';
   const LANG_KEY = 'intelect-lang';
   const RANGE_KEY = 'intelect-programme-days';
@@ -87,7 +89,7 @@
   const langText = s => { let out = clean(s); t().langs.forEach(([re, v]) => { out = out.replace(re, v); }); return cap(out); };
 
   const ymd = new Intl.DateTimeFormat('sv-SE', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' });
-  const TODAY = ymd.format(new Date());
+  let TODAY = ymd.format(new Date());
   const toDate = s => new Date(s + 'T12:00:00Z');
   const iso = d => d.toISOString().slice(0, 10);
   const addDays = (s, n) => { const d = toDate(s); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
@@ -98,10 +100,12 @@
   const year = s => toDate(s).getUTCFullYear();
 
   const GROUP_KEYS = ['todos', 'ideas', 'ciencia', 'tech', 'cultura'];
-  const groupOf = topic => {
+  const groupOf = (topic, title) => {
     const s = String(topic || '').toLowerCase();
+    // Public programmes can pair astronomy with cinema without making it a film event.
+    if (/ciencia|ciència|ingenier|enginyer|física|matemát|matemàt|universo/.test(s)
+      || /astronom[ií]|astrof[ií]sic|radioastronom|cosmolog/i.test(title || '')) return 'ciencia';
     if (/ia y datos|empresa|producto|tech/.test(s)) return 'tech';
-    if (/^ciencia$|ingenier|física|mate|universo/.test(s)) return 'ciencia';
     if (/literatura|cine|arte|música|ciudad|arquitect|medios/.test(s)) return 'cultura';
     return 'ideas';
   };
@@ -134,12 +138,12 @@
   };
   const listDays = () => [...Array(WEEK_DAYS)].map((_, i) => addDays(TODAY, i));
   const lastList = () => addDays(TODAY, state.programmeDays - 1);
-  const LAST_MAP = addDays(TODAY, MONTH_DAYS - 1);
-  const byGroup = e => state.group === 'todos' || groupOf(e.topic) === state.group;
+  const lastMap = () => addDays(TODAY, MONTH_DAYS - 1);
+  const byGroup = e => state.group === 'todos' || groupOf(e.topic, e.title) === state.group;
   const visible = () => ALL.filter(e => e.date <= lastList())
     .filter(e => state.day === 'all' || e.date === state.day)
     .filter(byGroup);
-  const mapVisible = () => ALL.filter(e => e.date <= LAST_MAP).filter(byGroup);
+  const mapVisible = () => ALL.filter(e => e.date <= lastMap()).filter(byGroup);
 
   /* ── Static texts ── */
   function applyStatic() {
@@ -152,7 +156,7 @@
 
   /* ── Masthead ── */
   function renderMast() {
-    const last = state.view === 'mapa' ? LAST_MAP : lastList();
+    const last = state.view === 'mapa' ? lastMap() : lastList();
     const n = state.view === 'guardados' ? ALL.filter(e => saved.has(e.id)).length : ALL.filter(e => e.date <= last).length;
     $('#week-range').textContent = state.view === 'guardados' ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
     $('#week-total').textContent = t().count(n);
@@ -422,16 +426,31 @@
   const EDITORIAL = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-editorial/editorial-events.json';
   const EDITORIAL_MAX_AGE = 9 * 864e5;
   const KINDS = new Set(Object.keys(T.ca.kinds));
+  // A programme URL can describe several occurrences on the same day. Keep
+  // separate times, while coalescing the same occurrence across the two feeds.
+  function occurrences() {
+    const ids = new Set(D.events.map(e => e[0])), urls = new Set(), titles = new Set();
+    const key = (date, time, value) => [date, time, value].join('|');
+    const add = (id, date, time, url, title, org) => {
+      ids.add(id);
+      if (url) urls.add(key(date, time, linkKey(url)));
+      if (title) titles.add(key(date, time, norm([org, title].join(' '))));
+    };
+    for (const e of D.events) add(e[0], e[1], e[2] || e[13]?.auto?.doors || '', e[13]?.auto?.sourceUrl || e[12], e[4], e[5]);
+    return {
+      existing: (date, time, url, title, org) => urls.has(key(date, time, linkKey(url))) || titles.has(key(date, time, norm([org, title].join(' ')))),
+      id: (preferred, date, time) => ids.has(preferred) ? preferred + '-' + date + '-' + (time || 'untimed').replace(':', '') : preferred,
+      add,
+    };
+  }
   function mergeEditorial(feed, fromCache) {
-    const seenId = new Set(D.events.map(e => e[0]));
-    const seenUrl = new Set(D.events.map(e => e[1] + ' ' + linkKey(e[12])));
-    const seenTitle = new Set(D.events.map(e => e[1] + ' ' + norm(e[4])));
+    const seen = occurrences();
     for (const e of feed.events) {
       if (!e || !isDay(e.date) || e.date < TODAY) continue;
       const title = str(e.title, 200), org = str(e.organizer, 140), url = httpsUrl(e.url), start = isTime(e.time);
       if (!title || !org || !url || !start) continue;
-      const id = 'ed-' + norm(str(e.id, 90)).replace(/ /g, '-');
-      if (seenId.has(id) || seenUrl.has(e.date + ' ' + linkKey(url)) || seenTitle.has(e.date + ' ' + norm(title))) continue;
+      if (seen.existing(e.date, start, url, title, org)) continue;
+      const id = seen.id('ed-' + norm(str(e.id, 90)).replace(/ /g, '-'), e.date, start);
       const v = e.venue && typeof e.venue === 'object' ? e.venue : {};
       const name = str(v.name, 140);
       let key = name ? placeFor('', name) : '';
@@ -443,26 +462,24 @@
       const end = isTime(e.end_time);
       D.events.push([id, e.date, start, end > start ? end : '', title, org, KINDS.has(e.kind) ? e.kind : 'charla',
         str(e.topic, 60), key, str(e.language, 60), str(e.price, 160), str(e.summary, 300), url, fromCache ? { auto: { lastKnown: true } } : {}]);
-      seenId.add(id); seenUrl.add(e.date + ' ' + linkKey(url)); seenTitle.add(e.date + ' ' + norm(title));
+      seen.add(id, e.date, start, url, title, org);
     }
   }
   function mergeFeed(feed, fromCache) {
-    const seenId = new Set(D.events.map(e => e[0]));
-    const seenUrl = new Set(D.events.map(e => e[1] + ' ' + linkKey(e[12])));
-    const seenTitle = new Set(D.events.map(e => e[1] + ' ' + norm(e[4])));
+    const seen = occurrences();
     for (const e of feed.events) {
       if (!e || !isDay(e.date) || e.date < TODAY || !['current', 'last_known'].includes(e.source_status)) continue;
       const title = str(e.title, 230), org = str(e.organizer, 140), url = httpsUrl(e.url), sid = str(e.source_id, 60);
       if (!title || !org || !url || !sid) continue;
-      const id = 'feed-' + norm(str(e.id, 120)).replace(/ /g, '-');
-      if (seenId.has(id) || seenUrl.has(e.date + ' ' + linkKey(url)) || seenTitle.has(e.date + ' ' + norm(title))) continue;
       const doors = e.time_kind === 'doors' ? isTime(e.time) : '';
-      const start = doors ? '' : isTime(e.time), end = isTime(e.end_time);
+      const start = doors ? '' : isTime(e.time), end = isTime(e.end_time), slot = start || doors;
+      if (seen.existing(e.date, slot, url, title, org)) continue;
+      const id = seen.id('feed-' + norm(str(e.id, 120)).replace(/ /g, '-'), e.date, slot);
       const [kind, topic] = taxonomy(sid, title);
-      const extra = { auto: { lastKnown: fromCache || e.source_status === 'last_known', doors } };
+      const extra = { auto: { lastKnown: fromCache || e.source_status === 'last_known', doors, sourceUrl: url } };
       const booking = httpsUrl(e.registration_url);
       D.events.push([id, e.date, start, start && end > start ? end : '', title, org, kind, topic, placeFor(sid, str(e.venue, 170)), '', '', '', booking && booking !== url ? booking : url, extra]);
-      seenId.add(id); seenUrl.add(e.date + ' ' + linkKey(url)); seenTitle.add(e.date + ' ' + norm(title));
+      seen.add(id, e.date, slot, url, title, org);
     }
     if (!fromCache) feedChecked = new Date(feed.checked_at);
   }
@@ -499,20 +516,29 @@
     }
     return { schema_version: 1, timezone: TZ, [spec.stamp]: data[spec.stamp], events: active };
   }
+  const editions = new Map(), memoryCopies = new Map();
+  function eligibleCached(data, spec) {
+    const verified = validFeed(data, spec, spec.expires);
+    const now = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date());
+    verified.events = verified.events.filter(e => e.date > TODAY || ((isTime(e.end_time) || isTime(e.time)) > now));
+    return verified;
+  }
   function readFeedCache(spec) {
+    try {
+      // The newest verified copy remains available even when storage is disabled.
+      if (memoryCopies.has(spec.key)) return eligibleCached(memoryCopies.get(spec.key), spec);
+    } catch { memoryCopies.delete(spec.key); }
     try {
       const raw = localStorage.getItem(spec.key);
       if (!raw || raw.length > FEED_MAX_BYTES) return null;
-      const data = validFeed(JSON.parse(raw), spec, spec.expires);
-      const now = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date());
-      data.events = data.events.filter(e => e.date > TODAY || ((isTime(e.end_time) || isTime(e.time)) > now));
-      return data;
+      return eligibleCached(JSON.parse(raw), spec);
     } catch { try { localStorage.removeItem(spec.key); } catch {} return null; }
   }
   async function loadPublicFeed(spec) {
     for (const [url, headers] of spec.urls) {
       try {
         const data = validFeed(await getJson(url, headers), spec, spec.fresh);
+        memoryCopies.set(spec.key, data);
         try {
           const raw = JSON.stringify(data);
           if (raw.length <= FEED_MAX_BYTES) localStorage.setItem(spec.key, raw);
@@ -536,16 +562,88 @@
   if (!window.INTELECT) document.querySelector('.more')?.remove();
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
   if (/^#(mapa|guardados)$/.test(location.hash)) state.view = location.hash.slice(1);
-  load();
-  render();
-  Promise.all(feeds.map(loadPublicFeed)).then(results => {
-    const available = results.filter(Boolean);
-    // Dates seen in a fresh source win over stale duplicates in the other feed.
+  function showEditions() {
+    D.events = baseEvents.slice();
+    places = { ...basePlaces };
+    feedChecked = null;
+    showingFeedCache = false;
+    const available = [];
+    for (const entry of editions.values()) {
+      if (!entry) continue;
+      const { spec, fromCache } = entry;
+      try {
+        const data = fromCache ? eligibleCached(entry.data, spec) : validFeed(entry.data, spec, spec.fresh);
+        available.push({ spec, data, fromCache });
+      } catch {
+        const data = readFeedCache(spec);
+        if (data?.events.length) available.push({ spec, data, fromCache: true });
+      }
+    }
+    // Fresh entries win over cached duplicates; fresh editorial keeps its richer details.
     for (const entry of available.sort((a, b) => Number(a.fromCache) - Number(b.fromCache))) {
       const before = D.events.length;
       entry.spec.merge(entry.data, entry.fromCache);
       if (entry.fromCache && D.events.length > before) showingFeedCache = true;
     }
-    if (available.length) { load(); render(); }
+    load();
+    render();
+  }
+
+  let refreshing = null, lastRefresh = -Infinity, rolloverTimer, onlineRetry;
+  const REFRESH_COOLDOWN = 60 * 1000;
+  function refreshPublic(forced = false) {
+    if (refreshing) return refreshing;
+    if (!forced && Date.now() - lastRefresh < REFRESH_COOLDOWN) return Promise.resolve();
+    lastRefresh = Date.now();
+    refreshing = Promise.all(feeds.map(loadPublicFeed)).then(results => {
+      feeds.forEach((spec, i) => editions.set(spec.key, results[i]));
+      updateCalendarDate();
+      showEditions();
+    }).finally(() => { refreshing = null; });
+    return refreshing;
+  }
+
+  function updateCalendarDate() {
+    const today = ymd.format(new Date());
+    if (today === TODAY) return false;
+    TODAY = today;
+    if (state.day !== 'all' && (state.day < TODAY || state.day > lastList())) state.day = 'all';
+    if (openId && !D.events.some(e => e[0] === openId && e[1] >= TODAY)) $('#ficha').close();
+    return true;
+  }
+  function armRollover() {
+    clearTimeout(rolloverTimer);
+    // Find Barcelona's next midnight regardless of DST or the device's timezone.
+    const now = Date.now(), today = ymd.format(new Date(now));
+    let lo = now, hi = now + 30 * 3600e3;
+    while (hi - lo > 1000) {
+      const mid = Math.floor((hi + lo) / 2);
+      if (ymd.format(new Date(mid)) === today) lo = mid;
+      else hi = mid;
+    }
+    rolloverTimer = setTimeout(() => {
+      if (!document.hidden) resumePublic();
+    }, hi - now + 200);
+  }
+  function resumePublic() {
+    const rolled = updateCalendarDate();
+    if (rolled) showEditions();
+    armRollover();
+    refreshPublic(rolled);
+  }
+
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) resumePublic(); });
+  addEventListener('pageshow', () => { if (!document.hidden) resumePublic(); });
+  addEventListener('online', () => {
+    if (document.hidden) return;
+    resumePublic();
+    // A reconnect just after a failed fetch still gets one recovery attempt.
+    if (!showingFeedCache && feeds.every(spec => editions.get(spec.key)?.fromCache === false)) return;
+    clearTimeout(onlineRetry);
+    onlineRetry = setTimeout(() => { if (!document.hidden) resumePublic(); }, REFRESH_COOLDOWN);
   });
+  load();
+  render();
+  armRollover();
+  refreshPublic();
 })();
