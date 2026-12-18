@@ -648,7 +648,7 @@ def icrea_links(doc, start, end):
 def icrea_detail(doc, url, day, title):
     when = txt(doc.select_one(".page-when p"))
     venue = txt(doc.select_one(".page-where-map p"))
-    hm = hours(when)
+    hm = labelled_hours(when)
     if (named_date(when.replace(",", " ")) != day or not hm
             or not re.search(r"\bBarcelona\b", venue, re.I)):
         return None
