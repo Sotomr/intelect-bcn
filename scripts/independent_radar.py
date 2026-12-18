@@ -633,7 +633,10 @@ def icrea_links(doc, start, end):
     rows = {}
     for card in doc.select(".col-text"):
         title = card.select_one("a[href] > h2")
-        d = named_date(txt(card.select_one(".date")))
+        try:
+            d = datetime.strptime(txt(card.select_one(".date")), "%d %b %Y").date()
+        except ValueError:
+            d = named_date(txt(card.select_one(".date")))
         if not title or not d or not start <= d <= end:
             continue
         url = absolute(ICREA_AGENDA, title.parent.get("href"))
