@@ -148,6 +148,49 @@
       "state": "usable",
       "checked_date": "2026-12-18",
       "last_confirmed_future_event": "2027-02-02"
+    },
+    {
+      "organizer": "Cafè Continental · Ateneu Barcelonès",
+      "url": "https://ateneubcn.cat/comunitat/tertulies/",
+      "themes": [
+        "young-led",
+        "debate",
+        "politics",
+        "literature"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2026-12-21",
+      "access_note": "Cafè Continental currently advertised for ages 18–30; check the current listing and registration."
+    },
+    {
+      "organizer": "Institut d’Economia de Barcelona",
+      "url": "https://ieb.ub.edu/ca/actes/",
+      "themes": [
+        "economics",
+        "policy",
+        "urban research"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-22",
+      "access_note": "Check public registration; exclude reserved IWIP sessions."
+    },
+    {
+      "organizer": "Begudes amb Classe",
+      "url": "https://begudesambclasse.cat/",
+      "themes": [
+        "young-led",
+        "debate",
+        "science",
+        "ideas"
+      ],
+      "type": "organizer-calendar",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": null
     }
   ]
 }
