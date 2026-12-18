@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 import hashlib
@@ -53,7 +54,7 @@ POLICY = {
     "can-carol": ("Can Carol", "cancarol.cat", r"/events(?:/[A-Za-z0-9-]+)?/?", "cancarol.cat", r"/events/[^/]+/?"),
     "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
 }
-EMPTY_CONFIRMS = {"begudes-official", "ateneu-enciclopedic"}
+EMPTY_CONFIRMS = set()  # No current parser attests that an empty listing is authoritative.
 INFO_FAILURE = {"unavailable", "partial", "scope_miss", "validation_rejected"}
 SOURCES_BY_NAME = {row[0]: k for k, row in POLICY.items()}
 
@@ -263,16 +264,28 @@ def update(raw, previous, now, days):
             # A structurally healthy source that returned only past sessions is still
             # not evidence that all its prior public listings were withdrawn.
             state = "scope_miss"
-        current = state in {"ok", "no_dated_candidates"}
         old = prev_sources.get(sid, {})
-        last_success = checked if current else old.get("last_success_at", "")
-        fresh_existing = iso_stamp(last_success)
-        retained = []
-        if not current and fresh_existing and now - fresh_existing <= timedelta(days=MAX_STALE_DAYS):
-            ids = {e["id"] for e in rows[sid]}
-            retained = [{**e, "source_status": "last_known"} for e in prior_rows[sid]
-                        if e["id"] not in ids and active(e, start, end, local)]
         accepted = rows[sid] if state in {"ok", "partial"} else []
+        ids = {e["id"] for e in accepted}
+        # A known slot with a newly confirmed time replaces its older time. If
+        # either listing has multiple sessions, don't guess which was changed.
+        def slot(e):
+            return e["url"], e["date"], fuzzy_token(e["title"])
+
+        new_slots = Counter(slot(e) for e in accepted)
+        active_prior = [e for e in prior_rows[sid] if active(e, start, end, local)]
+        old_slots = Counter(slot(e) for e in active_prior)
+        retained = [
+            {**e, "source_status": "last_known"}
+            for e in active_prior
+            if e["id"] not in ids
+            and not (new_slots[slot(e)] == old_slots[slot(e)] == 1)
+            and now - iso_stamp(e["verified_at"]) <= timedelta(days=MAX_STALE_DAYS)
+        ]
+        if state == "ok" and retained:
+            state = "partial"
+        current = state == "ok"
+        last_success = checked if current else old.get("last_success_at", "")
         if current or accepted:
             successes += 1
         events.extend([*accepted, *retained])
