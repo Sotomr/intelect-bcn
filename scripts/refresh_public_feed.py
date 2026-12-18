@@ -52,6 +52,10 @@ POLICY = {
     "tertulia-atomica": ("CCCB · Tertulia Atómica", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?"),
     "biap": ("BIAP", "biap.ub.edu", r"/wp-json/tribe/events/v1/events/?", "biap.ub.edu", r"/(?:event|events)/[^/]+/?"),
     "can-carol": ("Can Carol", "cancarol.cat", r"/events(?:/[A-Za-z0-9-]+)?/?", "cancarol.cat", r"/events/[^/]+/?"),
+    "icrea": ("ICREA", "www.icrea.cat", r"/(?:agenda|[a-z0-9-]+)/?", "www.icrea.cat", r"/[a-z0-9-]+/?"),
+    "crm": ("Centre de Recerca Matemàtica", "www.crm.cat", r"/(?:events-calendar|[a-z0-9-]+)/?", "www.crm.cat", r"/[a-z0-9-]+/?"),
+    "villa-urania": ("Vil·la Urània", "ajuntament.barcelona.cat", r"/ccivics/vil\.laurania/l/13/4320/activitats-de-divulgacio-cientifica/?",
+                     "ajuntament.barcelona.cat", r"/ccivics/vil\.laurania/p/\d+(?:/[a-z0-9-]+)?/?"),
     "itnig": ("Itnig", "itnig.net", r"/api/events/calendar/?", "itnig.net", r"/events/(?:ev_\d+|[\da-fA-F-]{36})/?"),
     "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
 }

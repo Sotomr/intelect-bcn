@@ -623,7 +623,151 @@ def from_itnig(start, end):
     return itnig_calendar(Calendar.from_ical(payload), start, end)
 
 
+ICREA_AGENDA = "https://www.icrea.cat/agenda/"
+CRM_AGENDA = "https://www.crm.cat/events-calendar/"
+URANIA_AGENDA = ("https://ajuntament.barcelona.cat/ccivics/vil.laurania/"
+                 "l/13/4320/activitats-de-divulgacio-cientifica")
+
+
+def icrea_links(doc, start, end):
+    rows = {}
+    for card in doc.select(".col-text"):
+        title = card.select_one("a[href] > h2")
+        try:
+            d = datetime.strptime(txt(card.select_one(".date")), "%d %b %Y").date()
+        except ValueError:
+            d = named_date(txt(card.select_one(".date")))
+        if not title or not d or not start <= d <= end:
+            continue
+        url = absolute(ICREA_AGENDA, title.parent.get("href"))
+        if url and re.fullmatch(r"/[a-z0-9-]+/?", urlsplit(url).path):
+            rows[url] = (d, txt(title))
+    return rows
+
+
+def icrea_detail(doc, url, day, title):
+    when = txt(doc.select_one(".page-when p"))
+    venue = txt(doc.select_one(".page-where-map p"))
+    hm = labelled_hours(when)
+    if (named_date(when.replace(",", " ")) != day or not hm
+            or not re.search(r"\bBarcelona\b", venue, re.I)):
+        return None
+    return make("ICREA", title, url, day, time=hm[0], venue=venue,
+                evidence="official agenda and dated colloquium detail")
+
+
+def from_icrea(start, end):
+    links = icrea_links(read(ICREA_AGENDA), start, end)
+    records, missed = [], 0
+    for url, (day, title) in list(links.items())[:12]:
+        try:
+            e = icrea_detail(read(url), url, day, title)
+        except (OSError, ValueError):
+            e = None
+        if e:
+            records.append(e)
+        else:
+            missed += 1
+    return records, ("partial" if missed else "ok"), f"{missed} missing detail schedules"
+
+
+def crm_links(doc, start, end):
+    rows = {}
+    for card in doc.select(".element-wrapper .top-content"):
+        a = card.select_one("a[href]")
+        if not a:
+            continue
+        url = absolute(CRM_AGENDA, a.get("href"))
+        if not url or not re.fullmatch(r"/[a-z0-9-]+/?", urlsplit(url).path):
+            continue
+        days = [datetime.strptime(m, "%B %d, %Y").date()
+                for m in re.findall(r"(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}",
+                                    txt(card.select_one(".date")))]
+        if days and days[0] <= end and days[-1] >= start:
+            rows[url] = (days[0], days[-1], txt(a))
+    return rows
+
+
+def crm_grid(doc, url, event_start, event_end, title, start, end):
+    records = []
+    venue = ("Centre de Recerca Matemàtica, Bellaterra" if
+             re.search(r"(?:Venue:\s*|Auditorium,\s*)Centre de Recerca Matemàtica", txt(doc), re.I) else "")
+    for day in doc.select("#schedule .crm-v3-day"):
+        label = txt(day.select_one("h3"))
+        candidates = [named_date(label, year) for year in range(event_start.year, event_end.year + 1)]
+        matching = [d for d in candidates if d and event_start <= d <= event_end and start <= d <= end]
+        if len(set(matching)) != 1:
+            continue
+        d = matching[0]
+        for slot in day.select(".crm-v3-slot:not(.is-break):not(.crm-v3-dup)"):
+            hm = hours(txt(slot.select_one(".crm-v3-time")))
+            session = txt(slot.select_one(".crm-v3-session strong"))
+            if not hm or not session:
+                continue
+            full_title = f"{title}: {session}" if fold(session) != fold(title) else title
+            e = make("Centre de Recerca Matemàtica", full_title, url, d, time=hm[0],
+                     end_time=hm[1] if len(hm) == 2 else "",
+                     venue=venue,
+                     evidence="official CRM venue calendar and individual timetable slot")
+            if e:
+                records.append(e)
+    return records
+
+
+def from_crm(start, end):
+    links = crm_links(read(CRM_AGENDA), start, end)
+    records, failed = [], 0
+    for url, (a, b, title) in list(links.items())[:12]:
+        try:
+            sleep(.25)
+            records.extend(crm_grid(read(url), url, a, b, title, start, end))
+        except (OSError, ValueError):
+            failed += 1
+    return records, ("partial" if failed else "ok"), f"{failed} failed detail fetches"
+
+
+def urania_cards(doc, base, start, end):
+    records = []
+    for card in doc.select(".row-fluid.border2"):
+        a = card.select_one("h2 a[href]")
+        notice = card.select_one("p.notice")
+        if not a or not notice or not notice.select_one(".icon-time") or not notice.select_one(".icon-calendar"):
+            continue
+        title = txt(a)
+        if not re.search(r"xerrada|astronom|taula rodona|debat|col.loqui|seminari", fold(title)):
+            continue
+        url = absolute(base, a.get("href"))
+        if not url or not re.fullmatch(r"/ccivics/vil\.laurania/p/\d+(?:/[a-z0-9-]+)?/?", urlsplit(url).path):
+            continue
+        line = txt(notice)
+        if re.search(r"cancel.lad|anul.lad|susp[eè]s", fold(line + " " + title)):
+            continue
+        dates = re.findall(r"\b\d{1,2}/\d{1,2}/\d{4}\b", line)
+        if len(dates) != 1:
+            continue  # Do not infer occurrences from a date range.
+        try:
+            d = datetime.strptime(dates[0], "%d/%m/%Y").date()
+        except ValueError:
+            continue
+        if not start <= d <= end:
+            continue
+        # The organizer labels times separately from dates, prices and signup.
+        marker = notice.select_one(".icon-time")
+        slot = clean(marker.next_sibling)
+        m = re.fullmatch(r"(?:(?:de|a les)\s+)?([01]?\d|2[0-3])(?:[:.]([0-5]\d))?(?:\s+h)?(?:\s+a\s+(?:les\s+)?([01]?\d|2[0-3])(?:[:.]([0-5]\d))?)?\s*h?", fold(slot))
+        if not m:
+            continue
+        hm = f"{int(m[1]):02d}:{m[2] or '00'}"
+        until = f"{int(m[3]):02d}:{m[4] or '00'}" if m[3] else ""
+        e = make("Vil·la Urània", title, url, d, time=hm, end_time=until,
+                 venue="Centre Cívic Vil·la Urània", evidence="official civic centre science programme")
+        if e:
+            records.append(e)
+    return records
+
+
 SOURCES = {
+    "villa-urania": (URANIA_AGENDA, urania_cards),
     "ateneu": ("https://ateneubcn.cat/programacio/", cards_ateneu),
     "begudes-official": ("https://begudesambclasse.cat/", cards_begudes),
     "deep-dive-lectures": ("https://www.deepdive-lectures.com/", cards_deep_dive),
@@ -655,6 +799,8 @@ def collect(start, end):
                  for k, (url, title, p) in TRIBE.items()})
     jobs["can-carol"] = ("https://cancarol.cat/events/", partial(from_can_carol, start, end))
     jobs["cafes-ub"] = ("https://lanitdelarecerca.cat/", partial(from_cafes_ub, start, end))
+    jobs["icrea"] = (ICREA_AGENDA, partial(from_icrea, start, end))
+    jobs["crm"] = (CRM_AGENDA, partial(from_crm, start, end))
     jobs["itnig"] = (ITNIG_CALENDAR, partial(from_itnig, start, end))
     jobs["cccb"] = ("https://www.cccb.org/ca/calendari", partial(from_cccb, start, end))
 
