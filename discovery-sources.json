@@ -205,6 +205,62 @@
       "checked_date": "2026-12-18",
       "last_confirmed_future_event": "2027-01-29",
       "access_note": "Use this year's dated event detail and check signup. The festival microsite may show the preceding edition."
+    },
+    {
+      "organizer": "CRAJ · Agenda associativa i cens juvenil",
+      "url": "https://www.crajbcn.cat/agenda-associativa/",
+      "themes": [
+        "young-led",
+        "associations",
+        "participatory events"
+      ],
+      "type": "discovery-index",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": null,
+      "access_note": "Use only to find organizer channels, not as a bulk event feed. Verify dates, age and membership on the organizer’s own page. Public directory: https://www.crajbcn.cat/cens-entitats-juvenils/."
+    },
+    {
+      "organizer": "Deba-t.org",
+      "url": "https://www.deba-t.org/que-es-deba-t-org/",
+      "themes": [
+        "young-led",
+        "open debate",
+        "politics"
+      ],
+      "type": "organizer-channel",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": null,
+      "access_note": "Distinguish open university debates from private member sessions."
+    },
+    {
+      "organizer": "Equipo Europa · Delegació de Catalunya",
+      "url": "https://equipoeuropa.org/delegacion/catalunya/",
+      "themes": [
+        "young-led",
+        "Europe",
+        "public debate"
+      ],
+      "type": "organizer-channel",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": null,
+      "access_note": "Membership activity is not public by default; require a public dated listing."
+    },
+    {
+      "organizer": "Coòpolis · JovESS",
+      "url": "https://www.bcn.coop/jovess-habits-consum/",
+      "themes": [
+        "youth",
+        "technology",
+        "cooperative economy"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-02-18",
+      "access_note": "Verify each session’s signup deadline and criteria; not all association events are open."
     }
   ]
 }
