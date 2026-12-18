@@ -687,6 +687,8 @@ def crm_links(doc, start, end):
 
 def crm_grid(doc, url, event_start, event_end, title, start, end):
     records = []
+    venue = ("Centre de Recerca Matemàtica, Bellaterra" if
+             re.search(r"(?:Venue:\s*|Auditorium,\s*)Centre de Recerca Matemàtica", txt(doc), re.I) else "")
     for day in doc.select("#schedule .crm-v3-day"):
         label = txt(day.select_one("h3"))
         candidates = [named_date(label, year) for year in range(event_start.year, event_end.year + 1)]
@@ -702,7 +704,7 @@ def crm_grid(doc, url, event_start, event_end, title, start, end):
             full_title = f"{title}: {session}" if fold(session) != fold(title) else title
             e = make("Centre de Recerca Matemàtica", full_title, url, d, time=hm[0],
                      end_time=hm[1] if len(hm) == 2 else "",
-                     venue="Centre de Recerca Matemàtica, Bellaterra",
+                     venue=venue,
                      evidence="official CRM venue calendar and individual timetable slot")
             if e:
                 records.append(e)
