@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T20:46:40.151847+00:00",
+  "checked_at": "2026-12-18T12:56:57.221170+00:00",
   "timezone": "Europe/Madrid",
   "window": {
-    "start": "2026-12-17",
-    "end": "2027-01-30"
+    "start": "2026-12-18",
+    "end": "2027-01-31"
   },
   "status": "partial",
   "events": [
@@ -21,7 +21,7 @@
       "url": "https://ateneubcn.cat/activitats/lectura-del-llibre-etica-grup-destudis-spinozians-24/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "acdaea87bfee299ff14e5955",
@@ -36,7 +36,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-de-la-versio-digital-del-diccionari-erotic-i-sexual-de-la-llengua-catalana/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "6c0b11f8aa0ea72cd336e322",
@@ -51,7 +51,7 @@
       "url": "https://ateneubcn.cat/activitats/escacs-a-la-placa-del-rei/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "59165aa9185f115792d6f604",
@@ -66,7 +66,7 @@
       "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "2337dffccf615bb21bd0e21f",
@@ -81,7 +81,7 @@
       "url": "https://cancarol.cat/events/discoforum-amb-la-murga-2/",
       "registration_url": "https://cancarol.cat/events/discoforum-amb-la-murga-2/",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "18d14461da43e18c38e69e06",
@@ -96,7 +96,7 @@
       "url": "https://ateneubcn.cat/activitats/el-retrato-de-dorian-grey-doscar-wilde-ab-llibre-forum/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "194174ea6cd6da3aed7b11f4",
@@ -111,7 +111,7 @@
       "url": "https://ateneubcn.cat/activitats/lextrema-dreta-actual-normalitzacio-i-estigma/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "277ce86c37198b325aa2f6b0",
@@ -126,7 +126,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-algorisme-orfeu-rafel-jaume/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "f98fc083bf315981025a2cb7",
@@ -141,7 +141,7 @@
       "url": "https://ateneubcn.cat/activitats/escenaris-post-29n-i-ara-que-catalunya-tertulia-cafe-continental/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "f45d759a85c69f39981afbb3",
@@ -156,7 +156,7 @@
       "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "f074e9f4b38efe733981a634",
@@ -171,7 +171,7 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-90/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "574ceff3121e8a5b0c7abf42",
@@ -186,7 +186,7 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-91/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "dfdbfa1564bd2adeb2bf4e40",
@@ -201,7 +201,7 @@
       "url": "https://lanitdelarecerca.cat/la-cultura-de-lextrema-primor-salut-pressio-estetica-i-nous-farmacs/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "375f6f630a223bace73cb405",
@@ -216,7 +216,22 @@
       "url": "https://www.deepdive-lectures.com/prologue-degee",
       "registration_url": "https://luma.com/deepdive-smart-drugs",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
+    },
+    {
+      "id": "6e7c979e65e29cb410812ed0",
+      "source_id": "ateneu",
+      "organizer": "Ateneu Barcelonès",
+      "title": "America first! Aïllacionistes versus internacionalistes",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "time_kind": "starts",
+      "end_time": "",
+      "venue": "Sala Jacint Verdaguer",
+      "url": "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "4aafa9cab9f20909e5150b75",
@@ -231,7 +246,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/donna-haraway-i-helen-torres",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "4477fc93760772cb5b3204f4",
@@ -246,7 +261,7 @@
       "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "c48b674a6bccc43c72821fa0",
@@ -261,7 +276,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/energia-nuclear-i-transicio-energetica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "963375585084db04645076c5",
@@ -276,7 +291,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/transicio-energetica-i-crisi-climatica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "59acb95e9caa6896d0059a7b",
@@ -291,7 +306,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/ultimos-especimenes-antes-de-la-extincion-de-maria-reva",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "db3964c5834d4e32cba142e4",
@@ -306,7 +321,7 @@
       "url": "https://www.deepdive-lectures.com/prologue-marfany",
       "registration_url": "https://luma.com/deepdive-designer-babies",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "82605c52d3dffea41089a123",
@@ -321,7 +336,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     },
     {
       "id": "d16757f3dcc3e8a6b4a25a8a",
@@ -336,7 +351,7 @@
       "url": "https://www.deepdive-lectures.com/prologue-ribas",
       "registration_url": "https://luma.com/where-is-everybody",
       "source_status": "current",
-      "verified_at": "2026-12-17T20:46:40.151847+00:00"
+      "verified_at": "2026-12-18T12:56:57.221170+00:00"
     }
   ],
   "sources": [
@@ -345,18 +360,18 @@
       "organizer": "Ateneu Barcelonès",
       "url": "https://ateneubcn.cat",
       "status": "ok",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
-      "count": 10
+      "count": 11
     },
     {
       "id": "begudes-official",
       "organizer": "Begudes amb Classe",
       "url": "https://begudesambclasse.cat",
       "status": "no_dated_candidates",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 0
     },
@@ -365,8 +380,8 @@
       "organizer": "Deep Dive Lectures",
       "url": "https://www.deepdive-lectures.com",
       "status": "ok",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 3
     },
@@ -375,8 +390,8 @@
       "organizer": "Ateneu Enciclopèdic Popular",
       "url": "https://ateneuenciclopedicpopular.org",
       "status": "no_dated_candidates",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 0
     },
@@ -385,7 +400,7 @@
       "organizer": "Comunitat Canòdrom",
       "url": "https://comunitat.canodrom.barcelona",
       "status": "scope_miss",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -395,8 +410,8 @@
       "organizer": "Cafès Científics UB",
       "url": "https://lanitdelarecerca.cat",
       "status": "ok",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 1
     },
@@ -405,7 +420,7 @@
       "organizer": "Laboratori de Reflexió Cultural",
       "url": "https://larc.cat",
       "status": "unavailable",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -415,8 +430,8 @@
       "organizer": "CCCB · Tertulia Atómica",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 2
     },
@@ -424,8 +439,8 @@
       "id": "biap",
       "organizer": "BIAP",
       "url": "https://biap.ub.edu",
-      "status": "scope_miss",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
+      "status": "unavailable",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -435,8 +450,8 @@
       "organizer": "Can Carol",
       "url": "https://cancarol.cat",
       "status": "ok",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 1
     },
@@ -445,8 +460,8 @@
       "organizer": "CCCB",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-17T20:46:40.151847+00:00",
-      "last_success_at": "2026-12-17T20:46:40.151847+00:00",
+      "checked_at": "2026-12-18T12:56:57.221170+00:00",
+      "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 5
     }
