@@ -140,3 +140,27 @@ def test_previous_feed_from_before_a_new_source_still_loads():
     assert f.load_feed_bytes(blob, complete=False)["events"]
     nxt = f.update(scan(ateneu="unavailable"), f.load_feed_bytes(blob, complete=False), NOW + timedelta(days=1), 45)
     assert {s["id"] for s in nxt["sources"]} == set(f.POLICY)
+
+
+def test_sparse_success_does_not_erase_a_still_future_event():
+    later = {**BASE, "date": "2026-12-24"}
+    out = f.update(scan([BASE, later], ateneu="ok"), None, NOW, 45)
+    second = f.update(scan([later], ateneu="ok"), out, NOW + timedelta(hours=5), 45)
+    assert [r["source_status"] for r in second["events"]] == ["last_known", "current"]
+    assert next(s for s in second["sources"] if s["id"] == "ateneu")["status"] == "partial"
+
+
+def test_reconfirmed_single_retimed_slot_does_not_show_old_time():
+    out = f.update(scan([BASE], ateneu="ok"), None, NOW, 45)
+    changed = {**BASE, "time": "19:30"}
+    second = f.update(scan([changed], ateneu="ok"), out, NOW + timedelta(hours=5), 45)
+    assert [r["time"] for r in second["events"]] == ["19:30"]
+
+
+def test_partial_only_records_retained_until_individual_confirmation_expires():
+    day = {**BASE, "date": "2026-12-28"}
+    out = f.update(scan([day], ateneu="partial"), None, NOW, 45)
+    second = f.update(scan(ateneu="unavailable"), out, NOW + timedelta(days=1), 45)
+    assert second["events"][0]["source_status"] == "last_known"
+    expired = f.update(scan(ateneu="unavailable"), second, NOW + timedelta(days=8), 45)
+    assert expired["events"] == []

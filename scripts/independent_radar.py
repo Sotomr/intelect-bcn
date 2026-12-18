@@ -98,15 +98,17 @@ def absolute(base, value, same_host=True):
         return ""
 
 
-def read(url, *, json_data=False):
+def read(url, *, json_data=False, calendar_data=False):
     request = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0 (public event listings)",
-                                   "Accept": "application/json" if json_data else "text/html"})
+                                   "Accept": "text/calendar" if calendar_data else "application/json" if json_data else "text/html"})
     with urlopen(request, timeout=TIMEOUT) as response:
         if not absolute(url, response.url):
             raise ValueError("unexpected redirect host")
         data = response.read(MAX_BYTES + 1)
         if len(data) > MAX_BYTES:
             raise ValueError("source exceeds maximum response size")
+        if calendar_data:
+            return data
         encoding = response.headers.get_content_charset() or "utf-8"
         decoded = data.decode(encoding, errors="replace")
         if json_data:
@@ -582,6 +584,45 @@ def from_can_carol(start, end):
     return records, ("partial" if failures else "ok"), f"{len(links)} detail pages attempted"
 
 
+ITNIG_CALENDAR = "https://itnig.net/api/events/calendar/?locale=es"
+
+
+def itnig_calendar(calendar, start, end):
+    records, invalid = [], 0
+    for component in calendar.walk("VEVENT"):
+        if clean(component.get("STATUS")).upper() == "CANCELLED":
+            continue
+        begins = getattr(component.get("DTSTART"), "dt", None)
+        if not isinstance(begins, datetime) or begins.tzinfo is None:
+            invalid += 1
+            continue
+        begins = begins.astimezone(MADRID)
+        if not start <= begins.date() <= end:
+            continue
+        title = clean(component.get("SUMMARY"))
+        url = absolute(ITNIG_CALENDAR, str(component.get("URL") or ""))
+        if not url or not re.fullmatch(r"/events/(?:ev_\d+|[\da-fA-F-]{36})/?", urlsplit(url).path) or not title:
+            invalid += 1
+            continue
+        venue = clean(component.get("LOCATION"))
+        if not re.search(r"\bbarcelona\b|\bitnig caf[eé]\b|\bpujades\b", venue, re.I):
+            continue  # The organizer also has non-Barcelona and online listings.
+        finish = getattr(component.get("DTEND"), "dt", None)
+        finish = finish.astimezone(MADRID) if isinstance(finish, datetime) and finish.tzinfo else None
+        e = make("Itnig", title, url, begins.date(), time=begins.strftime("%H:%M"),
+                 end_time=finish.strftime("%H:%M") if finish and finish.date() == begins.date() and finish > begins else "",
+                 venue=venue, registration=url, evidence="Official Itnig calendar subscription")
+        if e:
+            records.append(e)
+    return records, ("partial" if invalid else "ok"), f"{invalid} malformed calendar entries"
+
+
+def from_itnig(start, end):
+    from icalendar import Calendar
+    payload = read(ITNIG_CALENDAR, calendar_data=True)
+    return itnig_calendar(Calendar.from_ical(payload), start, end)
+
+
 SOURCES = {
     "ateneu": ("https://ateneubcn.cat/programacio/", cards_ateneu),
     "begudes-official": ("https://begudesambclasse.cat/", cards_begudes),
@@ -614,6 +655,7 @@ def collect(start, end):
                  for k, (url, title, p) in TRIBE.items()})
     jobs["can-carol"] = ("https://cancarol.cat/events/", partial(from_can_carol, start, end))
     jobs["cafes-ub"] = ("https://lanitdelarecerca.cat/", partial(from_cafes_ub, start, end))
+    jobs["itnig"] = (ITNIG_CALENDAR, partial(from_itnig, start, end))
     jobs["cccb"] = ("https://www.cccb.org/ca/calendari", partial(from_cccb, start, end))
 
     def run(job):

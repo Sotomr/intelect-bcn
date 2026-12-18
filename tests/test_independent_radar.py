@@ -177,3 +177,22 @@ class TestNewSources(unittest.TestCase):
         with patch.object(r, "read", side_effect=[listing, detail]), patch.object(r, "sleep"):
             [e], status, _ = r.from_cafes_ub(self.start, self.end)
         self.assertEqual((e.title, e.time, e.venue, status), ("La cultura de la primor", "18:30", "Llibreria Altaïr", "ok"))
+
+
+def test_itnig_calendar_filters_expired_cancelled_and_out_of_town():
+    from icalendar import Calendar
+    data = "\r\n".join(("BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Test//EN",
+        "BEGIN:VEVENT", "UID:a", "DTSTART:20261218T160000Z", "DTEND:20261218T180000Z",
+        "SUMMARY:Debat amb DeepMind", "LOCATION:Itnig Café\\, Barcelona",
+        "URL:https://itnig.net/events/63074dc0-dc7b-42c8-9649-604d1fca72f3/",
+        "END:VEVENT", "BEGIN:VEVENT", "UID:b", "DTSTART:20261218T180000Z",
+        "SUMMARY:Cancelled event", "STATUS:CANCELLED", "LOCATION:Itnig Café",
+        "URL:https://itnig.net/events/ev_2/", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:c", "DTSTART:20261218T180000Z", "SUMMARY:Another city",
+        "LOCATION:Sevilla", "URL:https://itnig.net/events/ev_3/", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:d", "DTSTART:20261212T180000Z", "SUMMARY:Past event",
+        "LOCATION:Itnig Café", "URL:https://itnig.net/events/ev_4/", "END:VEVENT",
+        "END:VCALENDAR", ""))
+    rows, state, _ = r.itnig_calendar(Calendar.from_ical(data.encode()), date(2026, 12, 13), date(2027, 1, 31))
+    assert state == "ok"
+    assert [(e.title, e.time, e.end_time) for e in rows] == [("Debat amb DeepMind", "17:00", "19:00")]
