@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "timezone": "Europe/Madrid",
+  "purpose": "Public organizer leads for weekly discovery. A source is not an event, and inclusion does not establish access or seat availability.",
+  "sources": [
+    {
+      "organizer": "AI Engineers Barcelona",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/",
+      "themes": [
+        "AI",
+        "technical founders"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-11"
+    },
+    {
+      "organizer": "Socrates Café Barcelona",
+      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/",
+      "themes": [
+        "philosophy",
+        "participant-led debate"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-05"
+    },
+    {
+      "organizer": "SaaS Founders Circle",
+      "url": "https://www.meetup.com/es-es/saas-founder-meetup/",
+      "themes": [
+        "founders",
+        "business"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2026-12-29"
+    },
+    {
+      "organizer": "Bookish / Alibri",
+      "url": "https://www.bookish.org/eventos",
+      "themes": [
+        "literature",
+        "reading"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2026-12-21"
+    },
+    {
+      "organizer": "Societat Catalana de Biologia",
+      "url": "https://scb.iec.cat/category/agenda-dactivitats/",
+      "themes": [
+        "science",
+        "neurobiology"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-20"
+    },
+    {
+      "organizer": "Casa Orlandai",
+      "url": "https://casaorlandai.cat/cicles/",
+      "themes": [
+        "economics",
+        "reading",
+        "public debate"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-20"
+    },
+    {
+      "organizer": "Vil·la Urània",
+      "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/",
+      "themes": [
+        "astronomy",
+        "science"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-13"
+    },
+    {
+      "organizer": "ICREA",
+      "url": "https://www.icrea.cat/agenda/",
+      "themes": [
+        "physics",
+        "technical AI"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": "2027-01-26"
+    },
+    {
+      "organizer": "CIDOB",
+      "url": "https://www.cidob.org/en/search?NS-search-page=results&search_content_type=event",
+      "themes": [
+        "public policy",
+        "international affairs"
+      ],
+      "type": "institute-calendar",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": null
+    },
+    {
+      "organizer": "Barcelona School of Economics",
+      "url": "https://bse.eu/research/bse-lecture-series",
+      "themes": [
+        "economics",
+        "research"
+      ],
+      "type": "institute-calendar",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-18",
+      "last_confirmed_future_event": null
+    }
+  ]
+}
