@@ -145,6 +145,8 @@ def ics(row, start, end):
         if begins.tzinfo is None:
             begins = begins.replace(tzinfo=radar.MADRID)
         begins = begins.astimezone(radar.MADRID)
+        if begins.strftime("%H:%M") == "00:00":
+            continue  # midnight is a placeholder, not a real start time
         if not start <= begins.date() <= end:
             continue
         title = radar.clean(comp.get("SUMMARY"))
@@ -175,7 +177,15 @@ def ics(row, start, end):
     return records, ("partial" if invalid and not records else "ok"), f"{invalid} entries without allowed link"
 
 
+_OFFSET = re.compile(r'("(?:startDate|endDate|doorTime)"\s*:\s*"[^"]*?)(?:Z|[+-]\d\d:?\d\d)"')
+
+
 def _ld(row, doc, base, start, end, fallback_url=""):
+    if row.get("wall_clock"):
+        # Some sites stamp local wall-clock times with a wrong UTC offset; read them as local.
+        for script in doc.select("script[type='application/ld+json']"):
+            if script.string:
+                script.string = _OFFSET.sub(r'\1"', script.string)
     out = []
     for e in radar.ld_events(doc, base, row["organizer"]):
         day = date.fromisoformat(e.date)
