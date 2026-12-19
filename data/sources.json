@@ -253,6 +253,47 @@
       "event_path": "/esdeveniments/[^/]+/?",
       "filter": "conferenc|xerrad|charla|debat|col.?loqui|taula rodona|mesa redonda|presentaci|tertuli|club de lectura|dialeg|conversa|seminari|jornad|lectio|llibre",
       "note": "Sant Andreu neighbourhood ateneu; occasional talks."
+    },
+    {
+      "id": "deeptech-talks-bcn",
+      "organizer": "DeepTech Talks Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/deeptech-barcerlona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/deeptech-barcerlona/events/[A-Za-z0-9]+/?",
+      "exclude": "afterwork|rooftop|networking drinks|party|fiesta",
+      "note": "Expert-talk tech group (Meetup public iCal, next 10 events)."
+    },
+    {
+      "id": "quantum-barcelona",
+      "organizer": "QuantumBarcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/meetup-group-quantumbarcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/meetup-group-quantumbarcelona/events/[A-Za-z0-9]+/?",
+      "exclude": "afterwork|rooftop|networking drinks|party|fiesta",
+      "note": "Expert-talk tech group (Meetup public iCal, next 10 events)."
+    },
+    {
+      "id": "python-barcelona",
+      "organizer": "Python Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/python-barcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/python-barcelona/events/[A-Za-z0-9]+/?",
+      "exclude": "afterwork|rooftop|networking drinks|party|fiesta",
+      "note": "Expert-talk tech group (Meetup public iCal, next 10 events).",
+      "filter": "talk|charla|xerrada|meetup|keynote"
+    },
+    {
+      "id": "tensorflow-barcelona",
+      "organizer": "Barcelona TensorFlow / ML Meetup",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/barcelona-machine-learning-meetup/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/barcelona-machine-learning-meetup/events/[A-Za-z0-9]+/?",
+      "exclude": "afterwork|rooftop|networking drinks|party|fiesta",
+      "note": "Expert-talk tech group (Meetup public iCal, next 10 events)."
     }
   ]
 }

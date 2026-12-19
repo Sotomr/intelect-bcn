@@ -31,20 +31,6 @@
    "group": "joven"
   },
   {
-   "name": "Nits de Pàgines",
-   "about": "Literatura · mensual · 18 a 30 años",
-   "url": "https://ateneubcn.cat/tertulies/nits_pagines/",
-   "channel": "https://linktr.ee/nitsdepagines",
-   "group": "joven"
-  },
-  {
-   "name": "Club Cronopios",
-   "about": "Filosofía · debate en un bar · 18+",
-   "url": "https://www.atrapalo.com/entradas/debate-filosofico_e4947045/",
-   "channel": "https://www.instagram.com/clubcronopios/",
-   "group": "independiente"
-  },
-  {
    "name": "Tertulia filosófica de Can Carol",
    "about": "Filosofía · barrio · conversación moderada",
    "url": "https://cancarol.cat/events/tertulia-filosofica-tardor26/",
@@ -656,6 +642,34 @@
    "about": "Ideas",
    "url": "https://scf.iec.cat/feu-vos-en-socia/",
    "group": "independiente"
+  },
+  {
+   "name": "Deep Learning Barcelona Symposium (DLBCN)",
+   "about": "IA · investigadores de Barcelona · keynote + papers NeurIPS · anual (diciembre)",
+   "url": "https://sites.google.com/view/dlbcn2026/home",
+   "channel": "https://www.upf.edu/w/deep-learning-barcelona-symposium",
+   "group": "academico"
+  },
+  {
+   "name": "ELLIS Barcelona",
+   "about": "IA · unidad ELLIS · seminarios y NeurIPS Fest",
+   "url": "https://sites.google.com/view/dlbcn2026/home",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "DeepTech Talks Barcelona",
+   "about": "IA aplicada y deep tech · ponentes expertos · inglés",
+   "url": "https://www.meetup.com/deeptech-barcerlona/",
+   "channel": "",
+   "group": "experto"
+  },
+  {
+   "name": "QuantumBarcelona",
+   "about": "Computación y física cuántica · charlas con investigadores",
+   "url": "https://www.meetup.com/meetup-group-quantumbarcelona/",
+   "channel": "",
+   "group": "experto"
   }
  ],
  "known_venues": {

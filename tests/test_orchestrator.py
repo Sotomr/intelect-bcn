@@ -162,6 +162,9 @@ def test_registry_rejects_duplicates_and_unknown_adapters(tmp_path):
 
 def test_every_registry_source_is_in_the_public_policy():
     for row in reg.load_registry():
+        if row["id"] in f.DISABLED:
+            assert row["id"] not in f.POLICY
+            continue
         assert f.POLICY[row["id"]][0] == row["organizer"]
         assert f.SOURCES_BY_NAME[row["organizer"]] == row["id"]
 
@@ -233,3 +236,24 @@ def test_health_file_round_trips_through_the_publisher_validator():
                         {"https://ateneubcn.cat/activitats/a/": {"status": "ok", "checked_at": NOW.isoformat()}}, NOW)
     assert f.validate_health(json.dumps(h).encode())["sources"]["ateneu"]["last_count"] == 1
     assert o.load_health(b"not json") == o.empty_health()
+
+
+def test_profile_hides_unwanted_topics_everywhere():
+    assert f.unwanted("Club de lectura - «El rey en la sombra», de Maaza Mengiste")
+    assert f.unwanted("'El retrato de Dorian Grey', d’Oscar Wilde [AB Llibre Fòrum]")
+    assert f.unwanted("La cultura de l’extrema primor: salut, pressió estètica i nous fàrmacs")
+    assert not f.unwanted("L’extrema dreta actual. Normalització i estigma")
+    assert not f.unwanted("Mathematics in the age of AI: AI for mathematics")
+    assert not f.unwanted("Energia nuclear i transició energètica")
+    assert "socrates-cafe-meetup" not in f.POLICY
+
+
+def test_previous_feed_with_a_retired_source_still_loads():
+    retired = {"id": "socrates-cafe-meetup", "organizer": "x", "url": "https://x", "status": "ok",
+               "checked_at": "", "last_success_at": "", "retained": 0, "count": 0}
+    base = {"source": "Ateneu Barcelonès", "title": "Debat", "url": "https://ateneubcn.cat/activitats/a/",
+            "date": "2026-12-22", "time": "19:00", "venue": "Ateneu", "evidence": "t"}
+    out = f.update({"candidates": [base], "sources": [{"id": "ateneu", "status": "ok"}]}, None, NOW, 45)
+    out["sources"].append({**retired, "checked_at": out["checked_at"]})
+    loaded = f.load_feed_bytes(json.dumps(out).encode(), complete=False)
+    assert [s["id"] for s in loaded["sources"]].count("socrates-cafe-meetup") == 0

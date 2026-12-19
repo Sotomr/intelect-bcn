@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 
 REGISTRY = Path(__file__).resolve().parents[1] / "data/sources.json"
+PROFILE = Path(__file__).resolve().parents[1] / "data/profile.json"
 ADAPTERS = {"tribe_api", "ics", "jsonld", "jsonld_detail", "json_api"}
 ID_RE = re.compile(r"[a-z0-9][a-z0-9-]{1,40}\Z")
 
@@ -55,3 +56,21 @@ def policy_rows(rows):
 def detail_fetch_rows(rows):
     """Detail pages a jsonld_detail source is allowed to open (host, path regex)."""
     return [(row["event_host"], row["event_path"]) for row in rows if row["adapter"] == "jsonld_detail"]
+
+
+def fold(value):
+    """Lowercase, accents stripped, punctuation kept (profile regexes match on this)."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(value or "").casefold())
+                   if not unicodedata.combining(c))
+
+
+def load_profile(path=PROFILE):
+    """(disabled source ids, compiled title exclusion or None) from data/profile.json."""
+    try:
+        data = json.loads(Path(path).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return frozenset(), None
+    disabled = frozenset(data.get("disabled_sources") or [])
+    patterns = [p for p in (data.get("exclude_titles") or {}).values() if p]
+    return disabled, (re.compile("|".join(f"(?:{p})" for p in patterns)) if patterns else None)
