@@ -275,6 +275,34 @@
       "checked_date": "2026-12-19",
       "last_confirmed_future_event": "2027-02-22",
       "access_note": "Use each library’s date and venue. Municipal mirrors can share a numeric event ID; count the same number and date once. Free listings may have limited capacity."
+    },
+    {
+      "organizer": "TOPLAP Barcelona",
+      "url": "https://toplap.cat/posts/upcoming_events/",
+      "themes": [
+        "live coding",
+        "electronic music",
+        "audiovisual art"
+      ],
+      "type": "organizer-channel",
+      "state": "usable",
+      "checked_date": "2026-12-19",
+      "last_confirmed_future_event": "2027-02-17",
+      "access_note": "Use explicitly dated events only; venue and participation rules vary. Feb 17 DHub performance (not a workshop): https://www.barcelona.cat/biennalartsdigitals/ca/activitats/toplap-barcelona — check ticket opening when within range."
+    },
+    {
+      "organizer": "Biennal d’Arts Digitals de Barcelona",
+      "url": "https://www.barcelona.cat/biennalartsdigitals/ca",
+      "themes": [
+        "digital arts",
+        "live coding",
+        "data sonification"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-19",
+      "last_confirmed_future_event": "2027-03-12",
+      "access_note": "Use individual event listings and recheck ticket availability. March 12 DHub performance, Erratic Weather: https://www.barcelona.cat/biennalartsdigitals/ca/activitats/maotik-erratic-weather."
     }
   ]
 }
