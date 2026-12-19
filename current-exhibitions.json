@@ -1,18 +1,9 @@
 {
  "schema_version": 1,
- "checked_at": "2026-12-19T19:57:33.770819+00:00",
+ "checked_at": "2026-12-19T23:51:14.109940+00:00",
  "timezone": "Europe/Madrid",
  "status": "current",
  "exhibitions": [
-  {
-   "id": "f0cdeaee2900860851ef",
-   "title": "Contes d'hivern",
-   "venue": "Museu d'Història de Catalunya",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101600009",
-   "source_id": "gencat-agenda-bcn"
-  },
   {
    "id": "2d6c8901891f3ddbdc38",
    "title": "Drap Art",
@@ -25,7 +16,7 @@
   {
    "id": "f267069f5e63d86efff8",
    "title": "Festival Panoràmic",
-   "venue": "La Capella",
+   "venue": "Zumzeig",
    "start": "2026-10-15",
    "end": "2026-12-27",
    "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101900003",
