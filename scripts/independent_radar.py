@@ -282,6 +282,9 @@ def cccb_sessions(doc, base, start, end):
             d = named_date(match[1], year)
             if d and first <= d <= last:
                 names[d] = clean(match[2]).rstrip(".")
+    # Surface the organizer’s own reservation link; the public feed validates it.
+    links = doc.select('a[href^="https://entrades.cccb.org/muslinkIV/index.jsp?"]')
+    registration = next((a["href"] for a in links if "codiActiv=" in a["href"]), "")
     titles = doc.select("li .mp-listitem-title")
     records = []
     for t in titles:
@@ -294,7 +297,8 @@ def cccb_sessions(doc, base, start, end):
                 continue
             if e := make("CCCB · Tertulia Atómica", names[d], base, d, time=hs[0],
                          end_time=hs[1] if len(hs) > 1 else "", venue="CCCB",
-                         format="Tertulia participativa", evidence="official cycle dates and session timetable"):
+                         registration=registration, format="Tertulia participativa",
+                         evidence="official cycle dates and session timetable"):
                 records.append(e)
     return records
 

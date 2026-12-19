@@ -164,3 +164,25 @@ def test_partial_only_records_retained_until_individual_confirmation_expires():
     assert second["events"][0]["source_status"] == "last_known"
     expired = f.update(scan(ateneu="unavailable"), second, NOW + timedelta(days=8), 45)
     assert expired["events"] == []
+
+def test_cccb_reservation_narrow_public_validation_keeps_occurrence_identity():
+    base = "https://entrades.cccb.org/muslinkIV/index.jsp"
+    official = base + "?codiActiv=545&lang=1&nom_cache=CCCB&property=CCCB"
+    sid = "tertulia-atomica"
+    assert f.register_url(base+"?lang=1&codiActiv=545&property=CCCB&nom_cache=CCCB", sid) == official
+    spanish = official.replace("lang=1", "lang=2")
+    assert f.register_url(spanish, sid) == spanish
+    for bad in (official+"&redirect=https://example.com", official+"&codiActiv=546",
+                official.replace("lang=1", "lang=9"),
+                official+"#other", official.replace("545", "abc"),
+                official.replace("entrades.cccb.org", "entrades.cccb.org.example.com"),
+                official.replace("property=CCCB", "property=OTHER")):
+        assert f.register_url(bad, sid) == ""
+    assert f.register_url(official, "ateneu") == ""
+
+    row = {**BASE, "source":"CCCB · Tertulia Atómica", "venue":"CCCB",
+           "url":"https://www.cccb.org/es/w/actividades/tertulia-atomica"}
+    old = f.update(scan([row], **{sid:"ok"}), None, NOW, 45)
+    new = f.update(scan([{**row, "registration":spanish}], **{sid:"ok"}), old, NOW, 45)
+    assert f.validate(new)["events"][0]["registration_url"] == spanish
+    assert old["events"][0]["id"] == new["events"][0]["id"]
