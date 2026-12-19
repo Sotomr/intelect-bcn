@@ -1,0 +1,57 @@
+"""Load data/sources.json (standard library only: the publisher imports this)."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+
+REGISTRY = Path(__file__).resolve().parents[1] / "data/sources.json"
+ADAPTERS = {"tribe_api", "ics", "jsonld", "jsonld_detail", "json_api"}
+ID_RE = re.compile(r"[a-z0-9][a-z0-9-]{1,40}\Z")
+
+
+def load_registry(path=REGISTRY):
+    """Return the enabled registry rows, refusing anything ambiguous."""
+    try:
+        rows = json.loads(Path(path).read_text(encoding="utf-8"))["sources"]
+    except FileNotFoundError:
+        return []
+    seen_ids, seen_names, out = set(), set(), []
+    for row in rows:
+        if not row.get("enabled", True):
+            continue
+        sid, name = row.get("id", ""), row.get("organizer", "")
+        if not ID_RE.fullmatch(sid) or sid in seen_ids or not name or name in seen_names:
+            raise ValueError(f"invalid or duplicate registry source: {sid!r}")
+        if row.get("adapter") not in ADAPTERS:
+            raise ValueError(f"{sid}: unknown adapter {row.get('adapter')!r}")
+        u = urlsplit(row.get("url", ""))
+        if u.scheme != "https" or not u.hostname or not row.get("event_host") or not row.get("event_path"):
+            raise ValueError(f"{sid}: url, event_host and event_path are required")
+        if row.get("fallback_url") and not re.fullmatch(row["event_path"], urlsplit(row["fallback_url"]).path):
+            raise ValueError(f"{sid}: fallback_url must satisfy event_path")
+        for key in ("event_path", "filter", "exclude", "detail_link_regex"):
+            if row.get(key):
+                re.compile(row[key])
+        seen_ids.add(sid)
+        seen_names.add(name)
+        out.append(row)
+    return out
+
+
+def policy_rows(rows):
+    """(organizer, fetch host, crawl path regex, event host, event path) per source."""
+    out = {}
+    for row in rows:
+        u = urlsplit(row["url"])
+        out[row["id"]] = (row["organizer"], u.hostname, re.escape(u.path or "/"),
+                          row["event_host"], row["event_path"])
+    return out
+
+
+def detail_fetch_rows(rows):
+    """Detail pages a jsonld_detail source is allowed to open (host, path regex)."""
+    return [(row["event_host"], row["event_path"]) for row in rows if row["adapter"] == "jsonld_detail"]

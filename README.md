@@ -27,6 +27,8 @@ El **catàleg complet** de totes les fonts previstes (ETSO) i el seu estat (`int
 
 El digest va **per temes** (filosofia, política, ciència…), barrejant totes les fonts; cada línia indica el pipeline (`Guia BCN`, `CCCB`, `RSS·iec`, etc.).
 
+**Feed públic de la web:** el recull un orquestador amb reintents, comprovació d’enllaços, registre de salut i alertes automàtiques; per afegir una web n’hi ha prou amb una entrada a `data/sources.json`. Veure `docs/ORQUESTRACIO.md`.
+
 Documentació: `docs/FONTS.md`, preferències IA: `docs/AI_CONTEXT.md`.
 
 Pots afegir URLs a `RSS_FEEDS` o nous mòduls a `src/scrapers/` i registrar-los a `src/main.py`.
