@@ -261,6 +261,20 @@
       "checked_date": "2026-12-18",
       "last_confirmed_future_event": "2027-02-18",
       "access_note": "Verify each session’s signup deadline and criteria; not all association events are open."
+    },
+    {
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/activitats/cicles-tematics/que-es-real",
+      "themes": [
+        "philosophy",
+        "society",
+        "AI and photography"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-19",
+      "last_confirmed_future_event": "2027-02-22",
+      "access_note": "Use each library’s date and venue. Municipal mirrors can share a numeric event ID; count the same number and date once. Free listings may have limited capacity."
     }
   ]
 }
