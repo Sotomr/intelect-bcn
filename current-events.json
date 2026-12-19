@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T12:26:28.239211+00:00",
+  "checked_at": "2026-12-19T13:53:30.866101+00:00",
   "timezone": "Europe/Madrid",
   "window": {
     "start": "2026-12-19",
@@ -8,6 +8,21 @@
   },
   "status": "partial",
   "events": [
+    {
+      "id": "c5d41e2dda1389a3b2117d08",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "[ENGLISH] SATURDAY / Cafè de l'Òpera - Philosophy Meetup: 17h - 18:30",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "time_kind": "starts",
+      "end_time": "18:30",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/317630032/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
     {
       "id": "18d14461da43e18c38e69e06",
       "source_id": "ateneu",
@@ -21,7 +36,22 @@
       "url": "https://ateneubcn.cat/activitats/el-retrato-de-dorian-grey-doscar-wilde-ab-llibre-forum/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "88b5d9852078bd2469c44547",
+      "source_id": "ateneu-harmonia",
+      "organizer": "Ateneu L'Harmonia",
+      "title": "Jornada d’Autodefensa Feminista",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "time_kind": "starts",
+      "end_time": "20:00",
+      "venue": "Ateneu L&#8217;Harmonia",
+      "url": "https://ateneuharmonia.cat/esdeveniments/jornada-dautodefensa-feminista/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "414eb2203d6bef7f0a3bba7e",
@@ -36,7 +66,7 @@
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "e0a3092c3e7952cd7afbf691",
@@ -51,7 +81,7 @@
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "194174ea6cd6da3aed7b11f4",
@@ -66,7 +96,7 @@
       "url": "https://ateneubcn.cat/activitats/lextrema-dreta-actual-normalitzacio-i-estigma/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "277ce86c37198b325aa2f6b0",
@@ -81,7 +111,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-algorisme-orfeu-rafel-jaume/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "f98fc083bf315981025a2cb7",
@@ -96,7 +126,37 @@
       "url": "https://ateneubcn.cat/activitats/escenaris-post-29n-i-ara-que-catalunya-tertulia-cafe-continental/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "7f35201c34696642e8a5f87e",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/317839682/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "7e501f5d9e0cb8634cd02939",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "!ENGLISH! MONDAY DOUBLE SESSION / CAFE - Philosophy Meetup: 19:30h - 21h",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/316833268/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "1e7a34db8d3d0ebe5a1589ba",
@@ -111,7 +171,7 @@
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "a4f5a06c93eb0a8b21499db8",
@@ -126,7 +186,22 @@
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "ac32e4891ed693ecbcf50f8b",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "¡ESPAÑOL! MARTES / CAFÉ - Meetup de filosofía - 19:30h - 21h",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/316833269/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "f45d759a85c69f39981afbb3",
@@ -141,7 +216,7 @@
       "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "f074e9f4b38efe733981a634",
@@ -156,7 +231,97 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-90/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "03dbec37d89e78535d077950",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "ENGLISH! WEDNESDAY / The Central House - Philosophy Meetup: 19:30h - 21h",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/316833270/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "8c9f5ff00e570ac0cb316161",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "!ENGLISH! THURSDAY / Opera Cafe - Philosophy Meetup: 19:30h - 21:00",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/316833271/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "4e2f45ca15b4b7e356736f8c",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "BILINGÜE CATALÀ/ESPANYOL Meetup de filosofia. Máximo absoluto de 20 personas.",
+      "date": "2026-12-25",
+      "time": "19:15",
+      "time_kind": "starts",
+      "end_time": "20:45",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/316833272/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "55f8ede170412e36dcc1881a",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvyjcqblc/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "222ad303299196d2a9526087",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "!ENGLISH! MONDAY DOUBLE SESSION / CAFE - Philosophy Meetup: 19:30h - 21h",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/317621956/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "5fd1373ef3cc1b4b2a7f327d",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "¡ESPAÑOL! MARTES / CAFÉ - Meetup de filosofía - 19:30h - 21h",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/317765350/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "574ceff3121e8a5b0c7abf42",
@@ -171,7 +336,97 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-91/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "56b15cb3891e20912fc77e8d",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "ENGLISH! WEDNESDAY / The Central House - Philosophy Meetup: 19:30h - 21h",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/317778931/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "ab9f68dd95c25e2b124bcde8",
+      "source_id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "title": "!ENGLISH! THURSDAY / Opera Cafe - Philosophy Meetup: 19:30h - 21:00",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/317792065/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "5bf9ff9353285b52b32f2628",
+      "source_id": "meetup-literario-bcn",
+      "organizer": "Meetup Literario en Barcelona",
+      "title": "Meetup Literario - Encuentro lectores y escritores",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "time_kind": "starts",
+      "end_time": "13:00",
+      "venue": "",
+      "url": "https://www.meetup.com/meetup-literario-en-barcelona/events/317808539/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "1eed748db15d044a2efb0d37",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2027-01-04",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbgb/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "f0ecee1946d91549f67c68be",
+      "source_id": "books-politics-philosophy-meetup",
+      "organizer": "Books, Politics and Philosophy Club",
+      "title": "Book Club. Discussion of selected books",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "time_kind": "starts",
+      "end_time": "18:00",
+      "venue": "",
+      "url": "https://www.meetup.com/books-politics-and-philosophy-club/events/317540657/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "65e4933f6d79acefb04fa4e7",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2027-01-11",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbpb/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "eaf5ddcc3286b20d2f120700",
@@ -186,7 +441,7 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "dfdbfa1564bd2adeb2bf4e40",
@@ -201,7 +456,7 @@
       "url": "https://lanitdelarecerca.cat/la-cultura-de-lextrema-primor-salut-pressio-estetica-i-nous-farmacs/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "375f6f630a223bace73cb405",
@@ -216,7 +471,37 @@
       "url": "https://www.deepdive-lectures.com/prologue-degee",
       "registration_url": "https://luma.com/deepdive-smart-drugs",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "65eff077aadcac77d6fd59b9",
+      "source_id": "design-dialogues-luma",
+      "organizer": "Design Dialogues (Barcelona)",
+      "title": "An Intimate Dialogue",
+      "date": "2027-01-13",
+      "time": "18:30",
+      "time_kind": "starts",
+      "end_time": "20:30",
+      "venue": "Cafè de l'Arquitecte",
+      "url": "https://luma.com/wfaij1o9",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "ce482dd988af2b6af3aaa07c",
+      "source_id": "casa-orlandai",
+      "organizer": "Casa Orlandai",
+      "title": "Argumenta: Literatura i dol. Lectures per a una pèrdua",
+      "date": "2027-01-13",
+      "time": "20:00",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "Sala J. V. Foix",
+      "url": "https://casaorlandai.cat/activitats/argumenta-literatura-i-dol-lectures-per-a-una-perdua/",
+      "registration_url": "https://casaorlandai.cat/activitats/argumenta-literatura-i-dol-lectures-per-a-una-perdua/",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "6e7c979e65e29cb410812ed0",
@@ -231,7 +516,7 @@
       "url": "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "4aafa9cab9f20909e5150b75",
@@ -246,7 +531,52 @@
       "url": "https://www.cccb.org/ca/w/activitats/donna-haraway-i-helen-torres",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "77ddc2bb94d6811f40bd415a",
+      "source_id": "good-books-club-meetup",
+      "organizer": "The Good Books Club",
+      "title": "Tour literario por España : Asturias",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/the-good-books-club/events/317430652/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "d6e4cb099e3fb38a2bcbeef1",
+      "source_id": "club-lectura-feminista-meetup",
+      "organizer": "Club de Lectura Feminista en Barcelona",
+      "title": "Club de lectura - «El rey en la sombra», de Maaza Mengiste",
+      "date": "2027-01-15",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:00",
+      "venue": "",
+      "url": "https://www.meetup.com/club-de-lectura-feminista-en-barcelona/events/317482343/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "cc09ff0e4415841160e2f680",
+      "source_id": "meetup-literario-bcn",
+      "organizer": "Meetup Literario en Barcelona",
+      "title": "Meetup Literario - Encuentro lectores y escritores",
+      "date": "2027-01-16",
+      "time": "11:00",
+      "time_kind": "starts",
+      "end_time": "13:00",
+      "venue": "",
+      "url": "https://www.meetup.com/meetup-literario-en-barcelona/events/zdjtzsykccbvb/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "4477fc93760772cb5b3204f4",
@@ -261,7 +591,37 @@
       "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica",
       "registration_url": "https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv=545&lang=2&nom_cache=CCCB&property=CCCB",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "98e2b0fe96f8f72fe833878c",
+      "source_id": "paso-ligero-meetup",
+      "organizer": "Paso Ligero (escuela de literatura)",
+      "title": "Club: Las formas de la ausencia en la literatura latinoamericana (5 sesiones)",
+      "date": "2027-01-16",
+      "time": "12:00",
+      "time_kind": "starts",
+      "end_time": "14:00",
+      "venue": "",
+      "url": "https://www.meetup.com/paso-ligero-una-escuela-de-literatura-y-edicion/events/317736723/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "e18edd9ae5b39c65e7af1175",
+      "source_id": "climate-book-club-meetup",
+      "organizer": "Let's Talk About Climate Change (Barcelona)",
+      "title": "Climate Action Book Club: I Eat the Stars by Sarah Wilson",
+      "date": "2027-01-16",
+      "time": "16:00",
+      "time_kind": "starts",
+      "end_time": "17:30",
+      "venue": "",
+      "url": "https://www.meetup.com/lets-talk-about-climate-change/events/317134207/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "8d3108e8c0e8438f03144483",
@@ -276,7 +636,7 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72400/ciencia-in-progress-xerrada-horoscops-genetics-podem-predir-com-som-els-humans-a-traves-de-ladn",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "c48b674a6bccc43c72821fa0",
@@ -291,7 +651,22 @@
       "url": "https://www.cccb.org/ca/w/activitats/energia-nuclear-i-transicio-energetica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "a00552c6669d94f07674bb0b",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2027-01-18",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbxb/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "963375585084db04645076c5",
@@ -306,7 +681,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/transicio-energetica-i-crisi-climatica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "59acb95e9caa6896d0059a7b",
@@ -321,7 +696,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/ultimos-especimenes-antes-de-la-extincion-de-maria-reva",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "db3964c5834d4e32cba142e4",
@@ -336,7 +711,37 @@
       "url": "https://www.deepdive-lectures.com/prologue-marfany",
       "registration_url": "https://luma.com/deepdive-designer-babies",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "084022f118194cbb18c81942",
+      "source_id": "museu-ciencies",
+      "organizer": "Museu de Ciències Naturals de Barcelona",
+      "title": "El big-bang: què sabem de la història de l’Univers?",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "time_kind": "starts",
+      "end_time": "20:00",
+      "venue": "Centre Martorell d'Exposicions",
+      "url": "https://museuciencies.cat/activitats/2027-01-21_club/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "c5902b1a299bc97e49d13cf9",
+      "source_id": "ibec",
+      "organizer": "Institut de Bioenginyeria de Catalunya (IBEC)",
+      "title": "Ibec Seminar. Eva Maria Novoa",
+      "date": "2027-01-22",
+      "time": "10:00",
+      "time_kind": "starts",
+      "end_time": "11:00",
+      "venue": "Sala Dolors Aleu, Cluster II, IBEC",
+      "url": "https://ibecbarcelona.eu/event/ibec-seminar-eva-novoa/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "642f8e2330e4c5e5e5afa331",
@@ -351,7 +756,22 @@
       "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "e11dd0bc74bea09b75bfca02",
+      "source_id": "design-dialogues-luma",
+      "organizer": "Design Dialogues (Barcelona)",
+      "title": "Design Dialogues: A Book Conversation on Speculative Everything",
+      "date": "2027-01-25",
+      "time": "18:00",
+      "time_kind": "starts",
+      "end_time": "19:30",
+      "venue": "Backstory English Bookshop",
+      "url": "https://luma.com/qka3vk0j",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "2e69cdefb1e2a417448e57d1",
@@ -366,7 +786,22 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72374/ciencia-in-progress-xerrada-lunivers-i-lastronomia-vistos-pel-cinema",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "de7da37baee51ce25fae26f0",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2027-01-25",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbhc/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "bd4c9a30f158d6cbcc0d0462",
@@ -381,7 +816,7 @@
       "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "e98cf85b5430760a12dd5518",
@@ -396,7 +831,7 @@
       "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "56af77ffd1f254376bbfeb47",
@@ -411,7 +846,22 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72369/mirant-el-cel-xerrada-enginyeria-espacial-feta-per-estudiants",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "c5f9c9626c5031b0889f9fcf",
+      "source_id": "casa-asia",
+      "organizer": "Casa Àsia",
+      "title": "Encuentro con la escritora Liu Ying: «Hermana», una mirada a la China contemporánea",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "time_kind": "starts",
+      "end_time": "20:00",
+      "venue": "Fundació Institut Confuci Barcelona Carrer d'Elisabets, 10 Barcelona",
+      "url": "https://www.casaasia.es/actividad/encuentro-con-la-escritora-liu-ying-hermana-una-mirada-a-la-china-contemporanea/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "82605c52d3dffea41089a123",
@@ -426,7 +876,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "d16757f3dcc3e8a6b4a25a8a",
@@ -441,7 +891,52 @@
       "url": "https://www.deepdive-lectures.com/prologue-ribas",
       "registration_url": "https://luma.com/where-is-everybody",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "16f7c5759c891f91e4166218",
+      "source_id": "reading-women-meetup",
+      "organizer": "Reading Women Bookclub Barcelona",
+      "title": "The Dispossessed by Ursula K. Le Guin",
+      "date": "2027-01-29",
+      "time": "18:00",
+      "time_kind": "starts",
+      "end_time": "20:00",
+      "venue": "",
+      "url": "https://www.meetup.com/reading-women-bookclub/events/317848523/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "1cf33031868f35dbf42654c0",
+      "source_id": "charlas-filosofia-meetup",
+      "organizer": "Charlas de Filosofía Barcelona",
+      "title": "Confucio: Filosofía para no perder el rumbo ético",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/charlasdefilosofiabarcelona/events/317839759/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "47c0731c2096a5afd1c8b77e",
+      "source_id": "meetup-literario-bcn",
+      "organizer": "Meetup Literario en Barcelona",
+      "title": "Meetup Literario - Encuentro lectores y escritores",
+      "date": "2027-01-30",
+      "time": "11:00",
+      "time_kind": "starts",
+      "end_time": "13:00",
+      "venue": "",
+      "url": "https://www.meetup.com/meetup-literario-en-barcelona/events/zdjtzsykccbnc/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     },
     {
       "id": "2085118481f33c2d0a2e119b",
@@ -456,7 +951,22 @@
       "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-19T12:26:28.239211+00:00"
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
+    },
+    {
+      "id": "10f4e69b0a1ec639bda77809",
+      "source_id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "title": "Practical Philosophy Meetup - Barcelona 🇪🇸",
+      "date": "2027-02-01",
+      "time": "19:30",
+      "time_kind": "starts",
+      "end_time": "21:30",
+      "venue": "",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykcdbcb/",
+      "registration_url": "",
+      "source_status": "current",
+      "verified_at": "2026-12-19T13:53:30.866101+00:00"
     }
   ],
   "sources": [
@@ -465,8 +975,8 @@
       "organizer": "Ateneu Barcelonès",
       "url": "https://ateneubcn.cat",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 8
     },
@@ -475,7 +985,7 @@
       "organizer": "Begudes amb Classe",
       "url": "https://begudesambclasse.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 0
@@ -485,8 +995,8 @@
       "organizer": "Deep Dive Lectures",
       "url": "https://www.deepdive-lectures.com",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 3
     },
@@ -495,7 +1005,7 @@
       "organizer": "Ateneu Enciclopèdic Popular",
       "url": "https://ateneuenciclopedicpopular.org",
       "status": "scope_miss",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 0
@@ -505,7 +1015,7 @@
       "organizer": "Comunitat Canòdrom",
       "url": "https://comunitat.canodrom.barcelona",
       "status": "scope_miss",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -515,8 +1025,8 @@
       "organizer": "Cafès Científics UB",
       "url": "https://lanitdelarecerca.cat",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 1
     },
@@ -525,7 +1035,7 @@
       "organizer": "Laboratori de Reflexió Cultural",
       "url": "https://larc.cat",
       "status": "unavailable",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -535,8 +1045,8 @@
       "organizer": "CCCB · Tertulia Atómica",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 1
     },
@@ -545,7 +1055,7 @@
       "organizer": "BIAP",
       "url": "https://biap.ub.edu",
       "status": "scope_miss",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -555,7 +1065,7 @@
       "organizer": "Can Carol",
       "url": "https://cancarol.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "2026-12-19T06:47:48.787466+00:00",
       "retained": 0,
       "count": 0
@@ -565,8 +1075,8 @@
       "organizer": "ICREA",
       "url": "https://www.icrea.cat",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 1
     },
@@ -575,8 +1085,8 @@
       "organizer": "Centre de Recerca Matemàtica",
       "url": "https://www.crm.cat",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 7
     },
@@ -585,8 +1095,8 @@
       "organizer": "Vil·la Urània",
       "url": "https://ajuntament.barcelona.cat",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 4
     },
@@ -595,7 +1105,7 @@
       "organizer": "Itnig",
       "url": "https://itnig.net",
       "status": "scope_miss",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -605,10 +1115,220 @@
       "organizer": "CCCB",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-19T12:26:28.239211+00:00",
-      "last_success_at": "2026-12-19T12:26:28.239211+00:00",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 5
+    },
+    {
+      "id": "gencat-agenda-bcn",
+      "organizer": "Agenda Cultural de Catalunya (Generalitat)",
+      "url": "https://analisi.transparenciacatalunya.cat",
+      "status": "scope_miss",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "",
+      "retained": 0,
+      "count": 0
+    },
+    {
+      "id": "llibreria-byron",
+      "organizer": "Llibreria Byron",
+      "url": "https://www.llibreriabyron.com",
+      "status": "unavailable",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "",
+      "retained": 0,
+      "count": 0
+    },
+    {
+      "id": "casa-orlandai",
+      "organizer": "Casa Orlandai",
+      "url": "https://casaorlandai.cat",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 10
+    },
+    {
+      "id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 7
+    },
+    {
+      "id": "charlas-filosofia-meetup",
+      "organizer": "Charlas de Filosofía Barcelona",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "meetup-literario-bcn",
+      "organizer": "Meetup Literario en Barcelona",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 3
+    },
+    {
+      "id": "good-books-club-meetup",
+      "organizer": "The Good Books Club",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "books-politics-philosophy-meetup",
+      "organizer": "Books, Politics and Philosophy Club",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "club-lectura-feminista-meetup",
+      "organizer": "Club de Lectura Feminista en Barcelona",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "reading-women-meetup",
+      "organizer": "Reading Women Bookclub Barcelona",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "paso-ligero-meetup",
+      "organizer": "Paso Ligero (escuela de literatura)",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "climate-book-club-meetup",
+      "organizer": "Let's Talk About Climate Change (Barcelona)",
+      "url": "https://www.meetup.com",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "design-dialogues-luma",
+      "organizer": "Design Dialogues (Barcelona)",
+      "url": "https://api.lu.ma",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 2
+    },
+    {
+      "id": "casa-asia",
+      "organizer": "Casa Àsia",
+      "url": "https://www.casaasia.es",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "museu-ciencies",
+      "organizer": "Museu de Ciències Naturals de Barcelona",
+      "url": "https://museuciencies.cat",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "imf-csic",
+      "organizer": "Institució Milà i Fontanals (CSIC)",
+      "url": "https://www.imf.csic.es",
+      "status": "unavailable",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "",
+      "retained": 0,
+      "count": 0
+    },
+    {
+      "id": "racba",
+      "organizer": "Reial Acadèmia Catalana de Belles Arts de Sant Jordi",
+      "url": "https://www.racba.org",
+      "status": "scope_miss",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "",
+      "retained": 0,
+      "count": 0
+    },
+    {
+      "id": "upc",
+      "organizer": "Universitat Politècnica de Catalunya",
+      "url": "https://www.upc.edu",
+      "status": "scope_miss",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "",
+      "retained": 0,
+      "count": 0
+    },
+    {
+      "id": "ibec",
+      "organizer": "Institut de Bioenginyeria de Catalunya (IBEC)",
+      "url": "https://ibecbarcelona.eu",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
+    },
+    {
+      "id": "ateneu-harmonia",
+      "organizer": "Ateneu L'Harmonia",
+      "url": "https://www.ateneuharmonia.cat",
+      "status": "ok",
+      "checked_at": "2026-12-19T13:53:30.866101+00:00",
+      "last_success_at": "2026-12-19T13:53:30.866101+00:00",
+      "retained": 0,
+      "count": 1
     }
   ]
 }

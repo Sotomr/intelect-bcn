@@ -1,0 +1,750 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-19T13:53:30.866101+00:00",
+ "sources": {
+  "ateneu": {
+   "organizer": "Ateneu Barcelonès",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 8,
+   "retained": 0,
+   "counts": [
+    8
+   ],
+   "note": "",
+   "seconds": 3.3
+  },
+  "begudes-official": {
+   "organizer": "Begudes amb Classe",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "",
+   "seconds": 1.5
+  },
+  "deep-dive-lectures": {
+   "organizer": "Deep Dive Lectures",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 3,
+   "retained": 0,
+   "counts": [
+    3
+   ],
+   "note": "",
+   "seconds": 0.4
+  },
+  "ateneu-enciclopedic": {
+   "organizer": "Ateneu Enciclopèdic Popular",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "",
+   "seconds": 4.7
+  },
+  "canodrom": {
+   "organizer": "Comunitat Canòdrom",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "",
+   "seconds": 2.1
+  },
+  "cafes-ub": {
+   "organizer": "Cafès Científics UB",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "1 detail pages attempted",
+   "seconds": 5.2
+  },
+  "larc": {
+   "organizer": "Laboratori de Reflexió Cultural",
+   "status": "unavailable",
+   "consecutive_failures": 1,
+   "last_ok_at": "",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "Restricted: robots policy unavailable (no page fetched)",
+   "seconds": 0.5
+  },
+  "tertulia-atomica": {
+   "organizer": "CCCB · Tertulia Atómica",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "",
+   "seconds": 1.2
+  },
+  "biap": {
+   "organizer": "BIAP",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "",
+   "seconds": 2.4
+  },
+  "can-carol": {
+   "organizer": "Can Carol",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "2 detail pages attempted",
+   "seconds": 5.9
+  },
+  "icrea": {
+   "organizer": "ICREA",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 missing detail schedules",
+   "seconds": 3.9
+  },
+  "crm": {
+   "organizer": "Centre de Recerca Matemàtica",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 7,
+   "retained": 0,
+   "counts": [
+    7
+   ],
+   "note": "0 failed detail fetches",
+   "seconds": 12.2
+  },
+  "villa-urania": {
+   "organizer": "Vil·la Urània",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 4,
+   "retained": 0,
+   "counts": [
+    4
+   ],
+   "note": "",
+   "seconds": 0.8
+  },
+  "itnig": {
+   "organizer": "Itnig",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "0 malformed calendar entries",
+   "seconds": 0.7
+  },
+  "cccb": {
+   "organizer": "CCCB",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 5,
+   "retained": 0,
+   "counts": [
+    5
+   ],
+   "note": "5 activity pages attempted",
+   "seconds": 8.5
+  },
+  "gencat-agenda-bcn": {
+   "organizer": "Agenda Cultural de Catalunya (Generalitat)",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "",
+   "seconds": 1.6
+  },
+  "llibreria-byron": {
+   "organizer": "Llibreria Byron",
+   "status": "unavailable",
+   "consecutive_failures": 1,
+   "last_ok_at": "",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "ValueError: robots policy prohibits this organizer endpoint",
+   "seconds": 0.6
+  },
+  "casa-orlandai": {
+   "organizer": "Casa Orlandai",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "",
+   "seconds": 0.5
+  },
+  "socrates-cafe-meetup": {
+   "organizer": "Socrates Cafe Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 10,
+   "retained": 0,
+   "counts": [
+    10
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.6
+  },
+  "practical-philosophy-meetup": {
+   "organizer": "Practical Philosophy Club Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 7,
+   "retained": 0,
+   "counts": [
+    7
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.8
+  },
+  "charlas-filosofia-meetup": {
+   "organizer": "Charlas de Filosofía Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.3
+  },
+  "meetup-literario-bcn": {
+   "organizer": "Meetup Literario en Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 3,
+   "retained": 0,
+   "counts": [
+    3
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.3
+  },
+  "good-books-club-meetup": {
+   "organizer": "The Good Books Club",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "books-politics-philosophy-meetup": {
+   "organizer": "Books, Politics and Philosophy Club",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "club-lectura-feminista-meetup": {
+   "organizer": "Club de Lectura Feminista en Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.2
+  },
+  "reading-women-meetup": {
+   "organizer": "Reading Women Bookclub Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "paso-ligero-meetup": {
+   "organizer": "Paso Ligero (escuela de literatura)",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "climate-book-club-meetup": {
+   "organizer": "Let's Talk About Climate Change (Barcelona)",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.2
+  },
+  "design-dialogues-luma": {
+   "organizer": "Design Dialogues (Barcelona)",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 2,
+   "retained": 0,
+   "counts": [
+    2
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.3
+  },
+  "casa-asia": {
+   "organizer": "Casa Àsia",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "",
+   "seconds": 1.5
+  },
+  "museu-ciencies": {
+   "organizer": "Museu de Ciències Naturals de Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 4.0
+  },
+  "imf-csic": {
+   "organizer": "Institució Milà i Fontanals (CSIC)",
+   "status": "unavailable",
+   "consecutive_failures": 1,
+   "last_ok_at": "",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "Restricted: robots policy unavailable (no page fetched)",
+   "seconds": 9.1
+  },
+  "racba": {
+   "organizer": "Reial Acadèmia Catalana de Belles Arts de Sant Jordi",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "",
+   "seconds": 40.9
+  },
+  "upc": {
+   "organizer": "Universitat Politècnica de Catalunya",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 3.2
+  },
+  "ibec": {
+   "organizer": "Institut de Bioenginyeria de Catalunya (IBEC)",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "",
+   "seconds": 1.2
+  },
+  "ateneu-harmonia": {
+   "organizer": "Ateneu L'Harmonia",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T13:53:30.866101+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "",
+   "seconds": 4.7
+  }
+ },
+ "links": {
+  "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72369/mirant-el-cel-xerrada-enginyeria-espacial-feta-per-estudiants": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72374/ciencia-in-progress-xerrada-lunivers-i-lastronomia-vistos-pel-cinema": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72400/ciencia-in-progress-xerrada-horoscops-genetics-podem-predir-com-som-els-humans-a-traves-de-ladn": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/el-retrato-de-dorian-grey-doscar-wilde-ab-llibre-forum/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/escacs-a-la-placa-del-rei/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/escenaris-post-29n-i-ara-que-catalunya-tertulia-cafe-continental/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/lextrema-dreta-actual-normalitzacio-i-estigma/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/presentacio-algorisme-orfeu-rafel-jaume/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/tertulia-el-prego-90/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneubcn.cat/activitats/tertulia-el-prego-91/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ateneuharmonia.cat/esdeveniments/jornada-dautodefensa-feminista/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://cancarol.cat/events/discoforum-amb-la-murga-2/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://casaorlandai.cat/activitats/argumenta-literatura-i-dol-lectures-per-a-una-perdua/": {
+   "status": "unknown",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv=545&lang=2&nom_cache=CCCB&property=CCCB": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://entrades.cccb.org/muslinkIV/index.jsp?nom_cache=CCCB&property=CCCB&lang=2&codiActiv=545": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://ibecbarcelona.eu/event/ibec-seminar-eva-novoa/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://lanitdelarecerca.cat/la-cultura-de-lextrema-primor-salut-pressio-estetica-i-nous-farmacs/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://luma.com/deepdive-designer-babies": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://luma.com/deepdive-smart-drugs": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://luma.com/qka3vk0j": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://luma.com/wfaij1o9": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://luma.com/where-is-everybody": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://museuciencies.cat/activitats/2027-01-21_club/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.casaasia.es/actividad/encuentro-con-la-escritora-liu-ying-hermana-una-mirada-a-la-china-contemporanea/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.cccb.org/ca/w/activitats/donna-haraway-i-helen-torres": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.cccb.org/ca/w/activitats/energia-nuclear-i-transicio-energetica": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.cccb.org/ca/w/activitats/transicio-energetica-i-crisi-climatica": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.cccb.org/ca/w/activitats/ultimos-especimenes-antes-de-la-extincion-de-maria-reva": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.cccb.org/es/w/actividades/tertulia-atomica": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.crm.cat/mathematics-in-the-age-of-ai/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.deepdive-lectures.com/prologue-degee": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.deepdive-lectures.com/prologue-marfany": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.deepdive-lectures.com/prologue-ribas": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/books-politics-and-philosophy-club/events/317540657/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/charlasdefilosofiabarcelona/events/317839759/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/club-de-lectura-feminista-en-barcelona/events/317482343/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/lets-talk-about-climate-change/events/317134207/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/meetup-literario-en-barcelona/events/317808539/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/meetup-literario-en-barcelona/events/zdjtzsykccbnc/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/meetup-literario-en-barcelona/events/zdjtzsykccbvb/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/paso-ligero-una-escuela-de-literatura-y-edicion/events/317736723/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/317839682/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvyjcqblc/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbgb/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbhc/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbpb/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykccbxb/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/practical-philosophy-club-barcelona/events/gcdtbvykcdbcb/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/reading-women-bookclub/events/317848523/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/316833268/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/316833269/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/316833270/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/316833271/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/316833272/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/317621956/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/317630032/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/317765350/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/317778931/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/socrates-cafe-barcelona/events/317792065/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://www.meetup.com/the-good-books-club/events/317430652/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-12-19",
+   "sources_total": 36,
+   "sources_ok": 33,
+   "sources_with_events": 24,
+   "events": 64,
+   "dead_links_removed": 0
+  }
+ ]
+}
