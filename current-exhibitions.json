@@ -1,0 +1,656 @@
+{
+ "schema_version": 1,
+ "checked_at": "2026-12-19T14:54:17.070431+00:00",
+ "timezone": "Europe/Madrid",
+ "status": "current",
+ "exhibitions": [
+  {
+   "id": "f0cdeaee2900860851ef",
+   "title": "Contes d'hivern",
+   "venue": "Museu d'Història de Catalunya",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101600009",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "2d6c8901891f3ddbdc38",
+   "title": "Drap Art",
+   "venue": "Reial Cercle Artístic",
+   "start": "2026-11-17",
+   "end": "2026-12-21",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120100049",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "f267069f5e63d86efff8",
+   "title": "Festival Panoràmic",
+   "venue": "La Capella",
+   "start": "2026-10-15",
+   "end": "2026-12-27",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101900003",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "57d6ff46e3d1965c360c",
+   "title": "Intramurs. El bressol de l’arquitectura moderna a Catalunya (1872-1962)",
+   "venue": "Edifici Històric de la Universitat de Barcelona",
+   "start": "2026-04-16",
+   "end": "2026-12-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260304037",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "69ce2ec403b4c7f79159",
+   "title": "Latent structures",
+   "venue": "Casa Batlló",
+   "start": "2026-01-22",
+   "end": "2026-12-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251024004",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "9d3e971a4b8f3a7ac897",
+   "title": "Milicià ferit: el rescat d'una obra insalvable",
+   "venue": "Museu Nacional d'Art de Catalunya",
+   "start": "2026-05-07",
+   "end": "2026-12-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026072800020",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "f4a396815d42863c2c7d",
+   "title": "Ressonàncies. La ciutat que ressona",
+   "venue": "Museu del Disseny de Barcelona",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120400019",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "740f48e6089b1b0d1dd1",
+   "title": "Sim, el dibuix i la guerra",
+   "venue": "Museu Nacional d'Art de Catalunya (MNAC)",
+   "start": "2026-05-08",
+   "end": "2026-12-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251007024",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "9417dbf16d36033c5701",
+   "title": "Ciutats en trànsit. Repensar per regenerar",
+   "venue": "Palau Robert",
+   "start": "2026-09-17",
+   "end": "2027-01-08",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092100010",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "df411ca2749889178d4c",
+   "title": "Filant la natura: els tapissos de Maria Assumpció Raventós",
+   "venue": "Fundació Felícia Fuster",
+   "start": "2026-11-12",
+   "end": "2027-01-08",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110900006",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "cd7d7117d090b6a61db7",
+   "title": "Pau Casals, música per la pau",
+   "venue": "Palau Robert",
+   "start": "2026-10-21",
+   "end": "2027-01-10",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026102000055",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "17f1d208d4001f47a6fe",
+   "title": "Una força del passat",
+   "venue": "CaixaForum Barcelona",
+   "start": "2026-09-23",
+   "end": "2027-01-10",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092800003",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "a09cd3d2931e0c70adae",
+   "title": "Constel·lació Safari",
+   "venue": "Can Safari",
+   "start": "2026-12-11",
+   "end": "2027-01-11",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026121000028",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "dfb49e5f82221a5094e7",
+   "title": "Contrainformació: Video-nou / Servei de vídeo comunitari",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-07-09",
+   "end": "2027-01-11",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026070300007",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "e8ca30d5dc6c5e844b2b",
+   "title": "Ecos. Vídeos de la donació de la Fundació Han Nefkens",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-07-09",
+   "end": "2027-01-11",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026070300008",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "afcc576dd4229bee4979",
+   "title": "Pere Portabella: la mirada compromesa",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-07-09",
+   "end": "2027-01-11",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026070300010",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "7446dc7e6bc4e249bc2b",
+   "title": "American Images",
+   "venue": "KBr Fundación Mapfre",
+   "start": "2026-10-01",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092900035",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "922478664283b5c4ab2a",
+   "title": "Anna Moreno. La tercera torsió",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-02-05",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251112014",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "158c11317848a67c6dd8",
+   "title": "Basel Abbas i Ruanne Abou-Rahme",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-02-13",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251112011",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "9ed3fd7a0b7e6983a52c",
+   "title": "Cossos d'agua",
+   "venue": "Museu Marítim de Barcelona",
+   "start": "2026-10-19",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500053",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "c492cac50caa0a20b2e3",
+   "title": "Divided",
+   "venue": "Fundació Joan Miró - Centre d'Estudis d'Art Contemporani",
+   "start": "2026-07-14",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092800010",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "37c945716bbe9da0704a",
+   "title": "Heat Shimmer, Hips Quiver, Open Smother, Lipped Lover",
+   "venue": "La Capella",
+   "start": "2026-10-22",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026093000008",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "c8bef44f0476da3d905c",
+   "title": "Infància en exili, infància sagrada",
+   "venue": "Museu Diocesà de Barcelona",
+   "start": "2026-10-01",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112600005",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "614e0e8015d829a11bda",
+   "title": "L'horitzó abstracte",
+   "venue": "Espais Volart - Fundació Vila Casas",
+   "start": "2026-09-16",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026091600030",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "63f6cd988d94891e38a3",
+   "title": "Tèrbol. Territori i visions submarines",
+   "venue": "Museu d'Arqueologia de Catalunya",
+   "start": "2026-06-11",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260605049",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "9fa888a0fede441593f3",
+   "title": "Un teatre Lliure",
+   "venue": "Palau Robert",
+   "start": "2026-09-22",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092800017",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "8baff87c4a516b93d693",
+   "title": "de Josep Maria de Sucre",
+   "venue": "Espais Volart - Fundació Vila Casas",
+   "start": "2026-09-16",
+   "end": "2027-01-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026091600028",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "b68d4e348062140c6a2f",
+   "title": "Anselm Kiefer",
+   "venue": "La Pedrera - Casa Milà",
+   "start": "2026-10-02",
+   "end": "2027-01-24",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092100019",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "376b3de1b1375f11dda0",
+   "title": "Josep M. Castellet, personatge en grup",
+   "venue": "Palau Robert",
+   "start": "2026-10-13",
+   "end": "2027-01-24",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101600001",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "50a0945c48d1e0aadf46",
+   "title": "Llum Led",
+   "venue": "Fundació Joan Miró - Centre d'Estudis d'Art Contemporani",
+   "start": "2026-11-14",
+   "end": "2027-01-24",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111300024",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "f0dc4cb4d29dc4577279",
+   "title": "Boom Crash Candy Crush",
+   "venue": "Santa Mònica",
+   "start": "2026-10-28",
+   "end": "2027-01-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026100700023",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "3159cb285b08ad9eaac5",
+   "title": "Gaudí-Miró-Gomis: Deconstructed",
+   "venue": "Casa Batlló",
+   "start": "2026-07-08",
+   "end": "2027-01-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260623021",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "e1d55ed77ac828b8fd9d",
+   "title": "Instrumental Baschet. La utopia resonant",
+   "venue": "Museu de la Música de Barcelona",
+   "start": "2026-04-17",
+   "end": "2027-01-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260507015",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "e16c301225cb45445178",
+   "title": "La Pia Almoina de Barcelona. El domini feudal de la caritat",
+   "venue": "Museu Diocesà de Barcelona",
+   "start": "2026-11-03",
+   "end": "2027-01-31",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112600008",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "45ec9355eb97f39c72ac",
+   "title": "Pessebre de Nadal al Monestir de Pedralbes",
+   "venue": "Museu Monestir de Pedralbes",
+   "start": "2026-12-12",
+   "end": "2027-02-02",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300022",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "94ef5295c62d33843fcb",
+   "title": "Emancipacions",
+   "venue": "Fundació Foto Colectania",
+   "start": "2026-10-08",
+   "end": "2027-02-07",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092800008",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "a87a974586c8c338222b",
+   "title": "Espais Esportius, Memòria Viva",
+   "venue": "Museu Olímpic i de l'Esport Joan Antoni Samaranch",
+   "start": "2026-06-16",
+   "end": "2027-02-07",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026100200036",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "9b5c2f0f75e3b2f580ba",
+   "title": "L'aire que balla a la boca",
+   "venue": "Museu Can Framis",
+   "start": "2026-10-27",
+   "end": "2027-02-07",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300058",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "73e3f55bf324e3b36362",
+   "title": "La guerra continua",
+   "venue": "MEAM, Museu Europeu d'Art Modern",
+   "start": "2026-11-06",
+   "end": "2027-02-07",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110200015",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "4661aa4db9de4566efa1",
+   "title": "És que encara no hi ha prou ulls a la cara?",
+   "venue": "Museu Can Framis",
+   "start": "2026-11-10",
+   "end": "2027-02-07",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300049",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "de13fb5c7f7518e3ca8e",
+   "title": "Music for a problem",
+   "venue": "Museu de la Música de Barcelona",
+   "start": "2026-10-29",
+   "end": "2027-02-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111700035",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "e04f0b7c381276ab183a",
+   "title": "Pau Casals a Puerto Rico. Un arxiu inèdit",
+   "venue": "Museu de la Música de Barcelona",
+   "start": "2026-10-27",
+   "end": "2027-02-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026102700017",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "27deb26d9ab3d60b4d4c",
+   "title": "Charlotte Perriand. La llibertat de repensar el món",
+   "venue": "Fundació Joan Miró - Centre d'Estudis d'Art Contemporani",
+   "start": "2026-10-09",
+   "end": "2027-02-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026091800016",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "38b1a90c960df977b08e",
+   "title": "La Seat: Fàbrica de Transformacions",
+   "venue": "Centre d'Interpretació del Castell de Montjuïc",
+   "start": "2026-06-05",
+   "end": "2027-02-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260611028",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "57e8a1a2ef605887e14f",
+   "title": "Picasso i l’arquitectura",
+   "venue": "Museu Picasso de Barcelona",
+   "start": "2026-11-20",
+   "end": "2027-03-07",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026072700003",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "21c5585a2a3e9ab5acbd",
+   "title": "André Ricard. Disseny en ús",
+   "venue": "Museu del Disseny de Barcelona",
+   "start": "2026-10-29",
+   "end": "2027-03-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026100100007",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "84fae63e052985f008fe",
+   "title": "Asunción Bastida. Barcelona i l'alta costura",
+   "venue": "Museu del Disseny de Barcelona",
+   "start": "2026-11-04",
+   "end": "2027-03-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026102200039",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "0326c7e0a4e310f7fbae",
+   "title": "La Cuina de Frankfurt (1926 – 2026). Disseny i gènere a l'espai domèstic",
+   "venue": "Museu del Disseny de Barcelona",
+   "start": "2026-11-18",
+   "end": "2027-03-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112600004",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "89b94b5aa2941c47aee1",
+   "title": "Mostra d’obres d’Aurèlia Muñoz",
+   "venue": "Museu del Disseny de Barcelona",
+   "start": "2026-11-10",
+   "end": "2027-03-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260519003",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "df627129dbc614a4a085",
+   "title": "Vectors. Art digital per pensar el futur",
+   "venue": "Museu del Disseny de Barcelona",
+   "start": "2026-11-25",
+   "end": "2027-03-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111600039",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "0f9e651f913aa6ae0e87",
+   "title": "Viatge en el temps per les Drassanes Reials de Barcelona",
+   "venue": "Museu Marítim de Barcelona",
+   "start": "2026-07-17",
+   "end": "2027-03-14",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026070600024",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "62b58707f50d16180de0",
+   "title": "30 anys de música normal",
+   "venue": "La Virreina Centre de la Imatge",
+   "start": "2026-11-14",
+   "end": "2027-03-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111700027",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "5fc972bdb19e63f3f391",
+   "title": "Arxiu Icària.Poblenou 1987-1992",
+   "venue": "La Virreina Centre de la Imatge",
+   "start": "2026-10-31",
+   "end": "2027-03-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026093000011",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "a5f95daa94f7bbaa259d",
+   "title": "Nora Aurrekoetxea",
+   "venue": "Fabra i Coats - Fàbrica de Creació",
+   "start": "2026-10-24",
+   "end": "2027-03-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026070900014",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "71294f9b04a3fbf73e8a",
+   "title": "Randa Maroufi",
+   "venue": "Fabra i Coats - Fàbrica de Creació",
+   "start": "2026-10-24",
+   "end": "2027-03-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026070900013",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "8e1ed9488b518e40bb5d",
+   "title": "Totes les nostres vides",
+   "venue": "La Virreina Centre de la Imatge",
+   "start": "2026-11-14",
+   "end": "2027-03-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111700023",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "d3436a49ad2e62d97853",
+   "title": "Una història americana",
+   "venue": "La Virreina Centre de la Imatge",
+   "start": "2026-10-31",
+   "end": "2027-03-28",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026093000010",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "6b4114261b79d723937e",
+   "title": "Aurèlia Muñoz. Ens",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-11-05",
+   "end": "2027-03-29",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026072400019",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "41e8ee0e192999121fa3",
+   "title": "Ocells-estels",
+   "venue": "MACBA - Museu d'Art Contemporani de Barcelona",
+   "start": "2026-04-13",
+   "end": "2027-03-29",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260504004",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "6c2091d52a3e421d4969",
+   "title": "Així és la guerra...",
+   "venue": "Museu d'Història de Catalunya",
+   "start": "2026-12-11",
+   "end": "2027-04-04",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120900041",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "f298df821f64ad92b642",
+   "title": "Jujol 400 metres",
+   "venue": "Museu Nacional d'Art de Catalunya",
+   "start": "2026-12-16",
+   "end": "2027-04-11",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026121000018",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "cd61fde8a109e6d94c1d",
+   "title": "Trames. Obres tradicionals i creacions contemporànies americanes",
+   "venue": "Museu Etnològic i de Cultures del Món",
+   "start": "2026-09-18",
+   "end": "2027-04-25",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026100200032",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "076a51fadac583ed8908",
+   "title": "Ona Balló. El viatge invers. Un fresc sonor al romànic",
+   "venue": "Museu Nacional d'Art de Catalunya",
+   "start": "2026-11-12",
+   "end": "2027-04-30",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110600022",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "3c4b088a47e4813f0d9d",
+   "title": "L'era atòmica",
+   "venue": "Centre de Cultura Contemporània de Barcelona - CCCB",
+   "start": "2026-11-26",
+   "end": "2027-05-17",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026072900011",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "959bfd2b08d264ebe953",
+   "title": "Marta Povo. La poètica de la llum",
+   "venue": "Arxiu Fotogràfic de Barcelona",
+   "start": "2026-11-19",
+   "end": "2027-05-23",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112400007",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "ec69575e12307647f45d",
+   "title": "Subirachs sacre",
+   "venue": "Museu Frederic Marès",
+   "start": "2026-12-03",
+   "end": "2027-05-23",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120100003",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "f08f986381d782902135",
+   "title": "Gaudí, orígens. Forjant la tradició",
+   "venue": "Museu Etnològic i de Cultures del Món",
+   "start": "2026-07-16",
+   "end": "2027-05-25",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026072700002",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "9cb9c87eae0ad3add110",
+   "title": "Mapes i mars",
+   "venue": "Museu Marítim de Barcelona",
+   "start": "2026-12-16",
+   "end": "2027-09-12",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120900039",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "100ece3ece8cfcee018f",
+   "title": "Taurons. Els guardians de l'oceà",
+   "venue": "Cosmocaixa Barcelona - Museu de la Ciència de la Fundació Bancària \"La Caixa\"",
+   "start": "2026-10-22",
+   "end": "2027-09-26",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026092800006",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "2ced9e91b87b84b69a64",
+   "title": "Francesc Vidal i Jevellí al Palau Güell. Interiors i mobles",
+   "venue": "Palau Güell",
+   "start": "2026-11-01",
+   "end": "2027-09-30",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251024033",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "32d8a865d1b5b88c5968",
+   "title": "La invenció del temps",
+   "venue": "Museu de Ciències Naturals de Barcelona (Centre Martorell d'Exposicions)",
+   "start": "2025-12-13",
+   "end": "2027-09-30",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251217007",
+   "source_id": "gencat-agenda-bcn"
+  },
+  {
+   "id": "8eede7ff34f13f52582b",
+   "title": "Joan Miró. Cercles",
+   "venue": "Fundació Joan Miró - Centre d'Estudis d'Art Contemporani",
+   "start": "2026-03-13",
+   "end": "2028-03-12",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260309001",
+   "source_id": "gencat-agenda-bcn"
+  }
+ ]
+}

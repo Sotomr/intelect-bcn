@@ -1,46 +1,49 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T14:28:04.617199+00:00",
+ "updated_at": "2026-12-19T14:54:01.707979+00:00",
  "sources": {
   "ateneu": {
    "organizer": "Ateneu Barcelonès",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 6,
    "retained": 0,
    "counts": [
     8,
     6,
+    6,
     6
    ],
    "note": "",
-   "seconds": 3.4
+   "seconds": 3.5
   },
   "begudes-official": {
    "organizer": "Begudes amb Classe",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 0.9
+   "seconds": 1.0
   },
   "deep-dive-lectures": {
    "organizer": "Deep Dive Lectures",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 2,
    "retained": 0,
    "counts": [
     3,
+    2,
     2,
     2
    ],
@@ -51,146 +54,156 @@
    "organizer": "Ateneu Enciclopèdic Popular",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 1.5
+   "seconds": 4.0
   },
   "cafes-ub": {
    "organizer": "Cafès Científics UB",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     1,
     0,
+    0,
     0
    ],
    "note": "1 detail pages attempted",
-   "seconds": 6.6
+   "seconds": 6.1
   },
   "tertulia-atomica": {
    "organizer": "CCCB · Tertulia Atómica",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
     1,
     1,
+    1,
     1
    ],
    "note": "",
-   "seconds": 1.6
+   "seconds": 1.8
   },
   "biap": {
    "organizer": "BIAP",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 2.4
+   "seconds": 3.0
   },
   "can-carol": {
    "organizer": "Can Carol",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0
    ],
    "note": "2 detail pages attempted",
-   "seconds": 6.3
+   "seconds": 6.5
   },
   "icrea": {
    "organizer": "ICREA",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
     1,
     1,
+    1,
     1
    ],
    "note": "0 missing detail schedules",
-   "seconds": 4.8
+   "seconds": 5.0
   },
   "crm": {
    "organizer": "Centre de Recerca Matemàtica",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 7,
    "retained": 0,
    "counts": [
     7,
     7,
+    7,
     7
    ],
    "note": "0 failed detail fetches",
-   "seconds": 11.5
+   "seconds": 13.0
   },
   "villa-urania": {
    "organizer": "Vil·la Urània",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 3,
    "retained": 0,
    "counts": [
     4,
     3,
+    3,
     3
    ],
    "note": "",
-   "seconds": 1.4
+   "seconds": 1.2
   },
   "itnig": {
    "organizer": "Itnig",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0,
     0,
+    0,
     0
    ],
    "note": "0 malformed calendar entries",
-   "seconds": 1.0
+   "seconds": 0.7
   },
   "cccb": {
    "organizer": "CCCB",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 4,
    "retained": 0,
    "counts": [
     5,
+    4,
     4,
     4
    ],
@@ -201,100 +214,237 @@
    "organizer": "Agenda Cultural de Catalunya (Generalitat)",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 1.8
+   "seconds": 2.0
   },
   "casa-asia": {
    "organizer": "Casa Àsia",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     1,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 1.7
+   "seconds": 2.1
   },
   "museu-ciencies": {
    "organizer": "Museu de Ciències Naturals de Barcelona",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
     1,
     1,
+    1,
     1
    ],
    "note": "0 entries without allowed link",
-   "seconds": 4.5
+   "seconds": 4.2
   },
   "upc": {
    "organizer": "Universitat Politècnica de Catalunya",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 1.3
+   "seconds": 6.0
   },
   "club-tocqueville": {
    "organizer": "Club Tocqueville",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0
    ],
    "note": "",
-   "seconds": 6.3
+   "seconds": 5.7
   },
   "logos-ub": {
    "organizer": "LOGOS · Filosofia analítica (UB)",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0,
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 3.5
+  },
+  "aster": {
+   "organizer": "Agrupació Astronòmica de Barcelona (ASTER)",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 2,
+   "retained": 0,
+   "counts": [
+    2,
+    2
+   ],
+   "note": "",
+   "seconds": 2.2
+  },
+  "ai-builders-bcn": {
+   "organizer": "AI Builders Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.3
+  },
+  "claude-community-bcn": {
+   "organizer": "Claude Community Barcelona",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 4.7
+   "seconds": 0.4
   },
-  "aster": {
-   "organizer": "Agrupació Astronòmica de Barcelona (ASTER)",
-   "status": "ok",
+  "ai-safety-bcn": {
+   "organizer": "AI Safety Barcelona",
+   "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-19T14:28:04.617199+00:00",
-   "last_count": 2,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 0,
    "retained": 0,
    "counts": [
-    2
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "ai-tinkerers-bcn": {
+   "organizer": "AI Tinkerers Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
    ],
    "note": "",
-   "seconds": 2.3
+   "seconds": 0.8
+  },
+  "gdg-barcelona": {
+   "organizer": "Google Developer Group Barcelona",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "0/4 detail pages failed",
+   "seconds": 3.5
+  },
+  "barcelonajs-reactjs": {
+   "organizer": "BarcelonaJS / ReactJS Barcelona",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "hermes-agent-bcn": {
+   "organizer": "Hermes Agent Barcelona",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "devworld-bcn": {
+   "organizer": "Devworld Conference (AI Leaders in Tech)",
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 1,
+   "retained": 0,
+   "counts": [
+    1
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.2
+  },
+  "ai-summit-bcn": {
+   "organizer": "AI Summit Barcelona / AI Week",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "mat-upc": {
+   "organizer": "Departament de Matemàtiques UPC",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-19T14:54:01.707979+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 3.7
   }
  },
  "links": {
@@ -313,6 +463,14 @@
   "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72400/ciencia-in-progress-xerrada-horoscops-genetics-podem-predir-com-som-els-humans-a-traves-de-ladn": {
    "status": "ok",
    "checked_at": "2026-12-19T13:53:30.866101+00:00"
+  },
+  "https://aster.cat/event/comencem-a-preparar-lobservacio-la-captacio-dimatges-i-videos-i-dades-dels-propers-eclipsis-de-sol-i-de-lluna-del-2027-i-2028/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T14:28:04.617199+00:00"
+  },
+  "https://aster.cat/event/conferencia-josep-comas-i-sola-i-les-societats-astronomiques-2/": {
+   "status": "ok",
+   "checked_at": "2026-12-19T14:28:04.617199+00:00"
   },
   "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/": {
    "status": "ok",
@@ -434,22 +592,30 @@
    "status": "ok",
    "checked_at": "2026-12-19T13:53:30.866101+00:00"
   },
-  "https://aster.cat/event/comencem-a-preparar-lobservacio-la-captacio-dimatges-i-videos-i-dades-dels-propers-eclipsis-de-sol-i-de-lluna-del-2027-i-2028/": {
+  "https://barcelona.aitinkerers.org/p/work-smarter-with-ai-build-your-own-stack": {
    "status": "ok",
-   "checked_at": "2026-12-19T14:28:04.617199+00:00"
+   "checked_at": "2026-12-19T14:54:01.707979+00:00"
   },
-  "https://aster.cat/event/conferencia-josep-comas-i-sola-i-les-societats-astronomiques-2/": {
+  "https://luma.com/83d7ympj": {
    "status": "ok",
-   "checked_at": "2026-12-19T14:28:04.617199+00:00"
+   "checked_at": "2026-12-19T14:54:01.707979+00:00"
+  },
+  "https://luma.com/8rgbxvk4": {
+   "status": "ok",
+   "checked_at": "2026-12-19T14:54:01.707979+00:00"
+  },
+  "https://luma.com/bcn-jan21": {
+   "status": "ok",
+   "checked_at": "2026-12-19T14:54:01.707979+00:00"
   }
  },
  "daily": [
   {
    "date": "2026-12-19",
-   "sources_total": 20,
-   "sources_ok": 20,
-   "sources_with_events": 9,
-   "events": 27,
+   "sources_total": 30,
+   "sources_ok": 30,
+   "sources_with_events": 13,
+   "events": 31,
    "dead_links_removed": 0
   }
  ]
