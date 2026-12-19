@@ -115,6 +115,15 @@ def event_url(value, sid):
 
 
 def register_url(value, sid):
+    if sid == "tertulia-atomica":
+        ticket = normal_url(value, keep_query=True)
+        if ticket and ticket.hostname == "entrades.cccb.org" and ticket.path == "/muslinkIV/index.jsp" and not ticket.fragment:
+            pairs = [part.partition("=") for part in ticket.query.split("&")]
+            fields = {key: val for key, eq, val in pairs if eq}
+            constants = {"lang": "1", "nom_cache": "CCCB", "property": "CCCB"}
+            code = fields.pop("codiActiv", "")
+            if len(pairs) == 4 and fields == constants and re.fullmatch(r"[1-9][0-9]{0,8}", code):
+                return f"https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv={code}&lang=1&nom_cache=CCCB&property=CCCB"
     same = event_url(value, sid)
     if same:
         return same
