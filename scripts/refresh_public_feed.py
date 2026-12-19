@@ -70,10 +70,20 @@ for _sid, _row in _generic.policy_rows(_REGISTRY).items():
     if _sid in POLICY or any(_row[0] == r[0] for r in POLICY.values()):
         raise ValueError(f"registry source {_sid} duplicates a built-in source")
     POLICY[_sid] = _row
+# The user's profile (data/profile.json) switches whole sources off and hides
+# topics they don't want, across every source.
+DISABLED, PROFILE_EXCLUDE = _generic.load_profile()
+_REGISTRY = [row for row in _REGISTRY if row["id"] not in DISABLED]
+for _sid in DISABLED:
+    POLICY.pop(_sid, None)
 # Endpoints the collector may open: every listing, plus detail pages of jsonld_detail sources.
 FETCH_ALLOW = [(row[1], row[2]) for row in POLICY.values()] + _generic.detail_fetch_rows(_REGISTRY)
 EMPTY_CONFIRMS = set()  # No current parser attests that an empty listing is authoritative.
 INFO_FAILURE = {"unavailable", "partial", "scope_miss", "validation_rejected"}
+
+
+def unwanted(title):
+    return bool(PROFILE_EXCLUDE and isinstance(title, str) and PROFILE_EXCLUDE.search(_generic.fold(title)))
 SOURCES_BY_NAME = {row[0]: k for k, row in POLICY.items()}
 
 
@@ -247,7 +257,7 @@ def clean_records(records, start, end, now):
         if not isinstance(e, dict):
             continue
         sid = SOURCES_BY_NAME.get(e.get("source"))
-        if not sid:
+        if not sid or unwanted(e.get("title")):
             continue
         # Out-of-window and already passed listings are expected and not a validator failure.
         d, hh = iso_day(e.get("date")), e.get("time")
@@ -329,7 +339,7 @@ def update(raw, previous, now, days, dead=frozenset()):
         retained = [
             {**e, "source_status": "last_known"}
             for e in active_prior
-            if e["id"] not in ids and e["url"] not in dead
+            if e["id"] not in ids and e["url"] not in dead and not unwanted(e["title"])
             and not (new_slots[slot(e)] == old_slots[slot(e)] == 1)
             and now - iso_stamp(e["verified_at"]) <= timedelta(days=MAX_STALE_DAYS)
         ]
@@ -492,7 +502,14 @@ def previous_remote():
 def load_feed_bytes(blob, *, complete=True):
     if len(blob) > MAX_BYTES:
         raise ValueError("feed exceeds output size bound")
-    return validate(json.loads(blob), complete=complete)
+    feed = json.loads(blob)
+    if not complete and isinstance(feed, dict):
+        # A source switched off since the previous run is simply forgotten.
+        if isinstance(feed.get("sources"), list):
+            feed["sources"] = [s for s in feed["sources"] if not isinstance(s, dict) or s.get("id") in POLICY]
+        if isinstance(feed.get("events"), list):
+            feed["events"] = [e for e in feed["events"] if not isinstance(e, dict) or e.get("source_id") in POLICY]
+    return validate(feed, complete=complete)
 
 
 def previous_health():
@@ -542,7 +559,8 @@ def main():
     health = (orchestrator.load_health(args.previous_health.read_bytes()) if args.previous_health
               else previous_health())
     radar.read = fetch_document
-    raw = orchestrator.collect(today, today + timedelta(days=args.days - 1), registry=_REGISTRY)
+    raw = orchestrator.collect(today, today + timedelta(days=args.days - 1), registry=_REGISTRY,
+                               only=set(POLICY))
     links = {}
     if not args.no_link_check:
         urls = {e.get("url") for e in raw["candidates"]} | {e.get("registration") for e in raw["candidates"]}

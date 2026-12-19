@@ -86,8 +86,10 @@ def retrying(read, *, attempts=ATTEMPTS, backoff=BACKOFF, sleep=time.sleep):
     return wrapped
 
 
-def all_jobs(start, end, registry):
+def all_jobs(start, end, registry, only=None):
     jobs = radar.builtin_jobs(start, end)
+    if only is not None:
+        jobs = {k: v for k, v in jobs.items() if k in only}
     for row in registry:
         if row["id"] in jobs:
             raise ValueError(f"registry id {row['id']} collides with a built-in source")
@@ -114,10 +116,10 @@ def run_job(key, url, func, budget):
         _local.deadline = None
 
 
-def collect(start, end, *, registry=None, budget=SOURCE_BUDGET, workers=WORKERS):
+def collect(start, end, *, registry=None, budget=SOURCE_BUDGET, workers=WORKERS, only=None):
     """Same output shape as independent_radar.collect, for every source."""
     registry = generic.load_registry() if registry is None else registry
-    jobs = all_jobs(start, end, registry)
+    jobs = all_jobs(start, end, registry, only)
     base_read = radar.read
     radar.read = retrying(base_read)
     try:
