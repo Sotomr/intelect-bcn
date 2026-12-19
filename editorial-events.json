@@ -464,6 +464,69 @@
       "summary": "Primera sessió del club de lectura musical amb Eva Sebastián; debat a partir del llibre de Dan Sicko. Inscripció via la biblioteca.",
       "url": "https://ajuntament.barcelona.cat/biblioteques/es/clubs-de-lectura/de-detroit-berlin-literatura-techno-y-cultura-segunda-edicion-bibvaporvell",
       "language": ""
+    },
+    {
+      "id": "biblioteques-99400792964-2027-01-14",
+      "title": "La construcció de la realitat: comunicació, subjectivitat i poder",
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "language": "",
+      "price": "Entrada gratuïta; aforament limitat.",
+      "summary": "Francis García Collado explora com el llenguatge i les relacions de poder condicionen allò que donem per real.",
+      "venue": {
+        "name": "Biblioteca Vapor Vell",
+        "address": "Passatge del Vapor Vell, 1",
+        "area": "Sants",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "biblioteques-99400792967-2027-01-18",
+      "title": "Desconfiança, semblança i engany visual en temps d’IA",
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "date": "2027-01-18",
+      "time": "18:30",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "language": "",
+      "price": "Entrada gratuïta; aforament limitat.",
+      "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
+      "venue": {
+        "name": "Biblioteca Joan Maragall",
+        "address": "Carrer de Sant Gervasi de Cassoles, 85",
+        "area": "Sant Gervasi",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "biblioteques-99400792971-2027-01-19",
+      "title": "Hiperrealitat i veritat de la societat espectacular descrita per Debord",
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "date": "2027-01-19",
+      "time": "18:30",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibmercerodoreda/activitats/xxi-cicle-de-filosofia-que-es-real-hiperrealitat-i-veritat-de-la-societat-espectacular-descrita-per-debord-99400792971",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "language": "",
+      "price": "Entrada gratuïta; aforament limitat.",
+      "summary": "Oriol Diez revisita la societat de l’espectacle a través del llibre i el cinema de Guy Debord.",
+      "venue": {
+        "name": "Biblioteca Mercè Rodoreda",
+        "address": "Carrer de les Camèlies, 76–80",
+        "area": "Horta-Guinardó",
+        "lat": null,
+        "lng": null
+      }
     }
   ]
 }
