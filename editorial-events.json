@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "timezone": "Europe/Madrid",
- "generated_at": "2026-12-19T17:36:24.445Z",
+ "generated_at": "2026-12-19T18:40:09.136Z",
  "events": [
   {
    "id": "vilaurania-radioastronomia-20270113",
@@ -188,6 +188,27 @@
     "name": "Centre Cívic La Sagrera – La Barraca",
     "address": "Carrer de Martí Molins, 29",
     "area": "La Sagrera",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "id": "guinardo-99400772310-2027-01-26",
+   "title": "No miris amunt: la incertesa d’un impacte d’asteroide",
+   "organizer": "Centre Cívic Guinardó",
+   "date": "2027-01-26",
+   "time": "19:15",
+   "end_time": "",
+   "url": "https://guia.barcelona.cat/ca/detall/xerrada-no-miris-amunt-la-incertesa-d-un-impacte-d-asteroide_99400772310.html",
+   "kind": "charla",
+   "topic": "Física, mates y universo",
+   "language": "",
+   "price": "Gratuït amb inscripció; s’obre l’11 de gener (hora no anunciada).",
+   "summary": "Pau Grèbol (ICE-CSIC, IEEC) explica què ens revelen els meteorits sobre el Sistema Solar i com DART i Hera ajuden a estudiar la defensa planetària.",
+   "venue": {
+    "name": "Centre Cívic Guinardó",
+    "address": "Ronda del Guinardó, 113–133",
+    "area": "El Guinardó",
     "lat": null,
     "lng": null
    }
