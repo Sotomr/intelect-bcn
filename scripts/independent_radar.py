@@ -796,7 +796,8 @@ WATCH = {
 }
 
 
-def collect(start, end):
+def builtin_jobs(start, end):
+    """Hand-written parsers, keyed by source id: {id: (url, callable)}."""
     jobs = {k: (url, partial(from_doc, url, parser, start, end))
             for k, (url, parser) in SOURCES.items()}
     jobs.update({k: (url, partial(get_tribe, url, title, start, end, p))
@@ -807,6 +808,11 @@ def collect(start, end):
     jobs["crm"] = (CRM_AGENDA, partial(from_crm, start, end))
     jobs["itnig"] = (ITNIG_CALENDAR, partial(from_itnig, start, end))
     jobs["cccb"] = ("https://www.cccb.org/ca/calendari", partial(from_cccb, start, end))
+    return jobs
+
+
+def collect(start, end):
+    jobs = builtin_jobs(start, end)
 
     def run(job):
         key, (url, func) = job

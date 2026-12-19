@@ -33,8 +33,9 @@ MAX_DOCUMENT_BYTES = 2_500_000
 CONTEXT = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json'
 CONTENT_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed'
 BRANCH_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/branches/intelect-feed'
-MAX_BYTES = 500_000
-MAX_EVENTS = 300
+HEALTH_URL = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/source-health.json'
+MAX_BYTES = 2_500_000
+MAX_EVENTS = 1500
 MAX_STALE_DAYS = 7
 TIME_RE = re.compile(r"(?:[01]\d|2[0-3]):[0-5]\d\Z")
 ISO_RE = re.compile(r"\d{4}-\d{2}-\d{2}\Z")
@@ -59,6 +60,18 @@ POLICY = {
     "itnig": ("Itnig", "itnig.net", r"/api/events/calendar/?", "itnig.net", r"/events/(?:ev_\d+|[\da-fA-F-]{36})/?"),
     "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
 }
+try:
+    from . import source_registry as _generic
+except ImportError:
+    import source_registry as _generic
+# Declarative sources (data/sources.json) join the hand-written ones above.
+_REGISTRY = _generic.load_registry()
+for _sid, _row in _generic.policy_rows(_REGISTRY).items():
+    if _sid in POLICY or any(_row[0] == r[0] for r in POLICY.values()):
+        raise ValueError(f"registry source {_sid} duplicates a built-in source")
+    POLICY[_sid] = _row
+# Endpoints the collector may open: every listing, plus detail pages of jsonld_detail sources.
+FETCH_ALLOW = [(row[1], row[2]) for row in POLICY.values()] + _generic.detail_fetch_rows(_REGISTRY)
 EMPTY_CONFIRMS = set()  # No current parser attests that an empty listing is authoritative.
 INFO_FAILURE = {"unavailable", "partial", "scope_miss", "validation_rejected"}
 SOURCES_BY_NAME = {row[0]: k for k, row in POLICY.items()}
@@ -91,8 +104,8 @@ def text(value, limit):
     return clipped if len(clipped) <= limit else ""
 
 
-def normal_url(value, *, keep_query=False):
-    if (not isinstance(value, str) or len(value) > 400
+def normal_url(value, *, keep_query=False, max_len=400):
+    if (not isinstance(value, str) or len(value) > max_len
             or "\\" in value or any(c.isspace() or ord(c) < 33 for c in value)):
         return None
     try:
@@ -138,10 +151,10 @@ def register_url(value, sid):
 
 def fetch_document(url, *, json_data=False, calendar_data=False):
     """Check exact allowlisted endpoints and robots; never follow redirects."""
-    u = normal_url(url, keep_query=True)
+    u = normal_url(url, keep_query=True, max_len=2000)  # open-data queries are long
     if not u or not any(
-            u.hostname == row[1] and re.fullmatch(row[2], u.path)
-            for row in POLICY.values()):
+            u.hostname == host and re.fullmatch(path, u.path)
+            for host, path in FETCH_ALLOW):
         raise ValueError("outside public feed endpoint allowlist")
     if not robots_allowed(url):
         raise ValueError("robots policy prohibits this organizer endpoint")
@@ -166,13 +179,29 @@ def fetch_document(url, *, json_data=False, calendar_data=False):
     return doc
 
 
-@lru_cache(maxsize=32)
-def robots_allowed(url):
+@lru_cache(maxsize=256)
+def _robots(netloc):
+    """One robots.txt read per host and run (not one per page)."""
+    from urllib.robotparser import RobotFileParser
     try:
-        from .public_discovery import allows
+        from .public_discovery import get, Restricted
     except ImportError:
-        from public_discovery import allows
-    return allows(url)
+        from public_discovery import get, Restricted
+    rp = RobotFileParser()
+    try:
+        rp.parse(get(f"https://{netloc}/robots.txt", timeout=6).splitlines())
+    except HTTPError as err:
+        if err.code in (404, 410):
+            return None
+        raise Restricted("robots policy not readable") from err
+    except OSError as err:
+        raise Restricted("robots policy unavailable (no page fetched)") from err
+    return rp
+
+
+def robots_allowed(url):
+    rp = _robots(urlsplit(url).netloc)
+    return rp is None or rp.can_fetch("IntelectBCN-Radar/1.0", url)
 
 
 def stable_id(sid, url, day, hh, title):
@@ -259,11 +288,14 @@ def active(e, start, end, now):
         day != now.date() or e["time"] > now.strftime("%H:%M"))
 
 
-def update(raw, previous, now, days):
+def update(raw, previous, now, days, dead=frozenset()):
     local = now.astimezone(MADRID)
     checked = now.astimezone(timezone.utc).isoformat()
     start, end = local.date(), local.date() + timedelta(days=days - 1)
     rows, bad = clean_records(raw["candidates"], start, end, local)
+    # A page the organizer has removed (404/410, bounced to the homepage) is not shown.
+    rows = {sid: [{**e, "registration_url": "" if e["registration_url"] in dead else e["registration_url"]}
+                  for e in got if e["url"] not in dead] for sid, got in rows.items()}
     prev_sources = {s["id"]: s for s in previous["sources"]} if previous else {}
     new_sources = {s["id"]: s["status"] for s in raw["sources"] if s["id"] in POLICY}
     prior_rows = {sid: [] for sid in POLICY}
@@ -297,7 +329,7 @@ def update(raw, previous, now, days):
         retained = [
             {**e, "source_status": "last_known"}
             for e in active_prior
-            if e["id"] not in ids
+            if e["id"] not in ids and e["url"] not in dead
             and not (new_slots[slot(e)] == old_slots[slot(e)] == 1)
             and now - iso_stamp(e["verified_at"]) <= timedelta(days=MAX_STALE_DAYS)
         ]
@@ -395,6 +427,32 @@ def validate(feed, *, complete=True):
     return feed
 
 
+HEALTH_KEYS = {"schema_version", "updated_at", "sources", "links", "daily"}
+
+
+def validate_health(blob):
+    """Structural check of source-health.json before the publisher commits it."""
+    if len(blob) > 8 * MAX_BYTES:
+        raise ValueError("health file exceeds size bound")
+    h = json.loads(blob)
+    if not isinstance(h, dict) or set(h) != HEALTH_KEYS or h["schema_version"] != 1 or not iso_stamp(h["updated_at"]):
+        raise ValueError("unknown health format")
+    if not isinstance(h["sources"], dict) or not set(h["sources"]) <= set(POLICY):
+        raise ValueError("health lists unknown sources")
+    for s in h["sources"].values():
+        if not isinstance(s, dict) or not isinstance(s.get("counts"), list) or len(s["counts"]) > 100:
+            raise ValueError("invalid health source row")
+        if any(isinstance(v, str) and not text(v, 200) and v for v in s.values()):
+            raise ValueError("unsafe text in health source row")
+    if not isinstance(h["links"], dict) or any(
+            not normal_url(u, keep_query=True) or not isinstance(v, dict) or v.get("status") not in {"ok", "gone", "unknown"}
+            for u, v in h["links"].items()):
+        raise ValueError("invalid health link row")
+    if not isinstance(h["daily"], list) or len(h["daily"]) > 120:
+        raise ValueError("invalid health daily log")
+    return h
+
+
 def previous_response(url, max_bytes):
     req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Cache-Control": "no-cache"})
     with build_opener(NoRedirect()).open(req, timeout=12) as res:
@@ -437,37 +495,81 @@ def load_feed_bytes(blob, *, complete=True):
     return validate(json.loads(blob), complete=complete)
 
 
+def previous_health():
+    """The orchestrator's memory; a missing or unreadable file only resets history."""
+    try:
+        from . import orchestrator
+    except ImportError:
+        import orchestrator
+    try:
+        return orchestrator.load_health(previous_response(HEALTH_URL, 8 * MAX_BYTES))
+    except (OSError, ValueError):
+        return orchestrator.empty_health()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--previous", type=Path, help="Local previous valid feed for a fixture/developer run")
+    parser.add_argument("--previous-health", type=Path, help="Local previous source-health.json")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--health-output", type=Path, help="Where to write source-health.json")
+    parser.add_argument("--report", type=Path, help="Where to write a Markdown health report")
     parser.add_argument("--validate", type=Path, help="Validate the feed only, no network")
+    parser.add_argument("--validate-health", type=Path, help="With --validate: also check source-health.json")
     parser.add_argument("--days", type=int, default=45)
+    parser.add_argument("--no-link-check", action="store_true")
     args = parser.parse_args()
     if args.validate:
         out = load_feed_bytes(args.validate.read_bytes())
         print(f"Valid feed: {len(out['events'])} events, {len(out['sources'])} sources, {out['status']}")
+        if args.validate_health:
+            h = validate_health(args.validate_health.read_bytes())
+            print(f"Valid health file: {len(h['sources'])} sources, {len(h['links'])} links")
         return
     if not args.output or not 2 <= args.days <= 60:
         parser.error("--output required and --days between 2 and 60")
+    try:
+        from . import orchestrator
+        from . import independent_radar as radar
+    except ImportError:
+        import orchestrator
+        import independent_radar as radar
     now = datetime.now(timezone.utc)
     today = now.astimezone(MADRID).date()
     previous = load_feed_bytes(args.previous.read_bytes(), complete=False) if args.previous else previous_remote()
     if previous and iso_stamp(previous["checked_at"]) > now:
         raise ValueError("previous public feed is newer than current run")
-    try:
-        from . import independent_radar as radar
-    except ImportError:
-        import independent_radar as radar
+    health = (orchestrator.load_health(args.previous_health.read_bytes()) if args.previous_health
+              else previous_health())
     radar.read = fetch_document
-    raw = radar.collect(today, today + timedelta(days=args.days - 1))
-    feed = update(raw, previous, now, args.days)
+    raw = orchestrator.collect(today, today + timedelta(days=args.days - 1), registry=_REGISTRY)
+    links = {}
+    if not args.no_link_check:
+        urls = {e.get("url") for e in raw["candidates"]} | {e.get("registration") for e in raw["candidates"]}
+        if previous:
+            urls |= {e["url"] for e in previous["events"]} | {e["registration_url"] for e in previous["events"]}
+        urls = {u for u in urls if isinstance(u, str) and normal_url(u)}
+        links = orchestrator.check_links(urls, health["links"], now, robots_allowed_safe)
+    feed = update(raw, previous, now, args.days, dead=orchestrator.dead_links(links))
     body = (json.dumps(feed, indent=2, ensure_ascii=False) + "\n").encode()
     load_feed_bytes(body)
     args.output.write_bytes(body)
+    health = orchestrator.update_health(health, feed, raw, links, now)
+    if args.health_output:
+        args.health_output.write_text(json.dumps(health, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    if args.report:
+        args.report.write_text(orchestrator.report(health), encoding="utf-8")
     print(f"Prepared {len(feed['events'])} validated events across {len(feed['sources'])} sources; {feed['status']}.")
+    print(f"Links checked: {len(links)}, gone: {len(orchestrator.dead_links(links))}")
     for s in feed["sources"]:
         print(f"{s['id']}: {s['status']} {s['count']} current, {s['retained']} retained")
+
+
+def robots_allowed_safe(url):
+    try:
+        return robots_allowed(url)
+    except (OSError, ValueError):
+        return False
 
 
 if __name__ == "__main__":

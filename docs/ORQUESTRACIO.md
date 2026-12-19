@@ -1,0 +1,70 @@
+# Orquestració de fonts del feed públic
+
+El feed públic (`intelect-feed/current-events.json`, el que llegeix la web) el construeix
+`scripts/refresh_public_feed.py`, que delega la recollida a `scripts/orchestrator.py`.
+
+## Què fa cada execució (4 cops al dia, GitHub Actions)
+
+1. **Recull totes les fonts en paral·lel** (8 alhora): els parsers fets a mà de
+   `scripts/independent_radar.py` i totes les fonts declarades a `data/sources.json`.
+2. **Reintents**: errors transitoris (timeout, connexió tallada, HTTP 429/5xx) es
+   reintenten amb espera creixent. Els permanents (403, 404, robots.txt, captcha) no.
+3. **Pressupost de temps per font** (120 s): una web lenta no bloqueja la resta.
+4. **Retenció**: si una font cau, els seus actes futurs es mantenen com a `last_known`
+   fins a 7 dies, així el nombre d'actes no s'enfonsa per una caiguda puntual.
+5. **Enllaços**: cada URL d'acte i de reserva es comprova (HEAD, després GET) com a
+   molt un cop cada 20 h. Si dona 404/410 o rebota a la portada, l'acte es retira.
+   Un error temporal no esborra mai un enllaç que abans funcionava.
+6. **Salut**: `source-health.json` (a la mateixa branca de dades) guarda per font les
+   fallades seguides, l'últim èxit, l'historial de recomptes i un registre diari de
+   cobertura (actes, fonts amb actes, enllaços morts retirats).
+7. **Alertes**: si una font falla 3 execucions seguides, o passa d'una mitjana de ≥3
+   actes a 0, s'obre (o s'actualitza) una issue amb l'etiqueta `feed-health`. Quan tot
+   torna a funcionar, la issue es tanca sola. El resum també surt a la pàgina del job.
+8. Si tota l'execució falla, el job la repeteix un cop al cap d'un minut.
+
+## Afegir una web nova (sense escriure codi)
+
+Afegeix una entrada a `data/sources.json`:
+
+```json
+{
+  "id": "nom-curt",
+  "organizer": "Nom visible de l'organitzador",
+  "adapter": "tribe_api",
+  "url": "https://exemple.cat/wp-json/tribe/events/v1/events",
+  "event_host": "exemple.cat",
+  "event_path": "/esdeveniment/[^/]+/?",
+  "filter": "conferenc|debat|xerrada|presentacio",
+  "exclude": "infantil|concert",
+  "barcelona_only": false
+}
+```
+
+| Adaptador | Quan fer-lo servir |
+|---|---|
+| `tribe_api` | WordPress amb *The Events Calendar* (`/wp-json/tribe/events/v1/events` respon JSON) |
+| `ics` | La web publica un calendari iCal (`.ics`, `?ical=1`, enllaç webcal) |
+| `jsonld` | La pàgina d'agenda porta `<script type="application/ld+json">` amb `Event` |
+| `jsonld_detail` | L'agenda enllaça fitxes; cada fitxa porta JSON-LD `Event`. Cal `detail_link_regex` |
+| `json_api` | API JSON (dades obertes, API pròpia del web). Cal `items`, `fields` i, si cal, `url_template`/`params` |
+
+Camps:
+
+- `url`: l'adreça exacta que es baixa (sense redireccions: el client no les segueix).
+- `event_host` + `event_path`: només s'accepten enllaços d'actes d'aquest host i amb
+  aquest camí (regex sencera). És la protecció contra enllaços estranys.
+- `filter` / `exclude`: regex sobre el títol en minúscules i sense accents.
+- `barcelona_only`: descarta actes on el lloc no diu Barcelona (per calendaris
+  d'institucions amb actes a altres ciutats).
+- `enabled: false` desactiva una font sense esborrar-la.
+
+Prova-la en local abans de pujar-la:
+
+```bash
+.venv/bin/python scripts/refresh_public_feed.py --days 45 --output /tmp/feed.json \
+  --health-output /tmp/health.json --report /tmp/report.md
+```
+
+Els tests (`pytest tests/test_orchestrator.py`) comproven que cada font del registre
+queda dins la política d'enllaços del feed.

@@ -1,0 +1,258 @@
+{
+  "sources": [
+    {
+      "id": "gencat-agenda-bcn",
+      "organizer": "Agenda Cultural de Catalunya (Generalitat)",
+      "adapter": "json_api",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json",
+      "event_host": "agenda.cultura.gencat.cat",
+      "event_path": "/ca/activitat\\.html/\\d+(?:/[a-z0-9-]+)?/?",
+      "filter": "conferenci|xerrad|col.?loqui|debat|taula rodona|presentacio|club de lectura|tertuli|dialeg|conversa amb|parlem amb|cafe (filosof|cientif)|jornad|seminari|simposi",
+      "exclude": "concert|infantil|famili|teatre|dansa|exposicio|taller|visita|ruta|espectacle|cinema|projeccio",
+      "barcelona_only": false,
+      "fields": {
+        "title": "denominaci",
+        "start": "data_inici",
+        "end": "data_fi",
+        "time": "horari",
+        "category": "tags_categor_es",
+        "venue": "espai",
+        "place": "adre_a",
+        "id": "codi"
+      },
+      "params": {
+        "$where": "comarca_i_municipi='agenda:ubicacions/barcelona/barcelones/barcelona' AND data_inici between '{start}T00:00:00' and '{end}T23:59:59'",
+        "$order": "data_inici",
+        "$limit": "5000"
+      },
+      "url_template": "https://agenda.cultura.gencat.cat/ca/activitat.html/{codi}",
+      "note": "Socrata SODA API, 70k rows total, updated daily (data_creacio max = today). No auth; works with IntelectBCN-Radar/1.0; robots of agenda.cultura.gencat.cat allows /ca/activitat.html. Window 2026-12-19."
+    },
+    {
+      "id": "llibreria-byron",
+      "organizer": "Llibreria Byron",
+      "adapter": "tribe_api",
+      "url": "https://www.llibreriabyron.com/wp-json/tribe/events/v1/events",
+      "event_host": "llibreriabyron.com",
+      "event_path": "/activitat/[^/]+/?",
+      "filter": "cafe filosof|hard read|club de lectura|presentaci|xerrad|charla|conferenci|debat|tertuli|conversa|col.?loqui",
+      "exclude": "cancel",
+      "barcelona_only": false,
+      "note": "The Tribe API on www.llibreriabyron.com returns 200 for both UAs, but event URLs live on the bare host llibreriabyron.com. The programme is mostly concerts, tango, opera and cinema, so the filter is e"
+    },
+    {
+      "id": "casa-orlandai",
+      "organizer": "Casa Orlandai",
+      "adapter": "jsonld",
+      "url": "https://casaorlandai.cat/agenda/",
+      "event_host": "casaorlandai.cat",
+      "event_path": "/activitats/[^/]+/?",
+      "filter": "argumenta|cafes? literari|teixint saviesa|presentaci|xerrad|conferenci|debat|col.?loqui|club de lectura|tertuli|la previa|conversa|activitats verdes",
+      "exclude": "cancel|contacontes|costura|taller|nadal|inauguracio|cinexic",
+      "barcelona_only": false,
+      "note": "Sarrià community centre (WordPress + Modern Events Calendar). /agenda/ carries about 10 schema.org Event JSON-LD blocks (next upcoming items only, no pagination in the JSON-LD); startDate has a time a"
+    },
+    {
+      "id": "socrates-cafe-meetup",
+      "organizer": "Socrates Cafe Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/socrates-cafe-barcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/socrates-cafe-barcelona/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "practical-philosophy-meetup",
+      "organizer": "Practical Philosophy Club Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/practical-philosophy-club-barcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/practical-philosophy-club-barcelona/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "charlas-filosofia-meetup",
+      "organizer": "Charlas de Filosofía Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/charlasdefilosofiabarcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/charlasdefilosofiabarcelona/events/[A-Za-z0-9]+/?",
+      "exclude": "reparto|alimentos|campana|curso|voluntari",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "meetup-literario-bcn",
+      "organizer": "Meetup Literario en Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/meetup-literario-en-barcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/meetup-literario-en-barcelona/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "good-books-club-meetup",
+      "organizer": "The Good Books Club",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/the-good-books-club/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/the-good-books-club/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "books-politics-philosophy-meetup",
+      "organizer": "Books, Politics and Philosophy Club",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/books-politics-and-philosophy-club/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/books-politics-and-philosophy-club/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "club-lectura-feminista-meetup",
+      "organizer": "Club de Lectura Feminista en Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/club-de-lectura-feminista-en-barcelona/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/club-de-lectura-feminista-en-barcelona/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "reading-women-meetup",
+      "organizer": "Reading Women Bookclub Barcelona",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/reading-women-bookclub/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/reading-women-bookclub/events/[A-Za-z0-9]+/?",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "paso-ligero-meetup",
+      "organizer": "Paso Ligero (escuela de literatura)",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/paso-ligero-una-escuela-de-literatura-y-edicion/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/paso-ligero-una-escuela-de-literatura-y-edicion/events/[A-Za-z0-9]+/?",
+      "filter": "club|lectura|presentaci|charla|conversa|tertuli",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "climate-book-club-meetup",
+      "organizer": "Let's Talk About Climate Change (Barcelona)",
+      "adapter": "ics",
+      "url": "https://www.meetup.com/lets-talk-about-climate-change/events/ical/",
+      "event_host": "www.meetup.com",
+      "event_path": "/lets-talk-about-climate-change/events/[A-Za-z0-9]+/?",
+      "filter": "book club|club de lectura|talk|charla|xerrada|debate|discussion",
+      "barcelona_only": false,
+      "note": "Meetup public group iCal (robots.txt allows /<group>/events/ical/; only */events/atom|rss|xml are disallowed). Works with a browser UA and with IntelectBCN-Radar/1.0. Returns ONLY the next 10 upcoming"
+    },
+    {
+      "id": "design-dialogues-luma",
+      "organizer": "Design Dialogues (Barcelona)",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-meFx66iuWvJgrjh",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "filter": "dialogue|book conversation|conversa|talk|charla|xerrada|debat",
+      "exclude": "accountability|coworking|drinks",
+      "barcelona_only": true,
+      "note": "Luma calendar ICS (api.lu.ma/ics/get?entity=calendar&id=cal-...; api2.luma.com is an equivalent host). api.lu.ma has no robots restriction (luma.com only disallows /insights). DTSTART is UTC (Z) -> co"
+    },
+    {
+      "id": "casa-asia",
+      "organizer": "Casa Àsia",
+      "adapter": "json_api",
+      "url": "https://www.casaasia.es/wp-json/wp/v2/actividad",
+      "params": {
+        "per_page": "100",
+        "lugar": "268",
+        "_fields": "link,title,acf"
+      },
+      "event_host": "www.casaasia.es",
+      "event_path": "/actividad/[a-z0-9-]+/?",
+      "fields": {
+        "title": "title.rendered",
+        "start": "acf.fecha_y_hora_de_inicio",
+        "end": "acf.fecha_y_hora_de_fin",
+        "url": "link",
+        "venue": "acf.ubicacion"
+      },
+      "exclude": "cine|pelicula|proyeccion|exposicion|taller|concierto",
+      "note": "WordPress REST; lugar=268 is Barcelona. robots Crawl-Delay 60: one request per run."
+    },
+    {
+      "id": "museu-ciencies",
+      "organizer": "Museu de Ciències Naturals de Barcelona",
+      "adapter": "ics",
+      "url": "https://museuciencies.cat/events.ics",
+      "event_host": "museuciencies.cat",
+      "event_path": "/activitats/[^/]+/?",
+      "filter": "conferencia-debat|club|conferencia|xerrada|debat|taula rodona|presentacio|tertulia",
+      "exclude": "taller|joc|itinerari|famil|infant",
+      "note": "WP Events Manager ICS; talks carry category Conferència-debat."
+    },
+    {
+      "id": "imf-csic",
+      "organizer": "Institució Milà i Fontanals (CSIC)",
+      "adapter": "tribe_api",
+      "url": "https://www.imf.csic.es/wp-json/tribe/events/v1/events",
+      "event_host": "www.imf.csic.es",
+      "event_path": "/evento/[^/]+/?",
+      "filter": "seminari|seminario|mesa|taula|debate|debat|conferencia|presentacion|presentacio|conversacion|jornada",
+      "exclude": "en linea|online",
+      "note": "Humanities (medieval history, musicology, history of science). Venue city often blank."
+    },
+    {
+      "id": "racba",
+      "organizer": "Reial Acadèmia Catalana de Belles Arts de Sant Jordi",
+      "adapter": "tribe_api",
+      "url": "https://www.racba.org/wp-json/tribe/events/v1/events",
+      "event_host": "www.racba.org",
+      "event_path": "/activitats/[^/]+/?",
+      "filter": "sessions publiques|sessio publica|ingres|conferencia|presentacio|col.loqui|taula rodona|debat",
+      "exclude": "concert",
+      "note": "Slow server at times; retries cover it."
+    },
+    {
+      "id": "upc",
+      "organizer": "Universitat Politècnica de Catalunya",
+      "adapter": "ics",
+      "url": "https://www.upc.edu/ca/agenda/ics_view",
+      "event_host": "www.upc.edu",
+      "event_path": "/ca/agenda/esdeveniments/[^/]+/?",
+      "filter": "conferencia|debat|taula rodona|presentacio|xerrada|lectio|col.loqui",
+      "barcelona_only": true,
+      "note": "Plone ics_view; mostly institutional, strict filter."
+    },
+    {
+      "id": "ibec",
+      "organizer": "Institut de Bioenginyeria de Catalunya (IBEC)",
+      "adapter": "tribe_api",
+      "url": "https://ibecbarcelona.eu/wp-json/tribe/events/v1/events",
+      "event_host": "ibecbarcelona.eu",
+      "event_path": "/event/[^/]+/?",
+      "filter": "seminar|lecture|talk|symposium|debate|xerrada|conferencia",
+      "exclude": "online|webinar",
+      "note": "Research seminars, English."
+    },
+    {
+      "id": "ateneu-harmonia",
+      "organizer": "Ateneu L'Harmonia",
+      "adapter": "tribe_api",
+      "url": "https://www.ateneuharmonia.cat/wp-json/tribe/events/v1/events",
+      "event_host": "ateneuharmonia.cat",
+      "event_path": "/esdeveniments/[^/]+/?",
+      "filter": "conferenc|xerrad|charla|debat|col.?loqui|taula rodona|mesa redonda|presentaci|tertuli|club de lectura|dialeg|conversa|seminari|jornad|lectio|llibre",
+      "note": "Sant Andreu neighbourhood ateneu; occasional talks."
+    }
+  ]
+}

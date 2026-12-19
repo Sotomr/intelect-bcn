@@ -383,7 +383,7 @@
   /* ── Automatic feed: organiser listings checked twice a day by GitHub Actions ── */
   const FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json';
   const FEED_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed';
-  const FEED_MAX_AGE = 72 * 3600e3, FEED_MAX_BYTES = 550000;
+  const FEED_MAX_AGE = 72 * 3600e3, FEED_MAX_BYTES = 2600000;
   const SOURCE_PLACE = { ateneu: 'ateneu', cccb: 'cccb', 'tertulia-atomica': 'cccb', 'can-carol': 'carol', 'cafes-ub': 'altair' };
   const ROOM = /^(sala|auditori|aula|zona|biblioteca|jard[ií]|pati|espai)\b/i;
   let feedChecked = null, showingFeedCache = false;
@@ -500,7 +500,7 @@
   const feeds = [
     { key: 'intelect-public-editorial-v1', urls: [[EDITORIAL]], stamp: 'generated_at', cap: 250,
       fresh: EDITORIAL_MAX_AGE, expires: 12 * dayMs, merge: mergeEditorial },
-    { key: 'intelect-public-organizers-v1', urls: [[FEED], [FEED_API, { Accept: 'application/vnd.github.raw+json' }]], stamp: 'checked_at', cap: 600,
+    { key: 'intelect-public-organizers-v1', urls: [[FEED], [FEED_API, { Accept: 'application/vnd.github.raw+json' }]], stamp: 'checked_at', cap: 1600,
       fresh: FEED_MAX_AGE, expires: 7 * dayMs, merge: mergeFeed },
   ];
   function validFeed(data, spec, maxAge) {
