@@ -30,5 +30,24 @@
     "art_i_cultura": "exposicio|exposicion|concert|cinema|cinefor|projeccio|proyeccion|pelicula|art contemporani|arquitectur|disseny|teatre|teatro|dansa|danza|opera\\b",
     "historia_i_humanitats": "historia medieval|edat mitjana|edad media|musicolog|historia de l.art|historia del arte|arqueolog|patrimoni",
     "salut_i_biomedicina": "salut|salud|medicin|cancer|oncolog|biomedic|bioenginy|bioingenier|farmac|nutrici|alzheimer|smart drugs"
+  },
+  "editorial": {
+    "drop_kinds": [
+      "lectura",
+      "cineforo",
+      "proyeccion"
+    ],
+    "drop_topics": [
+      "Literatura",
+      "Cine y medios",
+      "Arte y fotografía",
+      "Arte y sociedad",
+      "Música y sonido",
+      "Ciudad y arquitectura"
+    ],
+    "drop_hosts": [
+      "meetup.com",
+      "www.meetup.com"
+    ]
   }
 }

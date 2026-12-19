@@ -62,3 +62,15 @@ def test_tidy_drops_past_events_and_moves_window():
     assert [e["id"] for e in out["events"]] == [EVENT["id"]]
     assert out["window"] == {"start": "2027-01-11", "end": "2027-02-10"}
     assert f.validate(out, today=TODAY)
+
+
+def test_profile_drops_meetup_reading_clubs_and_film_but_keeps_science():
+    from scripts import editorial_feed as ef
+    base = {"kind": "charla", "topic": "Ciencia", "title": "Què és real? Física quàntica",
+            "url": "https://guia.barcelona.cat/ca/detall/x"}
+    assert not ef.unwanted(base)
+    assert not ef.unwanted({**base, "kind": "taller", "title": "Observació amb telescopi per a adults"})
+    assert ef.unwanted({**base, "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/1/"})
+    assert ef.unwanted({**base, "kind": "lectura"})
+    assert ef.unwanted({**base, "topic": "Cine y medios"})
+    assert ef.unwanted({**base, "title": "La dona del quimono: presentació del llibre"})

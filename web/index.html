@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#faf8f3">
-<meta name="description" content="Programa setmanal de debats, xerrades, clubs de lectura i ciència a Barcelona.">
+<meta name="description" content="Programa setmanal de conferències, debats, ciència i exposicions a Barcelona.">
 <title>Intelect BCN</title>
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -25,6 +25,7 @@
   <nav class="views" data-t-label="views">
     <button type="button" data-view="lista" aria-pressed="true" data-t="navList"></button>
     <button type="button" data-view="mapa" aria-pressed="false" data-t="navMap"></button>
+    <button type="button" data-view="expos" aria-pressed="false" data-t="navExpo"></button>
     <button type="button" data-view="guardados" aria-pressed="false"><span data-t="navSaved"></span><span class="count" id="saved-count" hidden></span></button>
   </nav>
   <nav class="more" data-t-label="more">
@@ -53,6 +54,8 @@
   </section>
 
   <section id="programa" class="programa" aria-live="polite"></section>
+
+  <section id="expos" class="programa expos" aria-live="polite" hidden></section>
 
   <section id="mapa" class="mapa" hidden>
     <div id="map"></div>

@@ -326,6 +326,116 @@
       "filter": "conferenc|xerrad|col.?loqui|taula rodona",
       "exclude": "^curs|^taller|sortida|cancel",
       "note": "Free Catalan astronomy talks at Av. Tibidabo 15, about two a month."
+    },
+    {
+      "id": "ai-builders-bcn",
+      "organizer": "AI Builders Barcelona",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-cIL2FvDfGyDzLLI",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "filter": "barcelona",
+      "barcelona_only": true,
+      "note": "Monthly builder talks/demos (agents, RAG, Claude Code) with practitioner speakers; next sessions already scheduled (Feb 24, Mar 24)."
+    },
+    {
+      "id": "claude-community-bcn",
+      "organizer": "Claude Community Barcelona",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "filter": "\\bbarcelona\\b",
+      "exclude": "coworking|coffee",
+      "barcelona_only": false,
+      "note": "The most active Anthropic-linked community in BCN (21 events Sep-Dec 2026, 14 after excluding coffee/coworking); nothing scheduled yet past the holidays, but new dates appear in the ICS as soon as the"
+    },
+    {
+      "id": "ai-safety-bcn",
+      "organizer": "AI Safety Barcelona",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-dsuIFYHvZpbHDSF",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "exclude": "social|sprint|coworking",
+      "barcelona_only": true,
+      "note": "Researcher talks on AI alignment and safety at UPF, roughly monthly; no 2027 dates published yet."
+    },
+    {
+      "id": "ai-tinkerers-bcn",
+      "organizer": "AI Tinkerers Barcelona",
+      "adapter": "jsonld",
+      "url": "https://barcelona.aitinkerers.org/events",
+      "event_host": "barcelona.aitinkerers.org",
+      "event_path": "/p/[a-z0-9-]+/?",
+      "exclude": "hackathon",
+      "barcelona_only": false,
+      "note": "Curated practitioner demos (attendance screened by application); about 5 events a year."
+    },
+    {
+      "id": "gdg-barcelona",
+      "organizer": "Google Developer Group Barcelona",
+      "adapter": "jsonld_detail",
+      "url": "https://gdg.community.dev/gdg-barcelona/",
+      "event_host": "gdg.community.dev",
+      "event_path": "/events/details/google-gdg-barcelona-presents-[a-z0-9-]+/?",
+      "detail_link_regex": "/events/details/google-gdg-barcelona-presents-",
+      "barcelona_only": false,
+      "note": "Google-backed developer events (DevFest, Cloud AI Live) with Googlers and GDEs; low frequency (4 events in 2026)."
+    },
+    {
+      "id": "barcelonajs-reactjs",
+      "organizer": "BarcelonaJS / ReactJS Barcelona",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-3x0yc5hexYnLBhf",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "filter": "barcelonajs|reactjs",
+      "exclude": "premiere",
+      "barcelona_only": false,
+      "note": "Long-running JS meetup series hosted at tech companies (Preply, Lodgify, Rover), with engineer speakers."
+    },
+    {
+      "id": "hermes-agent-bcn",
+      "organizer": "Hermes Agent Barcelona",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-3ykDZXnALWu0l7o",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "barcelona_only": false,
+      "note": "Open-source agent framework community meetup; new, unproven."
+    },
+    {
+      "id": "devworld-bcn",
+      "organizer": "Devworld Conference (AI Leaders in Tech)",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-Et1tBAHXHpqPX95",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "barcelona_only": true,
+      "note": "Engineering-leadership AI talks at AI Campus Barcelona; occasional."
+    },
+    {
+      "id": "ai-summit-bcn",
+      "organizer": "AI Summit Barcelona / AI Week",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-mAmaDlyeBHHNfby",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?",
+      "exclude": "dinner|breathwork|wine|cinema|\\brun\\b|party|drinks|hackathon|after.?work|film",
+      "barcelona_only": true,
+      "note": "Catches the whole AI Week satellite programme (vendor talks from Anthropic, NVIDIA, ClickHouse, Vapi, etc.) in September."
+    },
+    {
+      "id": "mat-upc",
+      "organizer": "Departament de Matemàtiques UPC",
+      "adapter": "ics",
+      "url": "https://mat.upc.edu/ca/activitats/ics_view",
+      "event_host": "mat.upc.edu",
+      "event_path": "/ca/activitats/[a-z0-9-]+(?:/[a-z0-9-]+)?/?",
+      "exclude": "tesi|defens|phd defense|\\bcurs\\b|course|school|workshop|jornada|nit europea|prototip|premi|bmd|publicacions|taller|consell|lean|concurs|inauguracio|graduacio|reunio|congres|summer|miniworkshop|orbita",
+      "barcelona_only": false,
+      "note": "The only structured feed for maths research talks in Barcelona besides the CRM. It is thin: about 1–2 talks a month, many titles generic, and nothing published yet for January."
     }
   ]
 }

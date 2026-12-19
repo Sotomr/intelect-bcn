@@ -645,6 +645,62 @@
    "url": "https://www.barcelona.cat/barcelonaciencia/ca/actualitat/agenda",
    "channel": "",
    "group": "ciencia"
+  },
+  {
+   "name": "Seminari de Geometria Algebraica de Barcelona (UB-UPC-UAB)",
+   "about": "Weekly, Fridays 15:10, Aula T2, Facultat de Matemàtiques UB. 11 talks Oct-Dec 2026 by international speakers (Inria, IHES, Aalto...). Slots ",
+   "url": "https://www.ub.edu/sga/seminari2627.htm",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "Seminari de Sistemes Dinàmics UB-UPC",
+   "about": "Fortnightly, Wednesdays 16:00, alternating Aula T2 at UB and S04 at FME-UPC. 7 talks Sep-Dec 2026 (e.g. Begoña Nicolás on the three-body pro",
+   "url": "https://www.maia.ub.edu/ssd/ssd-prev.shtml",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "HOLODYN holomorphic dynamics seminar (UB)",
+   "about": "About weekly during term, Room IC, UB maths faculty, 14:00; specialist audience. Static WordPress table (dd.mm.yyyy); about 30 talks listed ",
+   "url": "https://www.ub.edu/dynsys/holodyn/holodyn-seminar/",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "ICCUB (Institut de Ciències del Cosmos UB) seminars and colloquia",
+   "about": "Physics and astrophysics seminars (about 3 a week) plus a monthly ICCUB Colloquium. 7 upcoming before Feb 5, e.g. 14 Jan colloquium 'Buildin",
+   "url": "https://icc.ub.edu/events",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "IMUB Colloquium (Institut de Matemàtica UB)",
+   "about": "About 3 faculty colloquia a year by top speakers plus a student colloquium; currently 'no scheduled colloquiums'. Also mirrored on mat.upc.e",
+   "url": "https://www.imub.ub.edu/next-colloquium/",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "Facultat de Matemàtiques i Informàtica UB agenda",
+   "about": "Would be the main UB maths agenda, but mat.ub.edu did not answer from this network (TCP connect timeout, both curl and WebFetch). Recheck la",
+   "url": "https://mat.ub.edu/agenda/",
+   "channel": "",
+   "group": "academico"
+  },
+  {
+   "name": "Tech Barcelona agenda (Pier01/Pier07)",
+   "about": "Ecosystem agenda at Pier01/Pier07. WordPress CPT 'event' at /wp-json/wp/v2/event has titles and links but no dates (acf empty) and no JSON-L",
+   "url": "https://www.techbarcelona.com/agenda/",
+   "channel": "",
+   "group": "tech"
+  },
+  {
+   "name": "Luma Barcelona discover + createwith.com Barcelona",
+   "about": "Discovery aids for spotting new AI calendars. luma.com/barcelona (api.lu.ma/discover/get-paginated-events?discover_place_api_id=discplace-Wc",
+   "url": "https://createwith.com/cities/barcelona",
+   "channel": "",
+   "group": "tech"
   }
  ],
  "known_venues": {

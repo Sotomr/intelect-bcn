@@ -74,3 +74,13 @@ def load_profile(path=PROFILE):
     disabled = frozenset(data.get("disabled_sources") or [])
     patterns = [p for p in (data.get("exclude_titles") or {}).values() if p]
     return disabled, (re.compile("|".join(f"(?:{p})" for p in patterns)) if patterns else None)
+
+
+def load_editorial_profile(path=PROFILE):
+    """(kinds, topics, hosts) the reader never wants in the editorial file."""
+    try:
+        data = json.loads(Path(path).read_text(encoding="utf-8")).get("editorial") or {}
+    except FileNotFoundError:
+        data = {}
+    return (frozenset(data.get("drop_kinds") or []), frozenset(data.get("drop_topics") or []),
+            frozenset(data.get("drop_hosts") or []))
