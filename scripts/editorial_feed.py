@@ -137,12 +137,26 @@ def validate(feed, *, today=None):
     return feed
 
 
+def unwanted(e):
+    """The reader's profile (data/profile.json): formats, topics, platforms and title keywords."""
+    try:
+        from source_registry import load_profile, load_editorial_profile, fold
+    except ImportError:
+        from scripts.source_registry import load_profile, load_editorial_profile, fold
+    kinds, topics, hosts = load_editorial_profile()
+    _, exclude = load_profile()
+    host = (urlsplit(str(e.get("url", ""))).hostname or "").lower()
+    return (e.get("kind") in kinds or e.get("topic") in topics or host in hosts
+            or bool(exclude and exclude.search(fold(e.get("title", "")))))
+
+
 def tidy(feed, today):
-    """Drop events that already happened, reset the window to today, sort."""
+    """Drop past events and anything outside the reader's profile, reset the window, sort."""
     end = today + timedelta(days=WINDOW_DAYS - 1)
     feed["window"] = {"start": today.isoformat(), "end": end.isoformat()}
     feed["events"] = sorted(
-        (e for e in feed.get("events", []) if isinstance(e, dict) and today.isoformat() <= str(e.get("date", "")) <= end.isoformat()),
+        (e for e in feed.get("events", []) if isinstance(e, dict)
+         and today.isoformat() <= str(e.get("date", "")) <= end.isoformat() and not unwanted(e)),
         key=lambda e: (e["date"], e["time"], e["title"]))
     return feed
 

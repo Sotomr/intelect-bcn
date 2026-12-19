@@ -14,10 +14,14 @@
   const T = {
     ca: {
       skip: 'Salta al programa', views: 'Vistes', more: 'Altres seccions', filters: 'Filtres',
-      navList: 'Programa', navMap: 'Mapa', navSaved: 'Desats',
+      navList: 'Programa', navMap: 'Mapa', navSaved: 'Desats', navExpo: 'Exposicions',
+      expoClosing: 'Tanquen aviat', expoOpen: 'Obertes ara', expoSoon: 'Properament',
+      expoUntil: (d, m) => `Fins al ${d} ${T.ca.monthOf(m)}`, expoFrom: (d, m) => `Des del ${d} ${T.ca.monthOf(m)}`,
+      expoOpens: 'Inaugura', expoLast: 'Últim dia', expoCount: n => `${n} ${n === 1 ? 'exposició' : 'exposicions'}`,
+      expoEmpty: 'No s’ha pogut carregar la llista d’exposicions.', expoNote: 'Exposicions dels principals museus i centres d’art, segons l’Agenda Cultural de la Generalitat.',
       moreScience: 'Ciència', moreGroups: 'Grups', moreRoute: 'Recorregut',
       prevWeek: 'Setmana anterior', nextWeek: 'Setmana següent',
-      lede: 'Debats, xerrades, clubs de lectura i activitats de ciència a Barcelona. Consulta l’accés i la inscripció de cada activitat.',
+      lede: 'Conferències, debats i ciència a Barcelona, amb gent que en sap. Consulta l’accés i la inscripció de cada activitat.',
       footer: "Comprova sempre l’horari, l’aforament i la inscripció a la web de l’organitzador.",
       days: ['dl.', 'dt.', 'dc.', 'dj.', 'dv.', 'ds.', 'dg.'],
       daysLong: ['dilluns', 'dimarts', 'dimecres', 'dijous', 'divendres', 'dissabte', 'diumenge'],
@@ -25,7 +29,7 @@
       monthOf: m => (/^[aeiou]/.test(m) ? 'd’' : 'de ') + m,
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `Del ${a} ${T.ca.monthOf(ma)} de ${ya} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : ma === mb ? `Del ${a} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : `Del ${a} ${T.ca.monthOf(ma)} al ${b} ${T.ca.monthOf(mb)} de ${yb}`,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
-      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'] },
+      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'] },
       fromToday: 'Set dies', rangeLabel: 'Abast del programa', weekChoice: '7 dies', monthChoice: '30 dies',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
@@ -45,17 +49,21 @@
     },
     en: {
       skip: 'Skip to programme', views: 'Views', more: 'Other sections', filters: 'Filters',
-      navList: 'Programme', navMap: 'Map', navSaved: 'Saved',
+      navList: 'Programme', navMap: 'Map', navSaved: 'Saved', navExpo: 'Exhibitions',
+      expoClosing: 'Closing soon', expoOpen: 'On now', expoSoon: 'Opening soon',
+      expoUntil: (d, m) => `Until ${m} ${d}`, expoFrom: (d, m) => `From ${m} ${d}`,
+      expoOpens: 'Opens', expoLast: 'Last day', expoCount: n => `${n} ${n === 1 ? 'exhibition' : 'exhibitions'}`,
+      expoEmpty: 'The exhibitions list could not be loaded.', expoNote: 'Exhibitions at the main museums and art centres, from the Generalitat’s cultural agenda.',
       moreScience: 'Science', moreGroups: 'Groups', moreRoute: 'Walks',
       prevWeek: 'Previous week', nextWeek: 'Next week',
-      lede: 'Debates, talks, book clubs and science events in Barcelona. Check access and registration for each event.',
+      lede: 'Lectures, debates and science in Barcelona, with people who know their subject. Check access and registration for each event.',
       footer: 'Always check times, capacity and registration on the organiser’s website.',
       days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
       daysLong: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
       months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `${ma} ${a}, ${ya} to ${mb} ${b}, ${yb}` : ma === mb ? `${mb} ${a} to ${b}, ${yb}` : `${ma} ${a} to ${mb} ${b}, ${yb}`,
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
-      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'] },
+      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'] },
       fromToday: 'Seven days', rangeLabel: 'Programme date range', weekChoice: '7 days', monthChoice: '30 days',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
@@ -132,6 +140,7 @@
   try { if (localStorage.getItem(RANGE_KEY) === String(MONTH_DAYS)) programmeDays = MONTH_DAYS; } catch {}
   const state = { view: 'lista', day: 'all', group: 'todos', programmeDays };
   let ALL = [];
+  let EXPOS = [];
   const load = () => {
     ALL = (D.events || []).map(ev).filter(e => e.date >= TODAY)
       .sort((a, b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start));
@@ -158,8 +167,8 @@
   function renderMast() {
     const last = state.view === 'mapa' ? lastMap() : lastList();
     const n = state.view === 'guardados' ? ALL.filter(e => saved.has(e.id)).length : ALL.filter(e => e.date <= last).length;
-    $('#week-range').textContent = state.view === 'guardados' ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
-    $('#week-total').textContent = t().count(n);
+    $('#week-range').textContent = state.view === 'guardados' || state.view === 'expos' ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
+    $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : t().count(n);
     const headline = state.view === 'lista' && state.programmeDays === MONTH_DAYS ? 'mapa' : state.view;
     $('#titular').innerHTML = t().h1[headline].map(l => `<span>${l}</span>`).join('');
   }
@@ -216,10 +225,59 @@
     const by = new Map();
     list.forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
     return [...by].map(([d, l]) => `<section class="daygroup" aria-label="${t().daysLong[wdIndex(d)]} ${dayNum(d)}">
-      <header><h2>${dayTitle(d)}<span>${t().dayHead(dayNum(d), month(d))}</span></h2><p>${t().count(l.length)}</p></header>
+      <header><h2>${dayTitle(d)}<span>${t().dayHead(dayNum(d), month(d))}</span></h2><p>${t().count(l.length)}</p>${expoMarks(d)}</header>
       <ul class="rows">${l.map(row).join('')}</ul>
     </section>`).join('');
   }
+  /* ── Exhibitions ── */
+  // On the programme, a day shows the exhibitions that open or close on it.
+  function expoMarks(d) {
+    if (state.view === 'guardados') return '';
+    const marks = EXPOS.filter(x => (x.start === d && x.start >= TODAY) || x.end === d).slice(0, 4);
+    return marks.length ? `<ul class="expo-marks">${marks.map(x => `<li><b>${x.end === d ? t().expoLast : t().expoOpens}</b> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><span>${esc(x.venue)}</span></li>`).join('')}</ul>` : '';
+  }
+  function expoRow(x, label) {
+    return `<li class="row expo-row"><time datetime="${x.end}"><small>${esc(label)}</small></time>
+      <div class="body"><a class="title" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><p class="where">${esc(x.venue)}</p></div><span></span></li>`;
+  }
+  function renderExpos() {
+    const el = $('#expos');
+    if (!EXPOS.length) { el.innerHTML = `<div class="empty"><p>${t().expoEmpty}</p></div>`; return; }
+    const soonEnd = addDays(TODAY, 14);
+    const open = EXPOS.filter(x => x.start <= TODAY);
+    const blocks = [
+      [t().expoClosing, open.filter(x => x.end <= soonEnd), x => t().expoUntil(dayNum(x.end), month(x.end))],
+      [t().expoOpen, open.filter(x => x.end > soonEnd), x => t().expoUntil(dayNum(x.end), month(x.end))],
+      [t().expoSoon, EXPOS.filter(x => x.start > TODAY).sort((a, b) => a.start.localeCompare(b.start)), x => t().expoFrom(dayNum(x.start), month(x.start))],
+    ].filter(([, list]) => list.length);
+    el.innerHTML = blocks.map(([head, list, when]) => `<section class="daygroup">
+      <header><h2>${esc(head)}</h2><p>${t().expoCount(list.length)}</p></header>
+      <ul class="rows">${list.map(x => expoRow(x, when(x))).join('')}</ul></section>`).join('')
+      + `<p class="expo-note">${t().expoNote}</p>`;
+  }
+  const EXPO_FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-exhibitions.json';
+  const EXPO_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-exhibitions.json?ref=intelect-feed';
+  const EXPO_KEY = 'intelect-public-exhibitions-v1', EXPO_MAX_AGE = 9 * 864e5;
+  function validExpos(data) {
+    const stamp = Date.parse(data?.checked_at);
+    if (!data || data.schema_version !== 1 || data.timezone !== TZ || !Array.isArray(data.exhibitions) || data.exhibitions.length > 500
+      || !Number.isFinite(stamp) || Date.now() - stamp > EXPO_MAX_AGE) throw new Error('schema');
+    return data.exhibitions.filter(x => x && isDay(x.start) && isDay(x.end) && x.end >= TODAY && str(x.title, 200) && httpsUrl(x.url))
+      .map(x => ({ title: str(x.title, 200), venue: str(x.venue, 160), start: x.start, end: x.end, url: httpsUrl(x.url) }))
+      .sort((a, b) => a.end.localeCompare(b.end));
+  }
+  async function loadExpos() {
+    for (const [url, headers] of [[EXPO_FEED], [EXPO_API, { Accept: 'application/vnd.github.raw+json' }]]) {
+      try {
+        const data = await getJson(url, headers);
+        EXPOS = validExpos(data);
+        try { localStorage.setItem(EXPO_KEY, JSON.stringify(data)); } catch {}
+        return;
+      } catch {}
+    }
+    try { EXPOS = validExpos(JSON.parse(localStorage.getItem(EXPO_KEY) || 'null')); } catch { EXPOS = []; }
+  }
+
   function renderList() {
     const el = $('#programa');
     if (state.view === 'guardados') {
@@ -319,12 +377,13 @@
     applyStatic();
     renderMast();
     renderControls();
-    const isMap = state.view === 'mapa', isSaved = state.view === 'guardados';
-    $('.controls').hidden = isSaved;
-    $('#programa').hidden = isMap;
+    const isMap = state.view === 'mapa', isSaved = state.view === 'guardados', isExpo = state.view === 'expos';
+    $('.controls').hidden = isSaved || isExpo;
+    $('#programa').hidden = isMap || isExpo;
     $('#mapa').hidden = !isMap;
+    $('#expos').hidden = !isExpo;
     document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
-    if (isMap) renderMap(); else renderList();
+    if (isMap) renderMap(); else if (isExpo) renderExpos(); else renderList();
     updateSavedCount();
     renderChecked();
     stickyOffset();
@@ -561,7 +620,7 @@
   /* Science, Groups and Walks pages exist only on the Sites deployment that ships data-v7.js. */
   if (!window.INTELECT) document.querySelector('.more')?.remove();
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-  if (/^#(mapa|guardados)$/.test(location.hash)) state.view = location.hash.slice(1);
+  if (/^#(mapa|guardados|expos)$/.test(location.hash)) state.view = location.hash.slice(1);
   function showEditions() {
     D.events = baseEvents.slice();
     places = { ...basePlaces };
@@ -595,7 +654,7 @@
     if (refreshing) return refreshing;
     if (!forced && Date.now() - lastRefresh < REFRESH_COOLDOWN) return Promise.resolve();
     lastRefresh = Date.now();
-    refreshing = Promise.all(feeds.map(loadPublicFeed)).then(results => {
+    refreshing = Promise.all([...feeds.map(loadPublicFeed), loadExpos()]).then(results => {
       feeds.forEach((spec, i) => editions.set(spec.key, results[i]));
       updateCalendarDate();
       showEditions();

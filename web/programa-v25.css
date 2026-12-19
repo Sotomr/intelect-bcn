@@ -171,3 +171,16 @@ h1 .red{color:var(--red)}
   #ficha{max-height:92vh;margin:auto 0 0;width:100%;border-radius:12px 12px 0 0;box-shadow:none;border-width:1px 0 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Exhibitions: marks on programme days and the Exposicions view */
+.expo-marks{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.expo-marks li{font-size:13px;line-height:1.3;color:var(--ink-2);border-left:3px solid var(--red);padding-left:8px}
+.expo-marks b{display:block;color:var(--red-ink);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.expo-marks a{color:var(--ink);font-weight:600;text-decoration:none}
+.expo-marks a:hover{text-decoration:underline}
+.expo-marks span{display:block}
+.expo-row{cursor:default}
+.expo-row time small{display:block;font-size:13px;font-weight:700;font-stretch:100%;color:var(--red-ink);line-height:1.2}
+.expo-row a.title{color:var(--ink);text-decoration:none}
+.expo-row a.title:hover{color:var(--red-ink);text-decoration:underline}
+.expo-note{margin:18px 0 0;font-size:13px;color:var(--ink-3)}
