@@ -2,7 +2,6 @@
  "note": "Organisers, groups and agendas the editorial agent checks. Edit freely.",
  "platforms": [
   "https://luma.com/barcelona",
-  "https://www.meetup.com/find/?location=es--Barcelona",
   "https://guia.barcelona.cat/",
   "https://bibliotecavirtual.diba.cat/",
   "https://ateneubcn.cat/programacio/",
@@ -116,16 +115,6 @@
    "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica"
   },
   {
-   "name": "Socrates Café",
-   "about": "Filosofía · recurrente · sin lectura previa",
-   "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/"
-  },
-  {
-   "name": "Paso Ligero",
-   "about": "Literatura · cinco sesiones · lectura previa",
-   "url": "https://www.meetup.com/paso-ligero-una-escuela-de-literatura-y-edicion/"
-  },
-  {
    "name": "BIAP Open Conversations",
    "about": "Filosofía académica · calendario para seguir",
    "url": "https://biap.ub.edu/calendar/"
@@ -187,13 +176,6 @@
    "group": "joven"
   },
   {
-   "name": "Backstory English Bookshop",
-   "about": "Literatura · clubes en inglés",
-   "url": "https://www.backstorybookshop.com/events",
-   "channel": "https://www.instagram.com/backstorybookshop/",
-   "group": "independiente"
-  },
-  {
    "name": "Club de lectura feminista UPCArts",
    "about": "Literatura · universidad",
    "url": "https://etseib.upc.edu/ca/esdeveniments/3a-edicio-club-de-lectura-feminista",
@@ -218,12 +200,6 @@
    "url": "https://bibliotecavirtual.diba.cat/ca/club-detalle/-/detall/YNmTqQq7Iyoi/CLUB_DE_LECTURA/442130/334179217",
    "channel": "https://s2.puntxarxa.org/cbb/cursos/llista_cursos.php?centre=30",
    "group": "agenda"
-  },
-  {
-   "name": "AI Engineers Barcelona",
-   "about": "Tecnología · trabajo entre pares",
-   "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/",
-   "group": "independiente"
   },
   {
    "name": "Agenda IA",
@@ -259,12 +235,6 @@
    "name": "Club Lletraferida",
    "about": "Ensayo y ficción en bares",
    "url": "https://www.eventbrite.com/e/entradas-club-lletraferida-pajaritos-prenados-2003282548028",
-   "group": "independiente"
-  },
-  {
-   "name": "Practical Philosophy Club",
-   "about": "Filosofía en un bar",
-   "url": "https://www.meetup.com/es-es/practical-philosophy-club-barcelona/",
    "group": "independiente"
   },
   {
@@ -318,12 +288,6 @@
    "group": "independiente"
   },
   {
-   "name": "Escèptics al Pub",
-   "about": "Ciencia y pensamiento crítico",
-   "url": "https://www.meetup.com/escepticspub-barcelona-meetup/",
-   "group": "independiente"
-  },
-  {
    "name": "Jaŋde × La Carbonera",
    "about": "Lectura y pensamiento social",
    "url": "https://carbonera.cat/jande/",
@@ -371,22 +335,9 @@
    "group": "joven"
   },
   {
-   "name": "Ciempiés · Cine Club Secreto",
-   "about": "Cine de género y debate",
-   "url": "https://www.meetup.com/club-de-cine-una-peli-una-bebida-una-charla/",
-   "channel": "https://www.instagram.com/ciempies.talleres/",
-   "group": "independiente"
-  },
-  {
    "name": "A las Musas",
    "about": "Historia del arte en grupo",
    "url": "https://www.entrees.es/index.php/it/event/ext/club-de-lectura-sobre-historia-del-arte-a-las-musas-en-barcelona---------biglietti",
-   "group": "independiente"
-  },
-  {
-   "name": "The Good Books Club",
-   "about": "Lectura social en Sant Andreu",
-   "url": "https://www.meetup.com/es-es/the-good-books-club/",
    "group": "independiente"
   },
   {
@@ -488,21 +439,9 @@
    "group": "agenda"
   },
   {
-   "name": "Barcelona Entrepreneurs and Startups",
-   "about": "Empresa · red internacional",
-   "url": "https://www.meetup.com/es-es/barcelona-entrepreneurs-and-startups/",
-   "group": "independiente"
-  },
-  {
    "name": "codebar Barcelona",
    "about": "Mentoría de programación",
    "url": "https://codebar.io/workshops/3954",
-   "group": "independiente"
-  },
-  {
-   "name": "Barcelona Game Creators",
-   "about": "Videojuegos y programación",
-   "url": "https://www.meetup.com/es-es/barcelona-game-creators/",
    "group": "independiente"
   },
   {
@@ -539,12 +478,6 @@
    "name": "Barcelona Founders Forge",
    "about": "Founders · Tecnología",
    "url": "https://luma.com/founders-forge?k=c",
-   "group": "independiente"
-  },
-  {
-   "name": "Barcelona SaaS Founders Circle",
-   "about": "Founders · Tecnología",
-   "url": "https://www.meetup.com/es-es/saas-founder-meetup/",
    "group": "independiente"
   },
   {
@@ -656,20 +589,6 @@
    "url": "https://sites.google.com/view/dlbcn2026/home",
    "channel": "",
    "group": "academico"
-  },
-  {
-   "name": "DeepTech Talks Barcelona",
-   "about": "IA aplicada y deep tech · ponentes expertos · inglés",
-   "url": "https://www.meetup.com/deeptech-barcerlona/",
-   "channel": "",
-   "group": "experto"
-  },
-  {
-   "name": "QuantumBarcelona",
-   "about": "Computación y física cuántica · charlas con investigadores",
-   "url": "https://www.meetup.com/meetup-group-quantumbarcelona/",
-   "channel": "",
-   "group": "experto"
   }
  ],
  "known_venues": {

@@ -38,8 +38,8 @@ Where to look, in this order:
 
 1. `data/editorial_watchlist.json`: `organisers` (about a hundred groups the
    editors already follow, with their web `url` and `channel`) and `platforms`
-   (Luma and Meetup in Barcelona, the city's Guia, Diba libraries, Ateneu, CCCB).
-2. Web searches in Catalan, Spanish and English, for example:
+   (Luma in Barcelona, the city's Guia, Diba libraries, Ateneu, CCCB).
+2. Web searches in Catalan and Spanish first (English only for research talks), for example:
    `conferència Barcelona <mes>`, `debat geopolítica Barcelona`,
    `conferencia filosofía Barcelona`, `conferencia ciencia Barcelona <mes> 2027`,
    `AI talk Barcelona`, `deep learning Barcelona seminar`, `quantum talk Barcelona`,
@@ -60,7 +60,13 @@ lectures, debates and panels with named speakers, academic seminars and symposia
 (e.g. Deep Learning Barcelona Symposium, ICREA or CRM colloquia), science talks,
 and technology/AI/quantum talks with real content. The reader's profile
 (`docs/AI_CONTEXT.md`) is **science and technology, politics and geopolitics,
-philosophy**, at a high, even academic, level, in Catalan, Spanish or English.
+philosophy** (physics, astronomy and the universe above all), at a high, even
+academic, level, in Catalan, Spanish or English.
+
+Favour the **local young intellectual scene**: Barcelona groups made by and for
+locals, like Begudes amb Classe, Youth Economic Circle or Club Tocqueville, and
+the best research centres' public talks. Fewer, better plans beat a long list.
+Leave out events aimed at tourists or expats, and anything on Meetup.
 
 ### What does not belong
 
@@ -75,7 +81,7 @@ invitation-only or members-only sessions, anything you could not confirm.
 ### Verification rule
 
 Include an event only if its date **and** start time are stated on the
-organiser's page or its official ticket/registration page (Luma, Meetup,
+organiser's page or its official ticket/registration page (Luma,
 Eventbrite, Ticketing, Atrápalo, the venue's site). If the time is missing,
 leave the event out. Do not guess venues; if the organiser only says "Barcelona",
 leave it out too. Instagram-only announcements cannot be checked from here:

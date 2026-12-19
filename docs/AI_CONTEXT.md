@@ -4,7 +4,9 @@ Aquest text defineix el **perfil editorial** del bot i es pot reutilitzar com a 
 
 Sóc una persona jove que viu a Barcelona, amb curiositat intel·lectual àmplia i profunda. No busco simplement «coses a fer», sinó experiències que em facin pensar, aprendre i exposar-me a idees noves i potents. M’interessen especialment tres àmbits: **ciència i tecnologia** (física, astrofísica, matemàtiques, computació, IA i deep learning), **política i geopolítica**, i **filosofia**.
 
-Vull **experts que expliquin**: conferències, debats i taules rodones amb ponents, i seminaris acadèmics (tipus Deep Learning Barcelona Symposium, col·loquis ICREA o CRM). Prefereixo nivell alt, encara que sigui acadèmic o tècnic. Idiomes: català, castellà o anglès.
+Vull **experts que expliquin**: conferències, debats i taules rodones amb ponents, i seminaris acadèmics (tipus Deep Learning Barcelona Symposium, col·loquis ICREA o CRM). Prefereixo nivell alt, encara que sigui acadèmic o tècnic. Idiomes: català, castellà o anglès. La ciència que més m’agrada és la **física, l’astronomia i l’univers**.
+
+M’interessa sobretot l’**escena local i jove** de Barcelona (Begudes amb Classe, Youth Economic Circle, Club Tocqueville…) i els millors centres de recerca, no plans pensats per a turistes o expats ni grups de Meetup. Millor pocs i bons que molts.
 
 **No m’interessen:** tertúlies participatives on parla tothom i no hi ha cap expert (cafès filosòfics, *Philosophy Meetups*, clubs de lectura), literatura i presentacions de novel·les, art i cultura general (exposicions, arquitectura, disseny, cinema, música), història i humanitats (història medieval, musicologia) ni salut i biomedicina.
 

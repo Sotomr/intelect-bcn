@@ -294,6 +294,27 @@
       "event_path": "/barcelona-machine-learning-meetup/events/[A-Za-z0-9]+/?",
       "exclude": "afterwork|rooftop|networking drinks|party|fiesta",
       "note": "Expert-talk tech group (Meetup public iCal, next 10 events)."
+    },
+    {
+      "id": "club-tocqueville",
+      "organizer": "Club Tocqueville",
+      "adapter": "jsonld",
+      "url": "https://clubtocqueville.com/",
+      "event_host": "clubtocqueville.com",
+      "event_path": "/events/[a-z0-9-]+/?",
+      "wall_clock": true,
+      "exclude": "madrid|club de lectura",
+      "note": "Young local liberal-thought club; monthly Seminario de Pensamiento at UB Facultat de Dret. JSON-LD stamps 19:00 local as +00:00, hence wall_clock."
+    },
+    {
+      "id": "logos-ub",
+      "organizer": "LOGOS · Filosofia analítica (UB)",
+      "adapter": "ics",
+      "url": "https://www.ub.edu/grc_logos/events.ics",
+      "event_host": "www.ub.edu",
+      "event_path": "/grc_logos/activities/[a-z0-9-]+/?",
+      "exclude": "^tba$|^tbc$|girona|online",
+      "note": "UB analytic philosophy research group; seminars at the Faculty of Philosophy."
     }
   ]
 }
