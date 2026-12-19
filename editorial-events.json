@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "timezone": "Europe/Madrid",
- "generated_at": "2026-12-18T19:30:03.130Z",
+ "generated_at": "2026-12-19T17:36:24.445Z",
  "events": [
   {
    "id": "vilaurania-radioastronomia-20270113",
@@ -167,6 +167,27 @@
     "name": "Biblioteca Mercè Rodoreda",
     "address": "Carrer de les Camèlies, 76–80",
     "area": "Horta-Guinardó",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "id": "la-barraca-72391-2027-01-21",
+   "title": "Historias del buen valle · projecció i col·loqui amb José Luis Guerín",
+   "organizer": "Centre Cívic La Sagrera – La Barraca · Pantalla BDC",
+   "date": "2027-01-21",
+   "time": "18:00",
+   "end_time": "",
+   "url": "https://ajuntament.barcelona.cat/ccivics/lasagrera/p/72391/pellicula-historias-del-buen-valle-jose-luis-guerin-colloqui",
+   "kind": "cineforo",
+   "topic": "Cine y cultura",
+   "language": "Versió original subtitulada en castellà",
+   "price": "Gratuït amb inscripció nominal a partir del 6 de gener.",
+   "summary": "Projecció presencial del documental sobre la memòria i els canvis del barri de Vallbona. El director s’afegeix al col·loqui en línia després de la pel·lícula.",
+   "venue": {
+    "name": "Centre Cívic La Sagrera – La Barraca",
+    "address": "Carrer de Martí Molins, 29",
+    "area": "La Sagrera",
     "lat": null,
     "lng": null
    }
