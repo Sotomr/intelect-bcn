@@ -120,10 +120,12 @@ def register_url(value, sid):
         if ticket and ticket.hostname == "entrades.cccb.org" and ticket.path == "/muslinkIV/index.jsp" and not ticket.fragment:
             pairs = [part.partition("=") for part in ticket.query.split("&")]
             fields = {key: val for key, eq, val in pairs if eq}
-            constants = {"lang": "1", "nom_cache": "CCCB", "property": "CCCB"}
+            constants = {"nom_cache": "CCCB", "property": "CCCB"}
+            language = fields.pop("lang", "")
             code = fields.pop("codiActiv", "")
-            if len(pairs) == 4 and fields == constants and re.fullmatch(r"[1-9][0-9]{0,8}", code):
-                return f"https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv={code}&lang=1&nom_cache=CCCB&property=CCCB"
+            if (len(pairs) == 4 and fields == constants and language in {"1", "2"}
+                    and re.fullmatch(r"[1-9][0-9]{0,8}", code)):
+                return f"https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv={code}&lang={language}&nom_cache=CCCB&property=CCCB"
     same = event_url(value, sid)
     if same:
         return same
