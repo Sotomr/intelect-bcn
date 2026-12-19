@@ -46,12 +46,17 @@ class TestIndependentRadar(unittest.TestCase):
 
     def test_cccb_session_names_match_date_not_dom_order(self):
         doc = soup('''<div class="subhero-card-text"><span>19 diciembre 2026 - 8 mayo 2027</span></div>
+        <a href="https://entrades.cccb.org/muslinkIV/index.jsp">General tickets</a>
+        <a href="https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv=545&amp;lang=1&amp;nom_cache=CCCB&amp;property=CCCB">Reservar</a>
         <div class="mp-user-content"><ul><li>16 de enero: ¿Quién explica el futuro?</li>
         <li>19 de diciembre: El cuerpo irradiado.</li></ul></div>
         <ul><li><p class="mp-listitem-title">19 diciembre</p><p class="mp-listitem-description">11:00 - 13:00 h</p></li>
         <li><p class="mp-listitem-title">16 enero</p><p class="mp-listitem-description">12:00 - 14:00 h</p></li>
         <li><p class="mp-listitem-title">17 febrero</p><p class="mp-listitem-description">11:00 - 12:00 h</p></li></ul>''')
         records = r.cccb_sessions(doc, "https://www.cccb.org/ca/w/activitats/a", self.start, self.end)
+        self.assertEqual({e.registration for e in records}, {
+            "https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv=545&lang=1&nom_cache=CCCB&property=CCCB"
+        })
         self.assertEqual([(x.title, x.date, x.time) for x in records], [
             ("El cuerpo irradiado", "2026-12-19", "11:00"), ("¿Quién explica el futuro?", "2027-01-16", "12:00")])
 
