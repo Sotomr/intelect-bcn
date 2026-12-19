@@ -64,7 +64,7 @@ def test_tidy_drops_past_events_and_moves_window():
     assert f.validate(out, today=TODAY)
 
 
-def test_profile_drops_meetup_reading_clubs_and_film_but_keeps_science():
+def test_profile_drops_meetup_reading_clubs_and_art_but_keeps_science_and_film():
     from scripts import editorial_feed as ef
     base = {"kind": "charla", "topic": "Ciencia", "title": "Què és real? Física quàntica",
             "url": "https://guia.barcelona.cat/ca/detall/x"}
@@ -72,5 +72,6 @@ def test_profile_drops_meetup_reading_clubs_and_film_but_keeps_science():
     assert not ef.unwanted({**base, "kind": "taller", "title": "Observació amb telescopi per a adults"})
     assert ef.unwanted({**base, "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/1/"})
     assert ef.unwanted({**base, "kind": "lectura"})
-    assert ef.unwanted({**base, "topic": "Cine y medios"})
+    assert ef.unwanted({**base, "topic": "Arte y fotografía"})
+    assert not ef.unwanted({**base, "kind": "proyeccion", "topic": "Cine y medios"})
     assert ef.unwanted({**base, "title": "La dona del quimono: presentació del llibre"})

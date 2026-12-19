@@ -1,5 +1,5 @@
 {
-  "about": "Perfil de l'usuari (enquesta 2026-12-19): ciència i tecnologia, política i geopolítica, filosofia; conferències, debats i seminaris de nivell alt (ca/es/en). Prioritat: escena local i jove (Begudes amb Classe, Youth Economic Circle, Club Tocqueville), no plans pensats per a turistes o expats. Fora: Meetup (cutre i per a estrangers), tertúlies participatives (Meetup), literatura, art i cultura general, història i humanitats, salut i biomedicina.",
+  "about": "Perfil de l'usuari (enquesta 2026-12-19 + memòria de ChatGPT): treballa en IA, tecnologia, matemàtiques i negoci. Temes: IA i aprenentatge automàtic, matemàtiques i computació quàntica/física (5); filosofia i història de les idees, política, economia i societat, cinema d'autor (4); astronomia (3). Formats: seminaris de recerca i conferències amb preguntes; debats; tertúlies i cercles joves de qualitat (per sota de les xerrades). Cinema: preestrenes, VOSE, cicles, A24 i sessions amb col·loqui (Verdi, Filmoteca, Phenomena, Zumzeig, Mooby). Fora: Meetup, plans per a turistes o expats, literatura i presentacions de llibres, art general, història i humanitats, salut i biomedicina, xerrades comercials o d'IA genèrica.",
   "disabled_sources": [
     "books-politics-philosophy-meetup",
     "charlas-filosofia-meetup",
@@ -27,19 +27,16 @@
   ],
   "exclude_titles": {
     "literatura": "club de lectura|klub de lectura|book ?club|llibre forum|seminari de lectura|literari|literatur|novel|poesi|poema|recital|escriptor|escritor|lectores|presentacio del llibre|presentacion del libro|[»'’], d[e’' ]",
-    "art_i_cultura": "exposicio|exposicion|concert|cinema|cinefor|projeccio|proyeccion|pelicula|art contemporani|arquitectur|disseny|teatre|teatro|dansa|danza|opera\\b",
+    "art_i_cultura": "exposicio|exposicion|concert|art contemporani|disseny|teatre|teatro|dansa|danza|opera\\b",
     "historia_i_humanitats": "historia medieval|edat mitjana|edad media|musicolog|historia de l.art|historia del arte|arqueolog|patrimoni",
     "salut_i_biomedicina": "salut|salud|medicin|cancer|oncolog|biomedic|bioenginy|bioingenier|farmac|nutrici|alzheimer|smart drugs"
   },
   "editorial": {
     "drop_kinds": [
-      "lectura",
-      "cineforo",
-      "proyeccion"
+      "lectura"
     ],
     "drop_topics": [
       "Literatura",
-      "Cine y medios",
       "Arte y fotografía",
       "Arte y sociedad",
       "Música y sonido",
@@ -49,5 +46,274 @@
       "meetup.com",
       "www.meetup.com"
     ]
+  },
+  "taste": {
+    "about": "Pesos per a la pàgina 'Per a tu' (enquesta + memòria de ChatGPT, 2026-12-19). El lector treballa en IA, tecnologia, matemàtiques i negoci; va als seminaris del CRM (també a Bellaterra) i li encanten simposis com el Deep Learning Barcelona. Vol saber què s'hi tractarà, el nivell i per què li pot interessar. Els patrons s'apliquen al títol, organitzador, tema i resum sense accents ni majúscules.",
+    "topics": {
+      "ia": {
+        "weight": 5,
+        "ca": "IA",
+        "en": "AI",
+        "pattern": "\\b(ia|ai|a\\.i\\.|ml|llm|llms|gpt|agents?|machine learning|deep learning|aprenentatge automatic|aprendizaje automatico|intel.ligencia artificial|inteligencia artificial|artificial intelligence|xarxes neuronals|redes neuronales|neural|generative|generativ|transformers?|xai|compressi|quantiz|quantitz|tensor network|xarxes tensorials|optimitzaci|optimizaci|optimization)\\b"
+      },
+      "math": {
+        "weight": 5,
+        "ca": "Matemàtiques",
+        "en": "Maths",
+        "pattern": "matemat|mathemat|\\bmaths?\\b|algebra|geometr|topolog|probabil|estadistic|statistic|theorem|teorema|hecke|equacion|equation|dynamical|sistemes dinamics|number theory|mean.field|camp mitja|campo medio|saddle|punts de sella|contracci"
+      },
+      "fisica": {
+        "weight": 5,
+        "ca": "Quàntica i física",
+        "en": "Quantum and physics",
+        "pattern": "fisica|physics|quantum|quantic|cuantic|qml|\\bhpc\\b|supercomput|particul|relativitat|relatividad|relativity|forat negre|agujero negro|black hole"
+      },
+      "tech": {
+        "weight": 4,
+        "ca": "Tecnologia",
+        "en": "Technology",
+        "pattern": "tecnolog|technolog|\\btech\\b|software|enginy|ingenier|engineer|robot|comput|cyber|ciber|semiconduct|chips?\\b|data\\b|dades|datos|open source|developer|programaci"
+      },
+      "negoci": {
+        "weight": 3,
+        "ca": "Negoci i startups",
+        "en": "Business and startups",
+        "pattern": "startup|emprenedor|emprendedor|founder|fundador|negoci|negocio|business|venture|inversi|investor|empresa|scaleup|producte|product\\b|estrategia|strategy|leaders?\\b|lideratge|liderazgo|innovaci"
+      },
+      "economia": {
+        "weight": 4,
+        "ca": "Economia",
+        "en": "Economics",
+        "pattern": "economi|mercat|mercado|finan|inflaci|comerc|aranzel|arancel|tariff|monetari"
+      },
+      "geopol": {
+        "weight": 4,
+        "ca": "Geopolítica",
+        "en": "Geopolitics",
+        "pattern": "geopolit|internacional|america first|eeuu|estats units|estados unidos|xina|china|russi|ucraina|ucrania|europa|nato|otan|guerra|defensa|aillacionist|ordre mundial|orden mundial"
+      },
+      "politica": {
+        "weight": 4,
+        "ca": "Política",
+        "en": "Politics",
+        "pattern": "politic|democr|extrema dreta|extrema derecha|eleccion|eleccions|govern|gobierno|totalitar|populis|estat\\b|ciutadania"
+      },
+      "filosofia": {
+        "weight": 4,
+        "ca": "Filosofia i idees",
+        "en": "Philosophy and ideas",
+        "pattern": "filosof|philosoph|\\betica\\b|ethic|realitat|realidad|conscien|\\bment\\b|\\bmente\\b|\\bmind\\b|veritat|verdad|pensament|epistem|\\blogica\\b|haraway|debord|hedonis|historia de les idees|historia de las ideas|history of ideas"
+      },
+      "energia": {
+        "weight": 3,
+        "ca": "Energia i clima",
+        "en": "Energy and climate",
+        "pattern": "energi|nuclear|clima|climat|transicio energetica|transicion energetica"
+      },
+      "astro": {
+        "weight": 3,
+        "ca": "Astronomia",
+        "en": "Astronomy",
+        "pattern": "\\bunivers(e|o)?\\b|cosmolog|astro|big.bang|planet|galax|radioastronom|eclips|\\bespai\\b|\\bspace\\b"
+      },
+      "cinema": {
+        "weight": 4,
+        "ca": "Cinema d'autor",
+        "en": "Auteur cinema",
+        "pattern": "preestren|pre-?premiere|avant.premiere|\\bvose\\b|\\bvos\\b|versio original|version original|original version|\\ba24\\b|cicle de cinema|ciclo de cine|film series|retrospectiv|cineclub|cinefor|col.loqui amb|coloquio con|q&a|presentacio de la pel|amb el director|con el director|amb la directora|con la directora|\\bfilm\\b|pel.licula|pelicula|presentacio a carrec|presentacio i col.loqui|sessio acompanyada|\\(vose\\)"
+      }
+    },
+    "formats": {
+      "academic": {
+        "weight": 2,
+        "ca": "Nivell acadèmic",
+        "en": "Academic level",
+        "pattern": "seminar|seminari|colloquium|symposium|simposi|lecture|conferencia|conference|workshop on|course|curs\\b|curso|session \\d|sessio \\d|introduction to|keynote"
+      },
+      "debat": {
+        "weight": 1,
+        "ca": "Debat",
+        "en": "Debate",
+        "pattern": "debat|debate|taula rodona|mesa redonda|panel|dialeg|dialogo|dialogue|versus|\\bvs\\b"
+      },
+      "hands_on": {
+        "weight": -1,
+        "ca": "",
+        "en": "",
+        "pattern": "hands.on|build your|networking|afterwork|social\\b|drinks|copes|meetup\\b"
+      },
+      "tertulia": {
+        "weight": -1,
+        "ca": "Tertúlia",
+        "en": "Discussion circle",
+        "pattern": "tertuli|cafe continental|cafe filosofic|cercle|circulo|circle\\b"
+      },
+      "generic": {
+        "weight": -2,
+        "ca": "",
+        "en": "",
+        "pattern": "leaders in|summit|pitch|demo day|masterclass gratuita|webinar|vendes|ventas|sales\\b|marketing"
+      },
+      "qa": {
+        "weight": 1,
+        "ca": "Amb preguntes",
+        "en": "With Q&A",
+        "pattern": "col.loqui|coloquio|q&a|preguntes|preguntas|questions"
+      }
+    },
+    "organizers": {
+      "Centre de Recerca Matemàtica": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "ICREA": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "Deep Learning Barcelona": {
+        "weight": 4,
+        "ca": "Dels teus preferits",
+        "en": "One of your favourites"
+      },
+      "ELLIS": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "ICFO": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "IFAE": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "ICCUB": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "Barcelona Supercomputing": {
+        "weight": 3,
+        "ca": "Centre de recerca",
+        "en": "Research centre"
+      },
+      "Matemàtiques UPC": {
+        "weight": 2,
+        "ca": "Universitat",
+        "en": "University"
+      },
+      "UPC": {
+        "weight": 1,
+        "ca": "Universitat",
+        "en": "University"
+      },
+      "Club Tocqueville": {
+        "weight": 2,
+        "ca": "Escena jove local",
+        "en": "Local young scene"
+      },
+      "Begudes amb Classe": {
+        "weight": 2,
+        "ca": "Escena jove local",
+        "en": "Local young scene"
+      },
+      "Youth Economic Circle": {
+        "weight": 2,
+        "ca": "Escena jove local",
+        "en": "Local young scene"
+      },
+      "Itnig": {
+        "weight": 2,
+        "ca": "Tech local",
+        "en": "Local tech"
+      },
+      "Claude Community": {
+        "weight": 2,
+        "ca": "Laboratori d'IA",
+        "en": "AI lab"
+      },
+      "OpenAI": {
+        "weight": 2,
+        "ca": "Laboratori d'IA",
+        "en": "AI lab"
+      },
+      "DeepMind": {
+        "weight": 2,
+        "ca": "Laboratori d'IA",
+        "en": "AI lab"
+      },
+      "Hugging Face": {
+        "weight": 2,
+        "ca": "Laboratori d'IA",
+        "en": "AI lab"
+      },
+      "CIDOB": {
+        "weight": 2,
+        "ca": "Think tank",
+        "en": "Think tank"
+      },
+      "IBEI": {
+        "weight": 2,
+        "ca": "Think tank",
+        "en": "Think tank"
+      },
+      "Ateneu Barcelonès": {
+        "weight": 1,
+        "ca": "",
+        "en": ""
+      },
+      "CCCB": {
+        "weight": 1,
+        "ca": "",
+        "en": ""
+      },
+      "Centre Cívic": {
+        "weight": -1,
+        "ca": "",
+        "en": ""
+      },
+      "Biblioteques de Barcelona": {
+        "weight": -1,
+        "ca": "",
+        "en": ""
+      },
+      "Filmoteca de Catalunya": {
+        "weight": 1,
+        "ca": "Els teus cinemes",
+        "en": "Your cinemas"
+      },
+      "Verdi": {
+        "weight": 1,
+        "ca": "Els teus cinemes",
+        "en": "Your cinemas"
+      },
+      "Phenomena": {
+        "weight": 1,
+        "ca": "Els teus cinemes",
+        "en": "Your cinemas"
+      },
+      "Zumzeig": {
+        "weight": 1,
+        "ca": "Els teus cinemes",
+        "en": "Your cinemas"
+      },
+      "Mooby": {
+        "weight": 1,
+        "ca": "Els teus cinemes",
+        "en": "Your cinemas"
+      }
+    },
+    "min_score": 5,
+    "max_picks": 15,
+    "highlights": 3,
+    "max_per_organizer": 3,
+    "max_per_topic": {
+      "cinema": 4
+    }
   }
 }

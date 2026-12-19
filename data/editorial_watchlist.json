@@ -701,6 +701,20 @@
    "url": "https://createwith.com/cities/barcelona",
    "channel": "",
    "group": "tech"
+  },
+  {
+   "name": "Cines Verdi Barcelona",
+   "about": "Special sessions only: pre-premieres, 'Dijous d'imprescindibles', 'Dimecres cultural', screenings with presentation or col·loqui (VOSE). Check /proximament and film pages for PRESENTACIÓ / COL·LOQUI / PREESTRENA.",
+   "url": "https://barcelona.cines-verdi.com/proximament",
+   "channel": "",
+   "group": "cinema"
+  },
+  {
+   "name": "Phenomena Experience",
+   "about": "Repertoire and event screenings (35/70 mm, 4K restorations, cycles). Only films with one or two sessions or listed in a cycle; not new releases.",
+   "url": "https://phenomena-experience.com/index?pag=cartelera",
+   "channel": "",
+   "group": "cinema"
   }
  ],
  "known_venues": {

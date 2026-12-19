@@ -1,0 +1,23 @@
+[
+  {
+    "id": "scfis-news",
+    "kind": "rss",
+    "organizer": "Societat Catalana de Física",
+    "url": "https://scfis.iec.cat/feed/",
+    "page": "https://scfis.iec.cat/"
+  },
+  {
+    "id": "tech-barcelona",
+    "kind": "rss",
+    "organizer": "Tech Barcelona (Pier01)",
+    "url": "https://www.techbarcelona.com/event/feed/",
+    "page": "https://www.techbarcelona.com/agenda/"
+  },
+  {
+    "id": "ai-safety-bcn-substack",
+    "kind": "rss",
+    "organizer": "AI Safety Barcelona",
+    "url": "https://aisafetybcn.substack.com/feed",
+    "page": "https://aisafetybcn.substack.com/"
+  }
+]

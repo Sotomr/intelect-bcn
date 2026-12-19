@@ -14,7 +14,11 @@
   const T = {
     ca: {
       skip: 'Salta al programa', views: 'Vistes', more: 'Altres seccions', filters: 'Filtres',
-      navList: 'Programa', navMap: 'Mapa', navSaved: 'Desats', navExpo: 'Exposicions',
+      navList: 'Programa', navMap: 'Mapa', navSaved: 'Desats', navExpo: 'Exposicions', navForYou: 'Per a tu',
+      recoTop: 'No t’ho perdis', recoMore: 'També per a tu', recoCount: n => `${n} ${n === 1 ? 'recomanació' : 'recomanacions'}`,
+      recoSessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`, recoEmpty: 'Encara no hi ha recomanacions. Mira el programa complet.',
+      recoNote: 'Triat automàticament cada dia segons el teu perfil: IA, matemàtiques, física, tecnologia, negoci, geopolítica i filosofia, amb prioritat per als centres de recerca i l’escena jove local.',
+      recoSeeAll: 'Tot el programa',
       expoClosing: 'Tanquen aviat', expoOpen: 'Obertes ara', expoSoon: 'Properament',
       expoUntil: (d, m) => `Fins al ${d} ${T.ca.monthOf(m)}`, expoFrom: (d, m) => `Des del ${d} ${T.ca.monthOf(m)}`,
       expoOpens: 'Inaugura', expoLast: 'Últim dia', expoCount: n => `${n} ${n === 1 ? 'exposició' : 'exposicions'}`,
@@ -29,7 +33,7 @@
       monthOf: m => (/^[aeiou]/.test(m) ? 'd’' : 'de ') + m,
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `Del ${a} ${T.ca.monthOf(ma)} de ${ya} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : ma === mb ? `Del ${a} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : `Del ${a} ${T.ca.monthOf(ma)} al ${b} ${T.ca.monthOf(mb)} de ${yb}`,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
-      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'] },
+      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'] },
       fromToday: 'Set dies', rangeLabel: 'Abast del programa', weekChoice: '7 dies', monthChoice: '30 dies',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
@@ -49,7 +53,11 @@
     },
     en: {
       skip: 'Skip to programme', views: 'Views', more: 'Other sections', filters: 'Filters',
-      navList: 'Programme', navMap: 'Map', navSaved: 'Saved', navExpo: 'Exhibitions',
+      navList: 'Programme', navMap: 'Map', navSaved: 'Saved', navExpo: 'Exhibitions', navForYou: 'For you',
+      recoTop: 'Don’t miss', recoMore: 'Also for you', recoCount: n => `${n} ${n === 1 ? 'pick' : 'picks'}`,
+      recoSessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`, recoEmpty: 'No recommendations yet. See the full programme.',
+      recoNote: 'Picked automatically every day from your profile: AI, maths, physics, technology, business, geopolitics and philosophy, with priority for research centres and the local young scene.',
+      recoSeeAll: 'Full programme',
       expoClosing: 'Closing soon', expoOpen: 'On now', expoSoon: 'Opening soon',
       expoUntil: (d, m) => `Until ${m} ${d}`, expoFrom: (d, m) => `From ${m} ${d}`,
       expoOpens: 'Opens', expoLast: 'Last day', expoCount: n => `${n} ${n === 1 ? 'exhibition' : 'exhibitions'}`,
@@ -63,7 +71,7 @@
       months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `${ma} ${a}, ${ya} to ${mb} ${b}, ${yb}` : ma === mb ? `${mb} ${a} to ${b}, ${yb}` : `${ma} ${a} to ${mb} ${b}, ${yb}`,
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
-      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'] },
+      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'] },
       fromToday: 'Seven days', rangeLabel: 'Programme date range', weekChoice: '7 days', monthChoice: '30 days',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
@@ -92,8 +100,9 @@
 
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  /* Data comes with interpuncts and dashes as separators; show them as plain commas. */
-  const clean = s => String(s ?? '').replace(/\s*·\s*/g, ', ').replace(/\s+[—–]\s+/g, ', ').replace(/\s+\/\s+/g, ', ').replace(/,\s*,/g, ',').trim();
+  /* Data comes with interpuncts and dashes as separators; show them as plain commas.
+     A middle dot between letters is the Catalan l·l (col·loqui, Vil·la), not a separator. */
+  const clean = s => String(s ?? '').replace(/\s+·\s+|\s+·|·\s+/g, ', ').replace(/\s+[—–]\s+/g, ', ').replace(/\s+\/\s+/g, ', ').replace(/,\s*,/g, ',').trim();
   const langText = s => { let out = clean(s); t().langs.forEach(([re, v]) => { out = out.replace(re, v); }); return cap(out); };
 
   const ymd = new Intl.DateTimeFormat('sv-SE', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -138,9 +147,10 @@
   const WEEK_DAYS = 7, MONTH_DAYS = 30;
   let programmeDays = WEEK_DAYS;
   try { if (localStorage.getItem(RANGE_KEY) === String(MONTH_DAYS)) programmeDays = MONTH_DAYS; } catch {}
-  const state = { view: 'lista', day: 'all', group: 'todos', programmeDays };
+  const state = { view: 'perati', day: 'all', group: 'todos', programmeDays };
   let ALL = [];
   let EXPOS = [];
+  let RECO = [];
   const load = () => {
     ALL = (D.events || []).map(ev).filter(e => e.date >= TODAY)
       .sort((a, b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start));
@@ -167,8 +177,8 @@
   function renderMast() {
     const last = state.view === 'mapa' ? lastMap() : lastList();
     const n = state.view === 'guardados' ? ALL.filter(e => saved.has(e.id)).length : ALL.filter(e => e.date <= last).length;
-    $('#week-range').textContent = state.view === 'guardados' || state.view === 'expos' ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
-    $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : t().count(n);
+    $('#week-range').textContent = ['guardados', 'expos', 'perati'].includes(state.view) ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
+    $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : state.view === 'perati' ? t().recoCount(RECO.length) : t().count(n);
     const headline = state.view === 'lista' && state.programmeDays === MONTH_DAYS ? 'mapa' : state.view;
     $('#titular').innerHTML = t().h1[headline].map(l => `<span>${l}</span>`).join('');
   }
@@ -278,6 +288,67 @@
     try { EXPOS = validExpos(JSON.parse(localStorage.getItem(EXPO_KEY) || 'null')); } catch { EXPOS = []; }
   }
 
+  /* ── For you: picks scored against the reader's profile on the server (recommend.py) ── */
+  // A pick that is also on the programme opens its card and can be saved; otherwise it links out.
+  function recoEvent(p) {
+    const key = linkKey(p.url);
+    return ALL.find(e => e.date === p.date && (linkKey(e.extra?.auto?.sourceUrl || e.url) === key || norm(e.title) === norm(p.title)));
+  }
+  function recoItem(p, big) {
+    const e = recoEvent(p), on = e && saved.has(e.id);
+    const title = e ? `<button type="button" class="title" data-open="${esc(e.id)}">${esc(clean(p.title))}</button>`
+      : `<a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(clean(p.title))}</a>`;
+    const when = t().when(t().daysLong[wdIndex(p.date)], dayNum(p.date), month(p.date), '', '');
+    const why = p.reasons.map(r => `<li>${esc(r[lang] || r.ca)}</li>`).join('');
+    return `<li class="row reco${big ? ' reco-top' : ''}"${e ? ` data-id="${esc(e.id)}"` : ''}>
+      <time datetime="${p.date}T${p.time || '00:00'}">${p.time || `<small>${t().tbc}</small>`}</time>
+      <div class="body">
+        <p class="reco-when">${esc(p.date === TODAY ? t().today : when)}</p>
+        ${title}
+        ${p.venue ? `<p class="where">${esc(clean(p.venue))}</p>` : ''}
+        ${p.summary ? `<p class="reco-sum">${esc(p.summary)}</p>` : ''}
+        <p class="who">${esc(clean(p.organizer))}${p.sessions > 1 ? ` <span class="reco-more">${t().recoSessions(p.sessions - 1)}</span>` : ''}</p>
+        ${why ? `<ul class="reco-why">${why}</ul>` : ''}
+      </div>
+      ${e ? `<button type="button" class="save" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(p.title)}">${BOOK}</button>` : '<span></span>'}
+    </li>`;
+  }
+  function renderReco() {
+    const el = $('#perati');
+    const list = RECO.filter(p => p.date >= TODAY);
+    if (!list.length) { el.innerHTML = `<div class="empty"><p>${t().recoEmpty}</p><button type="button" data-view="lista">${t().recoSeeAll}</button></div>`; return; }
+    const top = list.filter(p => p.highlight), rest = list.filter(p => !p.highlight);
+    el.innerHTML = [[t().recoTop, top, true], [t().recoMore, rest, false]].filter(([, l]) => l.length)
+      .map(([head, l, big]) => `<section class="daygroup">
+        <header><h2>${esc(head)}</h2><p>${t().recoCount(l.length)}</p></header>
+        <ul class="rows">${l.map(p => recoItem(p, big)).join('')}</ul></section>`).join('')
+      + `<p class="expo-note">${t().recoNote} <button type="button" class="reco-all" data-view="lista">${t().recoSeeAll} →</button></p>`;
+  }
+  const RECO_FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/recommendations.json';
+  const RECO_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/recommendations.json?ref=intelect-feed';
+  const RECO_KEY = 'intelect-public-recommendations-v1', RECO_MAX_AGE = 4 * 864e5;
+  function validReco(data) {
+    const stamp = Date.parse(data?.generated_at);
+    if (!data || data.schema_version !== 1 || data.timezone !== TZ || !Array.isArray(data.picks) || data.picks.length > 40
+      || !Number.isFinite(stamp) || Date.now() - stamp > RECO_MAX_AGE) throw new Error('schema');
+    return data.picks.filter(p => p && isDay(p.date) && p.date >= TODAY && str(p.title, 200) && httpsUrl(p.url))
+      .map(p => ({ title: str(p.title, 200), organizer: str(p.organizer, 140), venue: str(p.venue, 170), date: p.date,
+        time: isTime(p.time), url: httpsUrl(p.url), highlight: p.highlight === true, summary: str(p.summary, 300),
+        sessions: Number.isInteger(p.sessions) && p.sessions > 0 ? p.sessions : 1,
+        reasons: (Array.isArray(p.reasons) ? p.reasons : []).slice(0, 3).filter(r => r && str(r.ca, 40)).map(r => ({ ca: str(r.ca, 40), en: str(r.en, 40) || str(r.ca, 40) })) }));
+  }
+  async function loadReco() {
+    for (const [url, headers] of [[RECO_FEED], [RECO_API, { Accept: 'application/vnd.github.raw+json' }]]) {
+      try {
+        const data = await getJson(url, headers);
+        RECO = validReco(data);
+        try { localStorage.setItem(RECO_KEY, JSON.stringify(data)); } catch {}
+        return;
+      } catch {}
+    }
+    try { RECO = validReco(JSON.parse(localStorage.getItem(RECO_KEY) || 'null')); } catch { RECO = []; }
+  }
+
   function renderList() {
     const el = $('#programa');
     if (state.view === 'guardados') {
@@ -377,13 +448,14 @@
     applyStatic();
     renderMast();
     renderControls();
-    const isMap = state.view === 'mapa', isSaved = state.view === 'guardados', isExpo = state.view === 'expos';
-    $('.controls').hidden = isSaved || isExpo;
-    $('#programa').hidden = isMap || isExpo;
+    const isMap = state.view === 'mapa', isSaved = state.view === 'guardados', isExpo = state.view === 'expos', isReco = state.view === 'perati';
+    $('.controls').hidden = isSaved || isExpo || isReco;
+    $('#programa').hidden = isMap || isExpo || isReco;
     $('#mapa').hidden = !isMap;
     $('#expos').hidden = !isExpo;
+    $('#perati').hidden = !isReco;
     document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
-    if (isMap) renderMap(); else if (isExpo) renderExpos(); else renderList();
+    if (isMap) renderMap(); else if (isExpo) renderExpos(); else if (isReco) renderReco(); else renderList();
     updateSavedCount();
     renderChecked();
     stickyOffset();
@@ -401,9 +473,9 @@
     }
     if (el.dataset.view) {
       state.view = el.dataset.view;
-      history.replaceState(null, '', state.view === 'lista' ? location.pathname : '#' + state.view);
+      history.replaceState(null, '', state.view === 'perati' ? location.pathname : '#' + (state.view === 'lista' ? 'programa' : state.view));
       render();
-      if (state.view !== 'lista') window.scrollTo({ top: $('.mast').offsetTop + $('.mast').offsetHeight - $('.top').offsetHeight, behavior: 'smooth' });
+      if (state.view !== 'perati') window.scrollTo({ top: $('.mast').offsetTop + $('.mast').offsetHeight - $('.top').offsetHeight, behavior: 'smooth' });
       return;
     }
     if (el.dataset.programmeDays) {
@@ -432,7 +504,7 @@
     }
     if (el.hasAttribute('data-close')) { $('#ficha').close(); return; }
     if (el.dataset.open) { openFicha(el.dataset.open); return; }
-    if (el.classList.contains('row')) openFicha(el.dataset.id);
+    if (el.classList.contains('row') && el.dataset.id) openFicha(el.dataset.id);
   });
   $('#ficha').addEventListener('click', e => { if (e.target.id === 'ficha') e.target.close(); });
   $('#ficha').addEventListener('close', () => { openId = null; if (state.view === 'guardados') renderList(); });
@@ -620,7 +692,7 @@
   /* Science, Groups and Walks pages exist only on the Sites deployment that ships data-v7.js. */
   if (!window.INTELECT) document.querySelector('.more')?.remove();
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-  if (/^#(mapa|guardados|expos)$/.test(location.hash)) state.view = location.hash.slice(1);
+  if (/^#(mapa|guardados|expos|programa)$/.test(location.hash)) state.view = location.hash === '#programa' ? 'lista' : location.hash.slice(1);
   function showEditions() {
     D.events = baseEvents.slice();
     places = { ...basePlaces };
@@ -654,7 +726,7 @@
     if (refreshing) return refreshing;
     if (!forced && Date.now() - lastRefresh < REFRESH_COOLDOWN) return Promise.resolve();
     lastRefresh = Date.now();
-    refreshing = Promise.all([...feeds.map(loadPublicFeed), loadExpos()]).then(results => {
+    refreshing = Promise.all([...feeds.map(loadPublicFeed), loadExpos(), loadReco()]).then(results => {
       feeds.forEach((spec, i) => editions.set(spec.key, results[i]));
       updateCalendarDate();
       showEditions();
