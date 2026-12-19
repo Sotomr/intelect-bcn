@@ -1,532 +1,175 @@
 {
-  "schema_version": 1,
-  "timezone": "Europe/Madrid",
-  "generated_at": "2026-12-18T19:30:03.130Z",
-  "events": [
-    {
-      "id": "ai-engineers-bcn-20261221",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "end_time": "22:00",
-      "title": "AI Engineers Barcelona",
-      "organizer": "AI Engineers Barcelona",
-      "kind": "laboratorio",
-      "topic": "IA y datos",
-      "venue": {
-        "name": "Alice Secret Garden",
-        "address": "Carrer de Pau Claris, 90",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "",
-      "summary": "Trobada de desenvolupadors i fundadors tècnics: porta un portàtil i un projecte d’IA per treballar-hi i compartir-lo.",
-      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/mstmbvyjcqbcc/",
-      "language": ""
-    },
-    {
-      "id": "alibri-quimono-20261221",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "end_time": "",
-      "title": "La dona del quimono: presentació amb Victòria Coll",
-      "organizer": "Alibri Llibreria",
-      "kind": "charla",
-      "topic": "Literatura",
-      "venue": {
-        "name": "Alibri Llibreria",
-        "address": "Carrer de Balmes, 26",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Entrada lliure fins a completar aforament",
-      "summary": "Presentació d’una novel·la de misteri ambientada als peus del Montseny.",
-      "url": "https://www.bookish.org/eventos/3537/la-dona-del-quimono",
-      "language": ""
-    },
-    {
-      "id": "practical-philosophy-20261221",
-      "date": "2026-12-21",
-      "time": "19:30",
-      "end_time": "21:30",
-      "title": "Practical Philosophy Meetup",
-      "organizer": "Practical Philosophy Club Barcelona",
-      "kind": "dialogo",
-      "topic": "Filosofía",
-      "venue": {
-        "name": "Bar La Bota",
-        "address": "Carrer de Blai, 29",
-        "area": "Poble-sec",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · reserva via Meetup",
-      "summary": "Debat en grup petit sobre un tema de filosofia pràctica. No cal preparar lectures. Confirma la seu a la fitxa de la sessió.",
-      "url": "https://www.meetup.com/es-es/practical-philosophy-club-barcelona/events/gcdtbvyjcqbcc/",
-      "language": ""
-    },
-    {
-      "id": "lejos-girona-colloqui-20261222",
-      "date": "2026-12-22",
-      "time": "19:30",
-      "end_time": "",
-      "title": "Lejos de los árboles: projecció i col·loqui",
-      "organizer": "Cinemes Girona",
-      "kind": "cineforo",
-      "topic": "Cine y medios",
-      "venue": {
-        "name": "Cinemes Girona",
-        "address": "Carrer de Girona, 175",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Amb entrada",
-      "summary": "Presentació i conversa amb Meritxell Colell i Valentina Viso després de la pel·lícula de 2026.",
-      "url": "https://cinemesgirona.cat/lejos-de-los-arboles",
-      "language": ""
-    },
-    {
-      "id": "socrates-cafe-20261222",
-      "date": "2026-12-22",
-      "time": "19:30",
-      "end_time": "21:00",
-      "title": "Sòcrates Cafè: conversa filosòfica en castellà",
-      "organizer": "Socrates Café Barcelona",
-      "kind": "dialogo",
-      "topic": "Filosofía",
-      "venue": {
-        "name": "Cafè de l’Òpera",
-        "address": "La Rambla, 74",
-        "area": "Ciutat Vella",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Cal demanar una consumició",
-      "summary": "Els assistents proposen una pregunta i voten què volen discutir. No cal formació prèvia. Inscripció via Meetup.",
-      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/316833269/",
-      "language": "Castellà"
-    },
-    {
-      "id": "ai-engineers-bcn-20261228",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "end_time": "22:00",
-      "title": "AI Engineers Barcelona",
-      "organizer": "AI Engineers Barcelona",
-      "kind": "laboratorio",
-      "topic": "IA y datos",
-      "venue": {
-        "name": "Alice Secret Garden",
-        "address": "Carrer de Pau Claris, 90",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "",
-      "summary": "Trobada de desenvolupadors i fundadors tècnics: porta un portàtil i un projecte d’IA per treballar-hi i compartir-lo.",
-      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/mstmbvyjcqblc/",
-      "language": ""
-    },
-    {
-      "id": "saas-founders-20261229",
-      "date": "2026-12-29",
-      "time": "18:30",
-      "end_time": "20:30",
-      "title": "Barcelona SaaS Founders Meetup",
-      "organizer": "Barcelona SaaS Founders Circle",
-      "kind": "dialogo",
-      "topic": "Empresa y producto",
-      "venue": {
-        "name": "La Textil Collective",
-        "address": "Carrer de Casp, 33B",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Entrada gratuïta · el local demana una consumició",
-      "summary": "Trobada per a fundadors o cofundadors que desenvolupen o gestionen un SaaS. Conversa en grups petits, sobretot sobre B2B. Cal confirmar assistència.",
-      "url": "https://www.meetup.com/es-es/saas-founder-meetup/events/317836159/?eventOrigin=group_upcoming_events",
-      "language": "Anglès"
-    },
-    {
-      "id": "socrates-cafe-20261229",
-      "date": "2026-12-29",
-      "time": "19:30",
-      "end_time": "21:00",
-      "title": "Sòcrates Cafè: conversa filosòfica en castellà",
-      "organizer": "Socrates Café Barcelona",
-      "kind": "dialogo",
-      "topic": "Filosofía",
-      "venue": {
-        "name": "Cafè de l’Òpera",
-        "address": "La Rambla, 74",
-        "area": "Ciutat Vella",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Cal demanar una consumició",
-      "summary": "Els assistents proposen una pregunta i voten què volen discutir. No cal formació prèvia. Inscripció via Meetup.",
-      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/vprxwtyjcqbmc/",
-      "language": "Castellà"
-    },
-    {
-      "id": "ai-engineers-bcn-20270104",
-      "date": "2027-01-04",
-      "time": "19:00",
-      "end_time": "22:00",
-      "title": "AI Engineers Barcelona",
-      "organizer": "AI Engineers Barcelona",
-      "kind": "laboratorio",
-      "topic": "IA y datos",
-      "venue": {
-        "name": "Alice Secret Garden",
-        "address": "Carrer de Pau Claris, 90",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "",
-      "summary": "Trobada pràctica per a gent que desenvolupa projectes d’IA. Porta portàtil i un projecte per compartir.",
-      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317544006/?eventOrigin=group_upcoming_events",
-      "language": ""
-    },
-    {
-      "id": "vilaurania-radioastronomia-20270113",
-      "date": "2027-01-13",
-      "time": "18:00",
-      "end_time": "19:30",
-      "title": "Radioastronomia, ¿qué onda?",
-      "organizer": "Centre Cívic Vil·la Urània",
-      "kind": "charla",
-      "topic": "Ciencia",
-      "venue": {
-        "name": "Centre Cívic Vil·la Urània",
-        "address": "Carrer de Saragossa, 29",
-        "area": "El Putxet i el Farró",
-        "lat": 41.40144911965885,
-        "lng": 2.149816841793133
-      },
-      "price": "Gratuït · inscripció prèvia",
-      "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
-      "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
-      "language": ""
-    },
-    {
-      "id": "ai-circle-after-20270113",
-      "date": "2027-01-13",
-      "time": "19:00",
-      "end_time": "23:00",
-      "title": "AI AFTER: trobada de fundadors i emprenedors",
-      "organizer": "BCN: AI Circle for Entrepreneurs",
-      "kind": "dialogo",
-      "topic": "Empresa y producto",
-      "venue": {
-        "name": "Cervecería Ogham",
-        "address": "Gran Via de les Corts Catalanes, 604",
-        "area": "Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · cal RSVP",
-      "summary": "Trobada informal per parlar de projectes d’IA entre fundadors i persones que en desenvolupen. No hi ha xerrades ni presentacions.",
-      "url": "https://www.meetup.com/es-es/bcn-ai-circle-for-entrepreneurs/events/317856194/",
-      "language": ""
-    },
-    {
-      "id": "argumenta-art-discursos-odi-20270114",
-      "date": "2027-01-14",
-      "time": "18:30",
-      "end_time": "",
-      "title": "Creació i discursos d’odi: l’art com a camp de batalla",
-      "organizer": "Barcelona Districte Cultural · Argumenta",
-      "kind": "dialogo",
-      "topic": "Arte y sociedad",
-      "venue": {
-        "name": "Centre Cívic Torre Llobeta",
-        "address": "Carrer de Santa Fe, 2B",
-        "area": "Vilapicina i la Torre Llobeta",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · inscripció prèvia",
-      "summary": "Paula Artés, Las Huecas i Març Llinàs Belliure parlen d’estratègies artístiques contra els discursos d’odi.",
-      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xerrada-present-continu-idees-que-travessen-creacio-i-discussio-d-odi-l-art-com-a-camp-de-batalla_99400687883.html",
-      "language": ""
-    },
-    {
-      "id": "scb-salut-mental-20270120",
-      "date": "2027-01-20",
-      "time": "16:30",
-      "end_time": "",
-      "title": "Jornada Santa Llúcia: recerca en salut mental",
-      "organizer": "Societat Catalana de Biologia",
-      "kind": "congreso",
-      "topic": "Ciencia",
-      "venue": {
-        "name": "Institut d’Estudis Catalans · Sala Pi i Sunyer",
-        "address": "Carrer del Carme, 47",
-        "area": "Raval",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Inscripció via l’IEC",
-      "summary": "Jornada de divulgació i preguntes als ponents sobre les bases biològiques i la recerca en salut mental.",
-      "url": "https://scb.iec.cat/xx-jornada-santa-llucia-recerca-en-salut-mental/",
-      "language": ""
-    },
-    {
-      "id": "orlandai-el-capital-20270120",
-      "date": "2027-01-20",
-      "time": "19:00",
-      "end_time": "",
-      "title": "Taller de lectura d’El capital",
-      "organizer": "Centre Cívic Casa Orlandai",
-      "kind": "lectura",
-      "topic": "Economía",
-      "venue": {
-        "name": "Centre Cívic Casa Orlandai",
-        "address": "Carrer de Jaume Piquet, 23",
-        "area": "Sarrià",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · inscripció prèvia",
-      "summary": "Lectura col·lectiva de Marx, amb capítols preparats prèviament per a cada trobada. Consulta el centre per conèixer els capítols de la sessió.",
-      "url": "https://ajuntament.barcelona.cat/centrescivics/es/detall/taller-de-lectura-el-capital_99400792519.html",
-      "language": ""
-    },
-    {
-      "id": "guinardo-telescopi-20270121",
-      "date": "2027-01-21",
-      "time": "19:00",
-      "end_time": "",
-      "title": "Observació amb telescopi per a adults",
-      "organizer": "Centre Cívic Guinardó",
-      "kind": "taller",
-      "topic": "Ciencia",
-      "venue": {
-        "name": "Centre Cívic Guinardó",
-        "address": "Carrer de Brussel·les, 34–40",
-        "area": "Guinardó",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · inscripció prèvia",
-      "summary": "Observació guiada amb Jaume Mas; les inscripcions s’obren quinze dies abans i les places són limitades.",
-      "url": "https://guia.barcelona.cat/ca/detall/sessio-dobservacio-amb-telescopi-per-a-adults_99400791783.html",
-      "language": ""
-    },
-    {
-      "id": "icrea-xai-20270126",
-      "date": "2027-01-26",
-      "time": "18:00",
-      "end_time": "",
-      "title": "XAI in the physical sciences and the quest for rigor",
-      "organizer": "ICREA",
-      "kind": "charla",
-      "topic": "IA y datos",
-      "venue": {
-        "name": "FCRI",
-        "address": "Passeig de Lluís Companys, 23",
-        "area": "Ciutat Vella",
-        "lat": null,
-        "lng": null
-      },
-      "price": "",
-      "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
-      "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
-      "language": ""
-    },
-    {
-      "id": "poblenou-quantica-20270126",
-      "date": "2027-01-26",
-      "time": "18:30",
-      "end_time": "",
-      "title": "Què és real? Aproximacions a la realitat segons la física quàntica",
-      "organizer": "Biblioteques de Barcelona",
-      "kind": "charla",
-      "topic": "Ciencia",
-      "venue": {
-        "name": "Biblioteca El Poblenou – Manuel Arranz",
-        "address": "Carrer del Joncar, 35",
-        "area": "Poblenou",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · aforament limitat",
-      "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
-      "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
-      "language": ""
-    },
-    {
-      "id": "orlandai-retornar-natura-20270127",
-      "date": "2027-01-27",
-      "time": "19:00",
-      "end_time": "",
-      "title": "Retornar la natura: renaturalitzar les ciutats",
-      "organizer": "Centre Cívic Casa Orlandai · Les Veus de la República",
-      "kind": "dialogo",
-      "topic": "Ciudad y arquitectura",
-      "venue": {
-        "name": "Centre Cívic Casa Orlandai",
-        "address": "Carrer de Jaume Piquet, 23",
-        "area": "Sarrià",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Gratuït · inscripció prèvia",
-      "summary": "Debat amb Gisela Loran i Jordi Mazón sobre biodiversitat urbana i el cas de Viladecans.",
-      "url": "https://ajuntament.barcelona.cat/centrescivics/es/detall/xerrada-retornar-la-natura_99400749691.html",
-      "language": ""
-    },
-    {
-      "id": "xcentric-schmid-20270128",
-      "date": "2027-01-28",
-      "time": "19:00",
-      "end_time": "",
-      "title": "Viktoria Schmid: She Shoots Her Colours All Around (sessió 1)",
-      "organizer": "CCCB · Xcèntric",
-      "kind": "proyeccion",
-      "topic": "Arte y fotografía",
-      "venue": {
-        "name": "Auditori CCCB",
-        "address": "Carrer de Montalegre, 5",
-        "area": "Raval",
-        "lat": null,
-        "lng": null
-      },
-      "price": "5 € (general)",
-      "summary": "Primera de dues sessions de cinema experimental, amb la cineasta; inclou Rojo Žalia Blau en 35 mm.",
-      "url": "https://www.cccb.org/ca/w/activitats/ella-escampa-els-seus-colors-pertot-arreu-les-pellicules-i-les-companyes-de-viktoria-schmid",
-      "language": ""
-    },
-    {
-      "id": "xcentric-schmid-20270129",
-      "date": "2027-01-29",
-      "time": "19:00",
-      "end_time": "",
-      "title": "Viktoria Schmid: She Shoots Her Colours All Around (sessió 2)",
-      "organizer": "CCCB · Xcèntric",
-      "kind": "proyeccion",
-      "topic": "Arte y fotografía",
-      "venue": {
-        "name": "Auditori CCCB",
-        "address": "Carrer de Montalegre, 5",
-        "area": "Raval",
-        "lat": null,
-        "lng": null
-      },
-      "price": "5 € (general)",
-      "summary": "Segon programa de la carta blanca de la cineasta, amb obres com NYC RGB i Leaving Light.",
-      "url": "https://www.cccb.org/ca/w/activitats/ella-escampa-els-seus-colors-pertot-arreu-les-pellicules-i-les-companyes-de-viktoria-schmid",
-      "language": ""
-    },
-    {
-      "id": "guinardo-jazz-fisica-2027-01-29",
-      "title": "Com sona l’univers? Un diàleg entre jazz i física",
-      "organizer": "Centre Cívic Guinardó · IFAE",
-      "date": "2027-01-29",
-      "time": "19:00",
-      "end_time": "",
-      "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
-      "kind": "charla",
-      "topic": "Física, mates y universo",
-      "language": "",
-      "price": "Gratuït; inscripció a partir del 14 de gener. Places no confirmades.",
-      "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
-      "venue": {
-        "name": "Centre Cívic Guinardó",
-        "address": "Ronda del Guinardó, 113–133",
-        "area": "El Guinardó",
-        "lat": 41.41607687588995,
-        "lng": 2.1733610333293782
-      }
-    },
-    {
-      "id": "vapor-vell-techno-rebels-20270202",
-      "date": "2027-02-02",
-      "time": "18:30",
-      "end_time": "",
-      "title": "De Detroit a Berlín: club de lectura de Techno Rebels",
-      "organizer": "Biblioteques de Barcelona",
-      "kind": "lectura",
-      "topic": "Música y sonido",
-      "venue": {
-        "name": "Biblioteca Vapor Vell",
-        "address": "Passatge del Vapor Vell, 1",
-        "area": "Sants",
-        "lat": null,
-        "lng": null
-      },
-      "price": "",
-      "summary": "Primera sessió del club de lectura musical amb Eva Sebastián; debat a partir del llibre de Dan Sicko. Inscripció via la biblioteca.",
-      "url": "https://ajuntament.barcelona.cat/biblioteques/es/clubs-de-lectura/de-detroit-berlin-literatura-techno-y-cultura-segunda-edicion-bibvaporvell",
-      "language": ""
-    },
-    {
-      "id": "biblioteques-99400792964-2027-01-14",
-      "title": "La construcció de la realitat: comunicació, subjectivitat i poder",
-      "organizer": "Biblioteques de Barcelona · Què és real?",
-      "date": "2027-01-14",
-      "time": "18:30",
-      "end_time": "",
-      "url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
-      "kind": "charla",
-      "topic": "Filosofía",
-      "language": "",
-      "price": "Entrada gratuïta; aforament limitat.",
-      "summary": "Francis García Collado explora com el llenguatge i les relacions de poder condicionen allò que donem per real.",
-      "venue": {
-        "name": "Biblioteca Vapor Vell",
-        "address": "Passatge del Vapor Vell, 1",
-        "area": "Sants",
-        "lat": null,
-        "lng": null
-      }
-    },
-    {
-      "id": "biblioteques-99400792967-2027-01-18",
-      "title": "Desconfiança, semblança i engany visual en temps d’IA",
-      "organizer": "Biblioteques de Barcelona · Què és real?",
-      "date": "2027-01-18",
-      "time": "18:30",
-      "end_time": "",
-      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
-      "kind": "charla",
-      "topic": "Filosofía",
-      "language": "",
-      "price": "Entrada gratuïta; aforament limitat.",
-      "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
-      "venue": {
-        "name": "Biblioteca Joan Maragall",
-        "address": "Carrer de Sant Gervasi de Cassoles, 85",
-        "area": "Sant Gervasi",
-        "lat": null,
-        "lng": null
-      }
-    },
-    {
-      "id": "biblioteques-99400792971-2027-01-19",
-      "title": "Hiperrealitat i veritat de la societat espectacular descrita per Debord",
-      "organizer": "Biblioteques de Barcelona · Què és real?",
-      "date": "2027-01-19",
-      "time": "18:30",
-      "end_time": "",
-      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibmercerodoreda/activitats/xxi-cicle-de-filosofia-que-es-real-hiperrealitat-i-veritat-de-la-societat-espectacular-descrita-per-debord-99400792971",
-      "kind": "charla",
-      "topic": "Filosofía",
-      "language": "",
-      "price": "Entrada gratuïta; aforament limitat.",
-      "summary": "Oriol Diez revisita la societat de l’espectacle a través del llibre i el cinema de Guy Debord.",
-      "venue": {
-        "name": "Biblioteca Mercè Rodoreda",
-        "address": "Carrer de les Camèlies, 76–80",
-        "area": "Horta-Guinardó",
-        "lat": null,
-        "lng": null
-      }
-    }
-  ]
+ "schema_version": 1,
+ "timezone": "Europe/Madrid",
+ "generated_at": "2026-12-18T19:30:03.130Z",
+ "events": [
+  {
+   "id": "vilaurania-radioastronomia-20270113",
+   "date": "2027-01-13",
+   "time": "18:00",
+   "end_time": "19:30",
+   "title": "Radioastronomia, ¿qué onda?",
+   "organizer": "Centre Cívic Vil·la Urània",
+   "kind": "charla",
+   "topic": "Ciencia",
+   "venue": {
+    "name": "Centre Cívic Vil·la Urània",
+    "address": "Carrer de Saragossa, 29",
+    "area": "El Putxet i el Farró",
+    "lat": 41.40144911965885,
+    "lng": 2.149816841793133
+   },
+   "price": "Gratuït · inscripció prèvia",
+   "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
+   "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
+   "language": ""
+  },
+  {
+   "id": "guinardo-telescopi-20270121",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "end_time": "",
+   "title": "Observació amb telescopi per a adults",
+   "organizer": "Centre Cívic Guinardó",
+   "kind": "taller",
+   "topic": "Ciencia",
+   "venue": {
+    "name": "Centre Cívic Guinardó",
+    "address": "Carrer de Brussel·les, 34–40",
+    "area": "Guinardó",
+    "lat": null,
+    "lng": null
+   },
+   "price": "Gratuït · inscripció prèvia",
+   "summary": "Observació guiada amb Jaume Mas; les inscripcions s’obren quinze dies abans i les places són limitades.",
+   "url": "https://guia.barcelona.cat/ca/detall/sessio-dobservacio-amb-telescopi-per-a-adults_99400791783.html",
+   "language": ""
+  },
+  {
+   "id": "icrea-xai-20270126",
+   "date": "2027-01-26",
+   "time": "18:00",
+   "end_time": "",
+   "title": "XAI in the physical sciences and the quest for rigor",
+   "organizer": "ICREA",
+   "kind": "charla",
+   "topic": "IA y datos",
+   "venue": {
+    "name": "FCRI",
+    "address": "Passeig de Lluís Companys, 23",
+    "area": "Ciutat Vella",
+    "lat": null,
+    "lng": null
+   },
+   "price": "",
+   "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
+   "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
+   "language": ""
+  },
+  {
+   "id": "poblenou-quantica-20270126",
+   "date": "2027-01-26",
+   "time": "18:30",
+   "end_time": "",
+   "title": "Què és real? Aproximacions a la realitat segons la física quàntica",
+   "organizer": "Biblioteques de Barcelona",
+   "kind": "charla",
+   "topic": "Ciencia",
+   "venue": {
+    "name": "Biblioteca El Poblenou – Manuel Arranz",
+    "address": "Carrer del Joncar, 35",
+    "area": "Poblenou",
+    "lat": null,
+    "lng": null
+   },
+   "price": "Gratuït · aforament limitat",
+   "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
+   "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
+   "language": ""
+  },
+  {
+   "id": "guinardo-jazz-fisica-2027-01-29",
+   "title": "Com sona l’univers? Un diàleg entre jazz i física",
+   "organizer": "Centre Cívic Guinardó · IFAE",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "end_time": "",
+   "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
+   "kind": "charla",
+   "topic": "Física, mates y universo",
+   "language": "",
+   "price": "Gratuït; inscripció a partir del 14 de gener. Places no confirmades.",
+   "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
+   "venue": {
+    "name": "Centre Cívic Guinardó",
+    "address": "Ronda del Guinardó, 113–133",
+    "area": "El Guinardó",
+    "lat": 41.41607687588995,
+    "lng": 2.1733610333293782
+   }
+  },
+  {
+   "id": "biblioteques-99400792964-2027-01-14",
+   "title": "La construcció de la realitat: comunicació, subjectivitat i poder",
+   "organizer": "Biblioteques de Barcelona · Què és real?",
+   "date": "2027-01-14",
+   "time": "18:30",
+   "end_time": "",
+   "url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
+   "kind": "charla",
+   "topic": "Filosofía",
+   "language": "",
+   "price": "Entrada gratuïta; aforament limitat.",
+   "summary": "Francis García Collado explora com el llenguatge i les relacions de poder condicionen allò que donem per real.",
+   "venue": {
+    "name": "Biblioteca Vapor Vell",
+    "address": "Passatge del Vapor Vell, 1",
+    "area": "Sants",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "id": "biblioteques-99400792967-2027-01-18",
+   "title": "Desconfiança, semblança i engany visual en temps d’IA",
+   "organizer": "Biblioteques de Barcelona · Què és real?",
+   "date": "2027-01-18",
+   "time": "18:30",
+   "end_time": "",
+   "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
+   "kind": "charla",
+   "topic": "Filosofía",
+   "language": "",
+   "price": "Entrada gratuïta; aforament limitat.",
+   "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
+   "venue": {
+    "name": "Biblioteca Joan Maragall",
+    "address": "Carrer de Sant Gervasi de Cassoles, 85",
+    "area": "Sant Gervasi",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "id": "biblioteques-99400792971-2027-01-19",
+   "title": "Hiperrealitat i veritat de la societat espectacular descrita per Debord",
+   "organizer": "Biblioteques de Barcelona · Què és real?",
+   "date": "2027-01-19",
+   "time": "18:30",
+   "end_time": "",
+   "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibmercerodoreda/activitats/xxi-cicle-de-filosofia-que-es-real-hiperrealitat-i-veritat-de-la-societat-espectacular-descrita-per-debord-99400792971",
+   "kind": "charla",
+   "topic": "Filosofía",
+   "language": "",
+   "price": "Entrada gratuïta; aforament limitat.",
+   "summary": "Oriol Diez revisita la societat de l’espectacle a través del llibre i el cinema de Guy Debord.",
+   "venue": {
+    "name": "Biblioteca Mercè Rodoreda",
+    "address": "Carrer de les Camèlies, 76–80",
+    "area": "Horta-Guinardó",
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
 }
