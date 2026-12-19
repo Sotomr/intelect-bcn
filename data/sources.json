@@ -315,6 +315,17 @@
       "event_path": "/grc_logos/activities/[a-z0-9-]+/?",
       "exclude": "^tba$|^tbc$|girona|online",
       "note": "UB analytic philosophy research group; seminars at the Faculty of Philosophy."
+    },
+    {
+      "id": "aster",
+      "organizer": "Agrupació Astronòmica de Barcelona (ASTER)",
+      "adapter": "tribe_api",
+      "url": "https://aster.cat/wp-json/tribe/events/v1/events",
+      "event_host": "aster.cat",
+      "event_path": "/event/[^/]+/?",
+      "filter": "conferenc|xerrad|col.?loqui|taula rodona",
+      "exclude": "^curs|^taller|sortida|cancel",
+      "note": "Free Catalan astronomy talks at Av. Tibidabo 15, about two a month."
     }
   ]
 }

@@ -589,6 +589,62 @@
    "url": "https://sites.google.com/view/dlbcn2026/home",
    "channel": "",
    "group": "academico"
+  },
+  {
+   "name": "Societat Catalana de Física (IEC): Física Oberta, Nobel lecture, inaugural lecture",
+   "about": "Ciencia · física y astronomía · IEC affiliate. It runs the yearly 'Cicle de Física Oberta' (35th edition), the autumn 'Conferència sobre el Premi Nobel ",
+   "url": "https://scfis.iec.cat/",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "ICCUB outreach: ServiAstro / ServiPartícules (Institut de Ciències del Cosmos, UB)",
+   "about": "Ciencia · física y astronomía · Outreach arm of ICCUB, an IEEC unit. Its 'Activitats Programades' list shows ICCUB researchers' talks on cosmology, Gaia",
+   "url": "https://serviastro.ub.edu/activitats/conferencies",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "Residència d'Investigadors CSIC-Generalitat: Dilluns de Ciència / Què sabem de...?",
+   "about": "Ciencia · física y astronomía · Hand-written HTML agenda (no JSON-LD, iCal or REST). robots.txt returns 404, so everything is allowed. Past programme: h",
+   "url": "https://www.residencia-investigadors.es/ca/activitats/",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "Reial Acadèmia de Ciències i Arts de Barcelona (RACAB) / Observatori Fabra",
+   "about": "Ciencia · física y astronomía · Academy on La Rambla that owns the Observatori Fabra. Runs public conferences, the AE-BKH 'Diàlegs Científics Frontiers'",
+   "url": "https://www.racab.cat/",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "Institut d'Estudis Catalans: agenda (Secció de Ciències i Tecnologia + societats filials)",
+   "about": "Ciencia · física y astronomía · Covers the SCFís, Societat Catalana de Matemàtiques and Química lectures held at IEC. The agenda loads through a POST to",
+   "url": "https://www.iec.cat/agenda/",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "CosmoCaixa (Fundació \"la Caixa\")",
+   "about": "Ciencia · física y astronomía · Returns 403 to every automated client (curl with any UA, WebFetch), so no feed could be tested. Occasionally hosts big-n",
+   "url": "https://cosmocaixa.org/ca/",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "ICCUB Colloquium (Institut de Ciències del Cosmos)",
+   "about": "Ciencia · física y astronomía · Drupal listing with no JSON-LD and no iCal. Detail pages give date and time as plain text, e.g. https://icc.ub.edu/event",
+   "url": "https://icc.ub.edu/events",
+   "channel": "",
+   "group": "ciencia"
+  },
+  {
+   "name": "Barcelona Ciència agenda (Ajuntament) / Ciència KM0 / Biennal Ciutat i Ciència",
+   "about": "Ciencia · física y astronomía · Municipal science agenda (25 items on 2026-12-19, mostly CosmoCaixa and Museu Blau family items). The endpoint /barcelon",
+   "url": "https://www.barcelona.cat/barcelonaciencia/ca/actualitat/agenda",
+   "channel": "",
+   "group": "ciencia"
   }
  ],
  "known_venues": {
