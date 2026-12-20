@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T12:32:24.579100+00:00",
+  "checked_at": "2026-12-20T16:11:19.902003+00:00",
   "timezone": "Europe/Madrid",
   "window": {
     "start": "2026-12-20",
@@ -20,7 +20,7 @@
       "venue": "",
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -35,7 +35,7 @@
       "venue": "",
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://ateneubcn.cat/activitats/lextrema-dreta-actual-normalitzacio-i-estigma/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "277ce86c37198b325aa2f6b0",
@@ -66,7 +66,7 @@
       "url": "https://ateneubcn.cat/activitats/presentacio-algorisme-orfeu-rafel-jaume/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "f98fc083bf315981025a2cb7",
@@ -81,7 +81,7 @@
       "url": "https://ateneubcn.cat/activitats/escenaris-post-29n-i-ara-que-catalunya-tertulia-cafe-continental/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "1e7a34db8d3d0ebe5a1589ba",
@@ -95,7 +95,7 @@
       "venue": "",
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -110,7 +110,7 @@
       "venue": "",
       "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -126,7 +126,7 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-90/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "574ceff3121e8a5b0c7abf42",
@@ -141,7 +141,7 @@
       "url": "https://ateneubcn.cat/activitats/tertulia-el-prego-91/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "691a7008087bd4f8abd24a6a",
@@ -155,7 +155,7 @@
       "venue": "Seu d&#8217;Aster",
       "url": "https://aster.cat/event/conferencia-josep-comas-i-sola-i-les-societats-astronomiques-2/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "533230eb78e8425a3c47d37b",
@@ -186,7 +186,7 @@
       "url": "https://luma.com/8rgbxvk4",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "6e7c979e65e29cb410812ed0",
@@ -201,7 +201,7 @@
       "url": "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "4aafa9cab9f20909e5150b75",
@@ -216,7 +216,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/donna-haraway-i-helen-torres",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "4477fc93760772cb5b3204f4",
@@ -231,7 +231,7 @@
       "url": "https://www.cccb.org/es/w/actividades/tertulia-atomica",
       "registration_url": "https://entrades.cccb.org/muslinkIV/index.jsp?codiActiv=545&lang=2&nom_cache=CCCB&property=CCCB",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "1b2448f58b8cb36bd8955610",
@@ -246,7 +246,7 @@
       "url": "https://luma.com/83d7ympj",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "8d3108e8c0e8438f03144483",
@@ -261,7 +261,7 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72400/ciencia-in-progress-xerrada-horoscops-genetics-podem-predir-com-som-els-humans-a-traves-de-ladn",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "c48b674a6bccc43c72821fa0",
@@ -276,7 +276,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/energia-nuclear-i-transicio-energetica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "963375585084db04645076c5",
@@ -291,7 +291,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/transicio-energetica-i-crisi-climatica",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "c6d6ce058897084464b42a26",
@@ -306,7 +306,7 @@
       "url": "https://barcelona.aitinkerers.org/p/work-smarter-with-ai-build-your-own-stack",
       "registration_url": "https://barcelona.aitinkerers.org/p/work-smarter-with-ai-build-your-own-stack",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "db3964c5834d4e32cba142e4",
@@ -321,7 +321,7 @@
       "url": "https://www.deepdive-lectures.com/prologue-marfany",
       "registration_url": "https://luma.com/deepdive-designer-babies",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "136e4dff5d83ebbded06d1e5",
@@ -336,7 +336,7 @@
       "url": "https://luma.com/bcn-jan21",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "c56922ae38f64f6963c575c7",
@@ -350,7 +350,7 @@
       "venue": "Seu d&#8217;Aster",
       "url": "https://aster.cat/event/comencem-a-preparar-lobservacio-la-captacio-dimatges-i-videos-i-dades-dels-propers-eclipsis-de-sol-i-de-lluna-del-2027-i-2028/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -366,7 +366,7 @@
       "url": "https://museuciencies.cat/activitats/2027-01-21_club/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "642f8e2330e4c5e5e5afa331",
@@ -380,7 +380,7 @@
       "venue": "",
       "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -396,7 +396,7 @@
       "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "e98cf85b5430760a12dd5518",
@@ -410,7 +410,7 @@
       "venue": "",
       "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -426,7 +426,7 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72369/mirant-el-cel-xerrada-enginyeria-espacial-feta-per-estudiants",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "82605c52d3dffea41089a123",
@@ -441,7 +441,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "d16757f3dcc3e8a6b4a25a8a",
@@ -456,7 +456,7 @@
       "url": "https://www.deepdive-lectures.com/prologue-ribas",
       "registration_url": "https://luma.com/where-is-everybody",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     },
     {
       "id": "2085118481f33c2d0a2e119b",
@@ -470,7 +470,7 @@
       "venue": "",
       "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
       "registration_url": "",
-      "source_status": "current",
+      "source_status": "last_known",
       "verified_at": "2026-12-20T12:32:24.579100+00:00"
     },
     {
@@ -486,7 +486,7 @@
       "url": "https://www.cccb.org/ca/w/activitats/el-llenguatge-del-poder-i-lamenaca-nuclear",
       "registration_url": "",
       "source_status": "current",
-      "verified_at": "2026-12-20T12:32:24.579100+00:00"
+      "verified_at": "2026-12-20T16:11:19.902003+00:00"
     }
   ],
   "sources": [
@@ -495,8 +495,8 @@
       "organizer": "Ateneu Barcelonès",
       "url": "https://ateneubcn.cat",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 6
     },
@@ -505,7 +505,7 @@
       "organizer": "Begudes amb Classe",
       "url": "https://begudesambclasse.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 0
@@ -515,8 +515,8 @@
       "organizer": "Deep Dive Lectures",
       "url": "https://www.deepdive-lectures.com",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 2
     },
@@ -525,7 +525,7 @@
       "organizer": "Ateneu Enciclopèdic Popular",
       "url": "https://ateneuenciclopedicpopular.org",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-18T12:56:57.221170+00:00",
       "retained": 0,
       "count": 0
@@ -535,7 +535,7 @@
       "organizer": "Cafès Científics UB",
       "url": "https://lanitdelarecerca.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 0
@@ -545,8 +545,8 @@
       "organizer": "CCCB · Tertulia Atómica",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -554,8 +554,8 @@
       "id": "biap",
       "organizer": "BIAP",
       "url": "https://biap.ub.edu",
-      "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "status": "unavailable",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -565,7 +565,7 @@
       "organizer": "Can Carol",
       "url": "https://cancarol.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-19T06:47:48.787466+00:00",
       "retained": 0,
       "count": 0
@@ -575,8 +575,8 @@
       "organizer": "ICREA",
       "url": "https://www.icrea.cat",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -584,19 +584,19 @@
       "id": "crm",
       "organizer": "Centre de Recerca Matemàtica",
       "url": "https://www.crm.cat",
-      "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "status": "unavailable",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-20T12:32:24.579100+00:00",
-      "retained": 0,
-      "count": 7
+      "retained": 7,
+      "count": 0
     },
     {
       "id": "villa-urania",
       "organizer": "Vil·la Urània",
       "url": "https://ajuntament.barcelona.cat",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 3
     },
@@ -605,7 +605,7 @@
       "organizer": "Itnig",
       "url": "https://itnig.net",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -615,8 +615,8 @@
       "organizer": "CCCB",
       "url": "https://www.cccb.org",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 5
     },
@@ -625,7 +625,7 @@
       "organizer": "Agenda Cultural de Catalunya (Generalitat)",
       "url": "https://analisi.transparenciacatalunya.cat",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -635,7 +635,7 @@
       "organizer": "Casa Àsia",
       "url": "https://www.casaasia.es",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-19T13:53:30.866101+00:00",
       "retained": 0,
       "count": 0
@@ -645,8 +645,8 @@
       "organizer": "Museu de Ciències Naturals de Barcelona",
       "url": "https://museuciencies.cat",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -654,8 +654,8 @@
       "id": "upc",
       "organizer": "Universitat Politècnica de Catalunya",
       "url": "https://www.upc.edu",
-      "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "status": "unavailable",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -665,7 +665,7 @@
       "organizer": "Club Tocqueville",
       "url": "https://clubtocqueville.com",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -675,7 +675,7 @@
       "organizer": "LOGOS · Filosofia analítica (UB)",
       "url": "https://www.ub.edu",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -684,19 +684,19 @@
       "id": "aster",
       "organizer": "Agrupació Astronòmica de Barcelona (ASTER)",
       "url": "https://aster.cat",
-      "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "status": "unavailable",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "2026-12-20T12:32:24.579100+00:00",
-      "retained": 0,
-      "count": 2
+      "retained": 2,
+      "count": 0
     },
     {
       "id": "ai-builders-bcn",
       "organizer": "AI Builders Barcelona",
       "url": "https://api.lu.ma",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -705,7 +705,7 @@
       "organizer": "Claude Community Barcelona",
       "url": "https://api.lu.ma",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -715,7 +715,7 @@
       "organizer": "AI Safety Barcelona",
       "url": "https://api.lu.ma",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -725,8 +725,8 @@
       "organizer": "AI Tinkerers Barcelona",
       "url": "https://barcelona.aitinkerers.org",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -735,7 +735,7 @@
       "organizer": "Google Developer Group Barcelona",
       "url": "https://gdg.community.dev",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -745,7 +745,7 @@
       "organizer": "BarcelonaJS / ReactJS Barcelona",
       "url": "https://api.lu.ma",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -755,8 +755,8 @@
       "organizer": "Hermes Agent Barcelona",
       "url": "https://api.lu.ma",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -765,8 +765,8 @@
       "organizer": "Devworld Conference (AI Leaders in Tech)",
       "url": "https://api.lu.ma",
       "status": "ok",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
-      "last_success_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
+      "last_success_at": "2026-12-20T16:11:19.902003+00:00",
       "retained": 0,
       "count": 1
     },
@@ -775,7 +775,7 @@
       "organizer": "AI Summit Barcelona / AI Week",
       "url": "https://api.lu.ma",
       "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
@@ -784,8 +784,8 @@
       "id": "mat-upc",
       "organizer": "Departament de Matemàtiques UPC",
       "url": "https://mat.upc.edu",
-      "status": "scope_miss",
-      "checked_at": "2026-12-20T12:32:24.579100+00:00",
+      "status": "unavailable",
+      "checked_at": "2026-12-20T16:11:19.902003+00:00",
       "last_success_at": "",
       "retained": 0,
       "count": 0
