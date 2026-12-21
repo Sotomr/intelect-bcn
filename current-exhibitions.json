@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "checked_at": "2026-12-20T20:17:56.293910+00:00",
+ "checked_at": "2026-12-21T00:22:18.328719+00:00",
  "timezone": "Europe/Madrid",
  "status": "current",
  "exhibitions": [
@@ -16,7 +16,7 @@
   {
    "id": "f267069f5e63d86efff8",
    "title": "Festival Panoràmic",
-   "venue": "KBr Fundación Mapfre",
+   "venue": "Zumzeig",
    "start": "2026-10-15",
    "end": "2026-12-27",
    "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101900003",
