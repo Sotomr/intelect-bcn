@@ -331,6 +331,92 @@
       "checked_date": "2026-12-19",
       "last_confirmed_future_event": "2027-03-11",
       "notes": "Seasonal organiser index. The analogue modular workshop starts March 11; use exact enrolment links and distinguish multi-session courses from one-off talks. Enrolment UI is not a seat check."
+    },
+    {
+      "organizer": "La Lleialtat Santsenca",
+      "url": "https://lleialtat.cat/entrades/",
+      "themes": [
+        "science",
+        "critical economics",
+        "grassroots conversations"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2027-03-09"
+    },
+    {
+      "organizer": "ProperESS i XES Sant Andreu",
+      "url": "https://properess.cat/noticies/organitzem-el-primer-seminari-de-la-comunalitat/",
+      "themes": [
+        "social economy",
+        "community seminars"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2027-05-25"
+    },
+    {
+      "organizer": "Cañas y Charlas",
+      "url": "https://www.eventbrite.es/o/121570858446",
+      "themes": [
+        "science communication",
+        "researcher talks",
+        "grassroots conversations"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2026-12-23"
+    },
+    {
+      "organizer": "Centre Cívic La Marina · Cinefòrum amb Zumzeig",
+      "url": "https://ajuntament.barcelona.cat/ccivics/lamarina/l/8/3932/cinefrum-",
+      "themes": [
+        "film discussion",
+        "community culture"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2027-01-14"
+    },
+    {
+      "organizer": "Design Dialogues",
+      "url": "https://luma.com/design.dialogues",
+      "themes": [
+        "design criticism",
+        "facilitated discussion"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2027-01-25"
+    },
+    {
+      "organizer": "Backstory English Bookshop",
+      "url": "https://www.backstorybookshop.com/bookclubs",
+      "themes": [
+        "political thought",
+        "facilitated reading"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2027-01-19"
+    },
+    {
+      "organizer": "Klub Kissa",
+      "url": "https://sesiones.klubkissabcn.com/",
+      "themes": [
+        "album listening",
+        "participatory discussion"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-21",
+      "last_confirmed_future_event": "2027-01-27"
     }
   ]
 }
