@@ -68,3 +68,29 @@ Prova-la en local abans de pujar-la:
 
 Els tests (`pytest tests/test_orchestrator.py`) comproven que cada font del registre
 queda dins la política d'enllaços del feed.
+
+## Recomanacions («Per a tu»)
+
+Cada execució també puntua els esdeveniments dels pròxims 45 dies (feed dels
+organitzadors + fitxer editorial) amb `scripts/recommend.py` i publica
+`recommendations.json` a la branca `intelect-feed`. La web el mostra com a
+portada. Els pesos són a `data/profile.json` → `taste`:
+
+- `topics`: tema, pes (1-5) i patró (sense accents ni majúscules).
+- `formats`: suma per a seminaris i debats, resta per a tallers i tertúlies.
+- `organizers`: centres de recerca i escena jove local sumen.
+- `min_score`, `max_picks`, `highlights`, `max_per_organizer`.
+
+Per canviar què es recomana, només cal editar aquests pesos.
+
+## Pistes per a l'agent editorial
+
+`scripts/leads.py` recull, també 4 cops al dia, el que un robot no pot convertir
+en esdeveniment per si sol, i ho publica a `leads.json`:
+
+- arxius de newsletters amb feed (Mailchimp, Substack, RSS) i canals públics de
+  Telegram (`t.me/s/<nom>`), definits a `data/leads_sources.json`;
+- enllaços que el lector envia al bot de Telegram (només del seu xat).
+
+L'agent editorial les llegeix a cada execució, comprova cada enllaç a la web de
+l'organitzador i només llavors afegeix l'esdeveniment.

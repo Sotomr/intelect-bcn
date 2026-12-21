@@ -436,6 +436,143 @@
       "exclude": "tesi|defens|phd defense|\\bcurs\\b|course|school|workshop|jornada|nit europea|prototip|premi|bmd|publicacions|taller|consell|lean|concurs|inauguracio|graduacio|reunio|congres|summer|miniworkshop|orbita",
       "barcelona_only": false,
       "note": "The only structured feed for maths research talks in Barcelona besides the CRM. It is thin: about 1–2 talks a month, many titles generic, and nothing published yet for January."
+    },
+    {
+      "id": "filmoteca",
+      "organizer": "Filmoteca de Catalunya",
+      "adapter": "filmoteca",
+      "url": "https://www.filmoteca.cat/web/ca/view-agenda-setmanal",
+      "event_host": "www.filmoteca.cat",
+      "event_path": "/web/ca/film/[a-z0-9-]+/?",
+      "note": "Weekly agenda (?w=Monday). Only sessions with a 'Convidats/des' note (presentation or Q&A); children's and school cycles skipped."
+    },
+    {
+      "id": "zumzeig",
+      "organizer": "Zumzeig Cinecooperativa",
+      "adapter": "zumzeig",
+      "url": "https://zumzeigcine.coop/cinema/sessions/",
+      "event_host": "zumzeigcine.coop",
+      "event_path": "/cinema/films/[a-z0-9-]+/?",
+      "note": "All films page; only sessions marked * (sessions acompanyades). robots: User-agent * allowed, crawl-delay 5, one page per run."
+    },
+    {
+      "id": "mooby-balmes",
+      "organizer": "Mooby Balmes",
+      "adapter": "mooby",
+      "theater_id": 29,
+      "url": "https://www.moobycinemas.com/balmes",
+      "event_host": "www.moobycinemas.com",
+      "event_path": "/(?:balmes|[a-z0-9-]+)/?",
+      "note": "Inline window.shops JSON (theatre 29). Only 'Eventos' screenings: pre-premieres and VOSE classics; opera/ballet/concert relays and dubbed copies skipped."
+    },
+    {
+      "id": "ifae-talks",
+      "organizer": "IFAE · Seminaris i col·loquis",
+      "adapter": "ics",
+      "url": "https://indico.ifae.es/category/14/events.ics",
+      "event_host": "indico.ifae.es",
+      "event_path": "/event/\\d+/?",
+      "exclude": "phd course|safety|thesis|tesi",
+      "note": "Indico 'Talks' category: theory and experimental seminars, colloquia, pizza seminars (UAB campus, Bellaterra). ~4/week in term. robots asks 10 s crawl delay; one request per run."
+    },
+    {
+      "id": "ifae-workshops",
+      "organizer": "IFAE · Workshops",
+      "adapter": "ics",
+      "url": "https://indico.ifae.es/category/50/events.ics",
+      "event_host": "indico.ifae.es",
+      "event_path": "/event/\\d+/?",
+      "note": "Indico workshops category."
+    },
+    {
+      "id": "esade-eworks",
+      "organizer": "Esade eWorks",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-P6doONU0oIwIKXQ",
+      "barcelona_only": true,
+      "note": "Esade entrepreneurship centre: founders meetups and demo days.",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "fibvisiona",
+      "organizer": "FIBVisiona (UPC)",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-LEETe8qMKE0j6IS",
+      "note": "UPC computer science students: live podcast talks, startup challenge.",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "deepmind-bcn",
+      "organizer": "Google DeepMind (Barcelona)",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-7Q5A70Bz5Idxopu",
+      "barcelona_only": true,
+      "exclude": "virtual|online",
+      "note": "Global official calendar; only Barcelona events kept (e.g. talk & AMA at Itnig, Dec 2026).",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "openai-codex-bcn",
+      "organizer": "OpenAI Codex Community (Barcelona)",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-63UOFcweB97l2gc",
+      "barcelona_only": true,
+      "exclude": "virtual|online",
+      "note": "Global calendar; Barcelona meetups appear a few times a year.",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "ai-collective-bcn",
+      "organizer": "The AI Collective (Barcelona)",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-E74MDlDKBaeAwXK",
+      "barcelona_only": true,
+      "exclude": "virtual|online",
+      "note": "Global AI community calendar; Barcelona chapter only.",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "hackbarna",
+      "organizer": "HackBarna",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-3R3pIvg6aZmDluR",
+      "barcelona_only": true,
+      "note": "Local hacker community; dormant at the moment.",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "ai-socratic-bcn",
+      "organizer": "AI Socratic Barcelona",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-AWZC1C87TOfARZF",
+      "barcelona_only": true,
+      "note": "Deep-dive AI paper discussions; dormant at the moment.",
+      "adapter": "ics",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,40}/?"
+    },
+    {
+      "id": "i2cat",
+      "organizer": "i2CAT",
+      "adapter": "tribe_api",
+      "url": "https://i2cat.net/wp-json/tribe/events/v1/events",
+      "event_host": "i2cat.net",
+      "event_path": "/events/[^/]+/?",
+      "note": "Digital tech research centre; events in its auditorium. Low volume."
+    },
+    {
+      "id": "scfis",
+      "organizer": "Societat Catalana de Física",
+      "adapter": "tribe_api",
+      "url": "https://scfis.iec.cat/wp-json/tribe/events/v1/events",
+      "event_host": "scfis.iec.cat",
+      "event_path": "/(?:event|esdeveniment)/[^/]+/?",
+      "note": "Física Oberta lectures, Nobel lecture, courses at IEC. Also announced on its RSS (leads)."
     }
   ]
 }

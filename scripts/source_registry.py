@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 REGISTRY = Path(__file__).resolve().parents[1] / "data/sources.json"
 PROFILE = Path(__file__).resolve().parents[1] / "data/profile.json"
-ADAPTERS = {"tribe_api", "ics", "jsonld", "jsonld_detail", "json_api"}
+ADAPTERS = {"tribe_api", "ics", "jsonld", "jsonld_detail", "json_api", "filmoteca", "zumzeig", "mooby"}
 ID_RE = re.compile(r"[a-z0-9][a-z0-9-]{1,40}\Z")
 
 

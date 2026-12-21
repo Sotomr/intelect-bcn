@@ -152,7 +152,9 @@ h1 .red{color:var(--red)}
   .mark{font-size:19px}
   .lang{margin-left:auto}
   .views{order:3;width:100%;margin:0;gap:4px}
-  .views button{flex:1;padding:7px 6px;font-size:14px;background:var(--paper-2)}
+  .views{overflow-x:auto;scrollbar-width:none}
+  .views::-webkit-scrollbar{display:none}
+  .views button{flex:1 0 auto;padding:7px 10px;font-size:14px;white-space:nowrap;background:var(--paper-2)}
   .controls{padding-top:10px}
   .week-nav{grid-template-columns:1fr}
   .arrow{display:none}
@@ -184,3 +186,15 @@ h1 .red{color:var(--red)}
 .expo-row a.title{color:var(--ink);text-decoration:none}
 .expo-row a.title:hover{color:var(--red-ink);text-decoration:underline}
 .expo-note{margin:18px 0 0;font-size:13px;color:var(--ink-3)}
+
+/* For you */
+.reco-when{margin:0 0 4px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--red-ink)}
+.reco a.title{color:var(--ink);text-decoration:none}
+.reco a.title:hover{color:var(--red-ink);text-decoration:underline}
+.reco-top .title{font-size:clamp(22px,2.3vw,32px)}
+.reco-more{color:var(--ink-3)}
+.reco-why{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0}
+.reco-why li{border:1px solid var(--hair);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;color:var(--ink-2)}
+.reco-top .reco-why li:first-child{border-color:var(--red);color:var(--red-ink)}
+.reco-all{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.reco-sum{margin:6px 0 4px;font-size:15px;line-height:1.4;color:var(--ink);max-width:46em}

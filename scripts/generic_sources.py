@@ -110,7 +110,7 @@ def tribe_api(row, start, end):
             e = radar.make(row["organizer"], title, link, d,
                            time="" if item.get("all_day") else t,
                            end_time=et if ed == d and not item.get("all_day") else "",
-                           venue=radar.clean(venue.get("venue")), address=radar.clean(venue.get("address")),
+                           venue=_plain(venue.get("venue")), address=_plain(venue.get("address")),
                            price=radar.clean(item.get("cost")),
                            registration=radar.clean(item.get("website")),
                            evidence="official public Events Calendar API")
@@ -278,6 +278,11 @@ def json_api(row, start, end):
 
 RUNNERS = {"tribe_api": tribe_api, "ics": ics, "jsonld": jsonld,
            "jsonld_detail": jsonld_detail, "json_api": json_api}
+try:
+    from .cinema_sources import RUNNERS as _CINEMA
+except ImportError:
+    from cinema_sources import RUNNERS as _CINEMA
+RUNNERS.update(_CINEMA)
 
 
 def run(row, start, end):

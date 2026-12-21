@@ -23,7 +23,8 @@
 <header class="top">
   <a href="./" class="mark" aria-label="Intelect BCN">Intelect <b>BCN</b></a>
   <nav class="views" data-t-label="views">
-    <button type="button" data-view="lista" aria-pressed="true" data-t="navList"></button>
+    <button type="button" data-view="perati" aria-pressed="true" data-t="navForYou"></button>
+    <button type="button" data-view="lista" aria-pressed="false" data-t="navList"></button>
     <button type="button" data-view="mapa" aria-pressed="false" data-t="navMap"></button>
     <button type="button" data-view="expos" aria-pressed="false" data-t="navExpo"></button>
     <button type="button" data-view="guardados" aria-pressed="false"><span data-t="navSaved"></span><span class="count" id="saved-count" hidden></span></button>
@@ -54,6 +55,8 @@
   </section>
 
   <section id="programa" class="programa" aria-live="polite"></section>
+
+  <section id="perati" class="programa perati" aria-live="polite" hidden></section>
 
   <section id="expos" class="programa expos" aria-live="polite" hidden></section>
 
