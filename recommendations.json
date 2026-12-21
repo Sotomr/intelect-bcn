@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T09:20:37.324867+00:00",
+ "generated_at": "2026-12-21T15:41:41.492775+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-21",
@@ -8,9 +8,9 @@
  },
  "picks": [
   {
-   "title": "Mathematics in the age of AI: Part II, generative modeling (1/2)",
+   "title": "Mathematics in the age of AI: AI for mathematics",
    "organizer": "Centre de Recerca Matemàtica",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "time": "12:00",
    "venue": "",
    "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
@@ -30,36 +30,9 @@
      "en": "Research centre"
     }
    ],
-   "sessions": 2,
-   "highlight": true,
-   "id": "66ee82617f7df47f47bc"
-  },
-  {
-   "title": "Delineating the OPE",
-   "organizer": "IFAE · Seminaris i col·loquis",
-   "date": "2026-12-21",
-   "time": "12:00",
-   "venue": "C7b/058 - Seminar (IFAE Main Building C7b)",
-   "url": "https://indico.ifae.es/event/2784/",
-   "summary": "",
-   "score": 6.5,
-   "reasons": [
-    {
-     "ca": "Nivell acadèmic",
-     "en": "Academic level"
-    },
-    {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
-    },
-    {
-     "ca": "Centre de recerca",
-     "en": "Research centre"
-    }
-   ],
    "sessions": 1,
    "highlight": true,
-   "id": "23451a3f6c6cb67ed39c"
+   "id": "50a8549e96968abc2440"
   },
   {
    "title": "La genealogia de la moral de F. Nietzsche",
@@ -341,6 +314,29 @@
    "sessions": 1,
    "highlight": false,
    "id": "3a59c5d6fe26c9a09f79"
+  },
+  {
+   "title": "BARCCSYN Retreat 2027: Something on food",
+   "organizer": "Centre de Recerca Matemàtica",
+   "date": "2027-01-28",
+   "time": "15:10",
+   "venue": "",
+   "url": "https://www.crm.cat/barccsyn-retreat-2027-2/",
+   "summary": "",
+   "score": 8.0,
+   "reasons": [
+    {
+     "ca": "Matemàtiques",
+     "en": "Maths"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 2,
+   "highlight": false,
+   "id": "24a742b0d95a9b5f1290"
   },
   {
    "title": "Totalitarisme tecnològic",
