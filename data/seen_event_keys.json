@@ -1,15 +1,5 @@
 {
   "keys": {
-    "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-sis-dones-per-a-l-assassi|2026-08-11": "2026-08-10T10:06:32.014527+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-12": "2026-08-10T10:06:32.014527+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-la-mort-us-escau-tan-be|2026-08-12": "2026-08-10T10:06:32.014527+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/gandules-2026-la-germanastra-lletja|2026-08-13": "2026-08-10T10:06:32.014527+00:00",
-    "icfo|https://www.icfo.eu/event/4327/salvador-poveda-hospital/|2026-08-13": "2026-08-10T10:06:32.014527+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-15": "2026-08-10T10:06:32.014527+00:00",
-    "icfo|https://www.icfo.eu/event/4325/darrick-chang/|2026-08-18": "2026-08-17T09:27:28.637785+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-19": "2026-08-17T09:27:28.637785+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-22": "2026-08-17T09:27:28.637785+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/visita-el-mirador-del-cccb-2026|2026-08-23": "2026-08-17T09:27:28.637785+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-26": "2026-08-24T09:33:46.317780+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-29": "2026-08-24T09:33:46.317780+00:00",
     "guia_bcn|https://guia.barcelona.cat/ca/agenda/99400713093|2026-08-29": "2026-08-24T09:33:46.317780+00:00",
@@ -345,7 +335,17 @@
     "rss:scm|https://scm.iec.cat/olimpiada-matematica-catalana-2026-2027/|2026-12-12": "2026-12-07T22:15:17.561620+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/tot-allo-que-balla|2026-12-12": "2026-12-07T22:15:17.561620+00:00",
     "rss:scm|https://scm.iec.cat/olimpiada-matematica-catalana-2025-resultats/|2026-12-13": "2026-12-07T22:15:17.561620+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/tot-allo-que-balla|2026-12-13": "2026-12-07T22:15:17.561620+00:00"
+    "cccb|https://www.cccb.org/ca/w/activitats/tot-allo-que-balla|2026-12-13": "2026-12-07T22:15:17.561620+00:00",
+    "iccub|https://icc.ub.edu/event/false-vacuum-decay-unitary-evolution|2026-12-21": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-22": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/el-segle-xviii|2026-12-22": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-23": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/cineclub-xcentric|2026-12-23": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-24": "2026-12-21T18:19:28.800361+00:00",
+    "rss:hangar|https://hangar.org/ca/ultimes-noticies/felic-solstici-dhivern/|2026-12-25": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-26": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-27": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/visita-el-mirador-del-cccb-2026|2026-12-27": "2026-12-21T18:19:28.800361+00:00"
   },
-  "updated_at": "2026-12-07T22:15:17.561803+00:00"
+  "updated_at": "2026-12-21T18:19:28.800561+00:00"
 }
