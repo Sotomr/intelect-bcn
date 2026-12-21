@@ -62,7 +62,7 @@ Camps:
 Prova-la en local abans de pujar-la:
 
 ```bash
-.venv/bin/python scripts/refresh_public_feed.py --days 45 --output /tmp/feed.json \
+.venv/bin/python scripts/refresh_public_feed.py --days 120 --output /tmp/feed.json \
   --health-output /tmp/health.json --report /tmp/report.md
 ```
 

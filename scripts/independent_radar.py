@@ -535,13 +535,17 @@ def from_cccb(start, end):
     base = "https://www.cccb.org/ca/calendari"
     rows = cccb_calendar(read(base), base, start, end)
     pages, records, failures = {}, [], 0
-    for d, title, url in rows[:30]:
+    for d, title, url in rows[:70]:
         if url not in pages:
-            sleep(0.3)
-            try:
-                pages[url] = read(url)
-            except (OSError, ValueError):
-                pages[url] = None
+            pages[url] = None
+            for attempt in range(2):
+                sleep(0.3 if not attempt else 2.0)
+                try:
+                    pages[url] = read(url)
+                    break
+                except (OSError, ValueError):
+                    continue
+            if pages[url] is None:
                 failures += 1
         doc = pages[url]
         if doc is None:
@@ -692,10 +696,26 @@ def crm_links(doc, start, end):
     return rows
 
 
+CRM_HOME = re.compile(r"(?:Venue\s*:?\s*(?:Auditorium\s*)?|Auditorium\s*,\s*)Centre de Recerca Matem[àa]tica", re.I)
+CRM_VENUE = re.compile(r"\bVenue\s*:?\s*([^\n]{3,90}?)(?=\s+(?:Room|On-site|Online|Registration|Ctra|Carrer|C/|Edifici)\b|$)")
+
+
+def crm_venue(text):
+    """CRM's own building, a named Barcelona venue, or None for activities held elsewhere."""
+    if CRM_HOME.search(text):
+        return "Centre de Recerca Matemàtica, Bellaterra"
+    named = CRM_VENUE.search(text)
+    if named and re.search(r"barcelona|\biec\b|institut d.estudis|\bub\b|\bupc\b|\bupf\b", named[1], re.I):
+        return clean(named[1])
+    # Retreats and schools away from Barcelona (e.g. a rural venue in Lleida) don't belong.
+    return None if named else "Centre de Recerca Matemàtica, Bellaterra"
+
+
 def crm_grid(doc, url, event_start, event_end, title, start, end):
     records = []
-    venue = ("Centre de Recerca Matemàtica, Bellaterra" if
-             re.search(r"(?:Venue:\s*|Auditorium,\s*)Centre de Recerca Matemàtica", txt(doc), re.I) else "")
+    venue = crm_venue(txt(doc))
+    if venue is None:
+        return records
     for day in doc.select("#schedule .crm-v3-day"):
         label = txt(day.select_one("h3"))
         candidates = [named_date(label, year) for year in range(event_start.year, event_end.year + 1)]
@@ -721,13 +741,65 @@ def crm_grid(doc, url, event_start, event_end, title, start, end):
 def from_crm(start, end):
     links = crm_links(read(CRM_AGENDA), start, end)
     records, failed = [], 0
-    for url, (a, b, title) in list(links.items())[:12]:
+    for url, (a, b, title) in list(links.items())[:25]:
         try:
             sleep(.25)
             records.extend(crm_grid(read(url), url, a, b, title, start, end))
         except (OSError, ValueError):
             failed += 1
     return records, ("partial" if failed else "ok"), f"{failed} failed detail fetches"
+
+
+ICCUB_EVENTS = "https://icc.ub.edu/events"
+ICCUB_KEEP = re.compile(r"colloquium|seminar|conference|winter meeting|lecture|talk", re.I)
+
+
+def iccub_links(doc, start, end):
+    """Listing cards carry the type label and an exact UTC start in <time datetime>."""
+    rows = {}
+    for card in doc.select(".node--type-event"):
+        a = card.select_one("a.stretched-link[href]")
+        stamp = card.select_one("time[datetime]")
+        label = txt(card.select_one(".field-group-title span"))
+        if not a or not stamp or not ICCUB_KEEP.search(label):
+            continue
+        try:
+            begins = datetime.fromisoformat(stamp["datetime"].replace("Z", "+00:00")).astimezone(MADRID)
+        except ValueError:
+            continue
+        url = absolute(ICCUB_EVENTS, a.get("href"))
+        if url and re.fullmatch(r"/event/[a-z0-9-]+/?", urlsplit(url).path) and start <= begins.date() <= end:
+            rows[url] = (begins, txt(a), label)
+    return rows
+
+
+def iccub_place(doc):
+    for field in doc.select(".field--label-inline, .field--label-above"):
+        if fold(txt(field.select_one(".field__label"))) in ("place", "room", "venue"):
+            return clean(txt(field.select_one(".field__item")).replace('"', ""))
+    return ""
+
+
+def from_iccub(start, end):
+    links = iccub_links(read(ICCUB_EVENTS), start, end)
+    records, missed = [], 0
+    for url, (begins, title, label) in list(links.items())[:20]:
+        try:
+            sleep(.25)
+            place = iccub_place(read(url))
+        except (OSError, ValueError):
+            missed += 1
+            continue
+        if not place or re.search(r"online|zoom|virtual|webinar", place, re.I):
+            continue  # In-person only.
+        room = re.sub(r",?\s*physics faculty\s*$", "", place, flags=re.I).strip(" ,")
+        venue = (f"Facultat de Física UB, {room}"
+                 if re.search(r"physics faculty|facultat de f|pere pascual|aula magna enric|fontser", place, re.I) else place)
+        e = make("ICCUB", title, url, begins.date(), time=begins.strftime("%H:%M"), venue=venue,
+                 format=label, evidence="official ICCUB agenda with exact start time and event page with room")
+        if e:
+            records.append(e)
+    return records, ("partial" if missed else "ok"), f"{missed} failed detail fetches"
 
 
 def urania_cards(doc, base, start, end):
@@ -808,6 +880,7 @@ def builtin_jobs(start, end):
     jobs["crm"] = (CRM_AGENDA, partial(from_crm, start, end))
     jobs["itnig"] = (ITNIG_CALENDAR, partial(from_itnig, start, end))
     jobs["cccb"] = ("https://www.cccb.org/ca/calendari", partial(from_cccb, start, end))
+    jobs["iccub"] = (ICCUB_EVENTS, partial(from_iccub, start, end))
     return jobs
 
 

@@ -76,7 +76,7 @@ jobs:
   collect:
     if: github.repository == 'Sotomr/intelect-bcn'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     permissions:
       contents: read
     steps:
@@ -98,7 +98,7 @@ jobs:
           # runner shouldn't cost a day of coverage.
           for attempt in 1 2; do
             # Hard cap: a hung socket must never hold the job until its 25-min limit.
-            if timeout 9m python scripts/refresh_public_feed.py --days 45 --output /tmp/feed/current-events.json \
+            if timeout 14m python scripts/refresh_public_feed.py --days 120 --output /tmp/feed/current-events.json \
                  --health-output /tmp/feed/source-health.json --report /tmp/health-report.md; then
               exit 0
             fi

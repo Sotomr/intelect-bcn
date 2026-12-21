@@ -22,7 +22,8 @@ python scripts/editorial_feed.py --tidy editorial-events.json --today "$TODAY"
 ```
 
 `--tidy` drops events that already happened and resets the window to today plus
-30 days.
+120 days (the app shows a seven-day programme, a 30-day map and a three-month
+calendar).
 
 ## 2. Re-check what is coming up this week
 
@@ -32,7 +33,15 @@ venue if they changed. Set `verified_on` to today for every event you re-check.
 
 ## 3. Research new events
 
-Cover the next 30 days, with most effort on the next 7.
+Cover the next four months, in three bands:
+
+- **Next 7 days:** the most effort. Every good plan should be there.
+- **Days 8 to 30:** the usual research below.
+- **Days 31 to 120:** only the big dates the reader would plan ahead for:
+  symposia and congresses (Deep Learning Barcelona Symposium, ICCUB Winter Meeting,
+  ICFO and BSC open days), lecture cycles at CCCB, CosmoCaixa, Palau Macaya or
+  IEC, visiting speakers of international standing, festivals of ideas.
+  These are what the calendar view is for.
 
 Where to look, in this order:
 
@@ -66,10 +75,32 @@ Where to look, in this order:
    Follow results to the organiser's page; never cite an aggregator alone when
    the organiser has its own page.
 
-Another job already collects these automatically every day, so do not spend
-time on them: Ateneu Barcelonès programme, CCCB calendar, Deep Dive Lectures,
-Can Carol, Cafès Científics UB, CCCB Tertúlia atòmica, Begudes amb Classe,
-Ateneu Enciclopèdic Popular, BIAP. (The app removes duplicates anyway.)
+3. **Sites the robot cannot read.** They block automatic fetching or have no
+   usable listing, so they depend on you. Search each one every run
+   (`site:` searches work when the page itself refuses you):
+   ICFO (`icfo.eu`), Barcelona Supercomputing Center (`bsc.es`), CosmoCaixa,
+   UPF, IBEI, CIDOB, Palau Macaya, La Pedrera, Cercle d'Economia, Institut
+   d'Estudis Catalans (`iec.cat/agenda`), Biblioteques de Barcelona and centres
+   cívics (`guia.barcelona.cat`), La Lleialtat Santsenca, Goethe-Institut,
+   Institut français, Cines Verdi, Phenomena, Begudes amb Classe (Instagram
+   plus `ticketing.cat`), Youth Economic Circle.
+
+Another job already collects these automatically four times a day, so do not
+spend time on them: Ateneu Barcelonès programme, CCCB calendar, ICCUB
+colloquia and seminars, CRM, ICREA, Vil·la Urània, Deep Dive Lectures, Can
+Carol, Cafès Científics UB, CCCB Tertúlia atòmica, Filmoteca, Zumzeig, Mooby
+Balmes, Itnig, Club Tocqueville, ASTER, Museu de Ciències, IFAE, UPC and the
+Luma calendars in `data/sources.json`. (The app removes duplicates anyway.)
+
+### Close the coverage gap
+
+Before you finish, compare what you found with the robot's feed
+(`intelect-feed/current-events.json`). For every event you added whose organiser
+the robot does not cover, write the organiser and its agenda URL in the report
+under **Coverage gaps**, and say whether the page offers a machine-readable
+feed (`.ics`, `/wp-json/tribe/events/v1/events`, JSON-LD `Event`). The editors
+turn the ones that do into `data/sources.json` entries, so next time the robot
+finds them by itself.
 
 ### What belongs
 
@@ -170,5 +201,6 @@ Do not commit anything to `main` and do not open pull requests.
 ## 6. Report
 
 Finish with a short report: events in the file, how many in the next 7 days,
+how many in the next 30 and how many beyond, the coverage gaps,
 which you added, which you removed and why, and any organiser page that failed
 to load. If fewer than 10 events fall in the next 7 days, say so explicitly.

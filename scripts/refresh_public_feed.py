@@ -16,6 +16,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import time
 import unicodedata
 from urllib.error import HTTPError
 from urllib.parse import urlsplit, urlunsplit
@@ -59,6 +60,7 @@ POLICY = {
                      "ajuntament.barcelona.cat", r"/ccivics/vil\.laurania/p/\d+(?:/[a-z0-9-]+)?/?"),
     "itnig": ("Itnig", "itnig.net", r"/api/events/calendar/?", "itnig.net", r"/events/(?:ev_\d+|[\da-fA-F-]{36})/?"),
     "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
+    "iccub": ("ICCUB", "icc.ub.edu", r"/(?:events|event/[a-z0-9-]+)/?", "icc.ub.edu", r"/event/[a-z0-9-]+/?"),
 }
 try:
     from . import source_registry as _generic
@@ -198,14 +200,24 @@ def _robots(netloc):
     except ImportError:
         from public_discovery import get, Restricted
     rp = RobotFileParser()
-    try:
-        rp.parse(get(f"https://{netloc}/robots.txt", timeout=6).splitlines())
-    except HTTPError as err:
-        if err.code in (404, 410):
-            return None
-        raise Restricted("robots policy not readable") from err
-    except OSError as err:
-        raise Restricted("robots policy unavailable (no page fetched)") from err
+    # A timeout or 5xx on robots.txt is a blip, not a refusal: retry before giving up
+    # (it used to sink whole sources such as the Ateneu for a run).
+    for attempt in range(3):
+        try:
+            rp.parse(get(f"https://{netloc}/robots.txt", timeout=8).splitlines())
+            return rp
+        except HTTPError as err:
+            if err.code in (404, 410):
+                return None
+            if (err.code == 429 or err.code >= 500) and attempt < 2:
+                time.sleep(2 + 4 * attempt)
+                continue
+            raise Restricted("robots policy not readable") from err
+        except OSError as err:
+            if attempt < 2:
+                time.sleep(2 + 4 * attempt)
+                continue
+            raise Restricted("robots policy unavailable (no page fetched)") from err
     return rp
 
 
@@ -391,7 +403,7 @@ def validate(feed, *, complete=True):
     if not checked or not isinstance(win, dict) or set(win) != {"start", "end"}:
         raise ValueError("invalid checked date or window")
     start, end = iso_day(win["start"]), iso_day(win["end"])
-    if not start or not end or not 1 <= (end-start).days <= 59 or start != checked.astimezone(MADRID).date():
+    if not start or not end or not 1 <= (end-start).days <= 129 or start != checked.astimezone(MADRID).date():
         raise ValueError("invalid date window")
     events, sources = feed["events"], feed["sources"]
     if (not isinstance(events, list) or not isinstance(sources, list) or len(events) > MAX_EVENTS
@@ -533,7 +545,7 @@ def main():
     parser.add_argument("--report", type=Path, help="Where to write a Markdown health report")
     parser.add_argument("--validate", type=Path, help="Validate the feed only, no network")
     parser.add_argument("--validate-health", type=Path, help="With --validate: also check source-health.json")
-    parser.add_argument("--days", type=int, default=45)
+    parser.add_argument("--days", type=int, default=120)
     parser.add_argument("--no-link-check", action="store_true")
     args = parser.parse_args()
     if args.validate:
@@ -543,8 +555,8 @@ def main():
             h = validate_health(args.validate_health.read_bytes())
             print(f"Valid health file: {len(h['sources'])} sources, {len(h['links'])} links")
         return
-    if not args.output or not 2 <= args.days <= 60:
-        parser.error("--output required and --days between 2 and 60")
+    if not args.output or not 2 <= args.days <= 130:
+        parser.error("--output required and --days between 2 and 130")
     try:
         from . import orchestrator
         from . import independent_radar as radar

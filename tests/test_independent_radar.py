@@ -244,3 +244,40 @@ def test_urania_requires_an_individual_public_science_date_and_explicit_hour():
     assert (e.date, e.time, e.end_time) == ("2027-01-13", "18:00", "19:30")
     assert not r.urania_cards(soup(card.replace("13/01/2027", "13/01/2027 a 19/01/2027")), r.URANIA_AGENDA, a, b)
     assert not r.urania_cards(soup(card.replace("De 18 a 19.30 h", "Hora per confirmar")), r.URANIA_AGENDA, a, b)
+
+
+ICCUB_LISTING = """
+<div class="node node--type-event"><time datetime="2027-01-14T11:00:00Z">14 Jan</time>
+  <div class="field-group-title"><span>ICCUB Colloquium</span>
+  <span><a class="stretched-link" href="/event/discovery-engines">Discovery Engines</a></span></div></div>
+<div class="node node--type-event"><time datetime="2027-01-20T10:00:00Z">20 Jan</time>
+  <div class="field-group-title"><span>Thesis defence</span>
+  <span><a class="stretched-link" href="/event/a-thesis">A thesis</a></span></div></div>
+<div class="node node--type-event"><time datetime="2026-12-01T10:00:00Z">1 Dec</time>
+  <div class="field-group-title"><span>Seminar</span>
+  <span><a class="stretched-link" href="/event/past-one">Past</a></span></div></div>
+"""
+
+
+def test_iccub_listing_keeps_talks_in_window_with_local_time():
+    from bs4 import BeautifulSoup
+    from scripts import independent_radar as r
+    rows = r.iccub_links(BeautifulSoup(ICCUB_LISTING, "html.parser"), date(2026, 12, 21), date(2027, 4, 19))
+    assert list(rows) == ["https://icc.ub.edu/event/discovery-engines"]
+    begins, title, label = rows["https://icc.ub.edu/event/discovery-engines"]
+    assert (begins.strftime("%Y-%m-%d %H:%M"), title, label) == ("2027-01-14 12:00", "Discovery Engines", "ICCUB Colloquium")
+
+
+def test_iccub_place_reads_the_room_field():
+    from bs4 import BeautifulSoup
+    from scripts import independent_radar as r
+    doc = BeautifulSoup('<div class="field--label-inline"><div class="field__label">Place</div>'
+                        '<div class="field__item">"Aula Magna Enric Casassas", Physics Faculty</div></div>', "html.parser")
+    assert r.iccub_place(doc) == "Aula Magna Enric Casassas, Physics Faculty"
+
+
+def test_crm_venue_home_named_and_away():
+    from scripts import independent_radar as r
+    assert r.crm_venue("Venue : Centre de Recerca Matemàtica Room : Auditorium") == "Centre de Recerca Matemàtica, Bellaterra"
+    assert r.crm_venue("Venue Poble Rural Puig Arnau Pubilló Ctra de Canalda") is None
+    assert r.crm_venue("Schedule only, no venue line") == "Centre de Recerca Matemàtica, Bellaterra"

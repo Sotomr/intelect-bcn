@@ -60,7 +60,7 @@ def test_tidy_drops_past_events_and_moves_window():
     feed["events"].append({**EVENT, "id": "old-one-x", "date": "2027-01-05"})
     out = f.tidy(feed, TODAY)
     assert [e["id"] for e in out["events"]] == [EVENT["id"]]
-    assert out["window"] == {"start": "2027-01-11", "end": "2027-02-10"}
+    assert out["window"] == {"start": "2027-01-11", "end": "2027-05-10"}
     assert f.validate(out, today=TODAY)
 
 
@@ -75,3 +75,12 @@ def test_profile_drops_meetup_reading_clubs_and_art_but_keeps_science_and_film()
     assert ef.unwanted({**base, "topic": "Arte y fotografía"})
     assert not ef.unwanted({**base, "kind": "proyeccion", "topic": "Cine y medios"})
     assert ef.unwanted({**base, "title": "La dona del quimono: presentació del llibre"})
+
+
+def test_window_may_cover_four_months_but_not_more():
+    feed = deepcopy(FEED)
+    feed["window"]["end"] = "2027-05-10"
+    f.validate(feed, today=TODAY)
+    feed["window"]["end"] = "2027-05-12"
+    with pytest.raises(ValueError):
+        f.validate(feed, today=TODAY)
