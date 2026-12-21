@@ -29,7 +29,8 @@
     "literatura": "club de lectura|klub de lectura|book ?club|llibre forum|seminari de lectura|literari|literatur|novel|poesi|poema|recital|escriptor|escritor|lectores|presentacio del llibre|presentacion del libro|[»'’], d[e’' ]",
     "art_i_cultura": "exposicio|exposicion|concert|art contemporani|disseny|teatre|teatro|dansa|danza|opera\\b",
     "historia_i_humanitats": "historia medieval|edat mitjana|edad media|musicolog|historia de l.art|historia del arte|arqueolog|patrimoni",
-    "salut_i_biomedicina": "salut|salud|medicin|cancer|oncolog|biomedic|bioenginy|bioingenier|farmac|nutrici|alzheimer|smart drugs"
+    "salut_i_biomedicina": "salut|salud|medicin|cancer|oncolog|biomedic|bioenginy|bioingenier|farmac|nutrici|alzheimer|smart drugs",
+    "tertulies_obertes": "tertulia el prego|tertulia aula shakespeare|intercanvi d.idiomes|language exchange"
   },
   "editorial": {
     "drop_kinds": [

@@ -21,7 +21,7 @@ import unicodedata
 from urllib.parse import urlsplit
 
 VERSION = 1
-WINDOW_DAYS = 31
+WINDOW_DAYS = 120
 MAX_EVENTS = 250
 MAX_BYTES = 400_000
 KINDS = {"lectura", "cineforo", "dialogo", "laboratorio", "charla", "proyeccion", "taller", "congreso"}
@@ -88,7 +88,7 @@ def validate(feed, *, today=None):
     if today and start != today:
         raise ValueError(f"window must start today ({today})")
     if not 6 <= (end - start).days <= WINDOW_DAYS:
-        raise ValueError("window must cover between 7 days and a month")
+        raise ValueError("window must cover between 7 days and four months")
     events = feed["events"]
     if not isinstance(events, list) or len(events) > MAX_EVENTS:
         raise ValueError("events must be a list of at most %d" % MAX_EVENTS)
