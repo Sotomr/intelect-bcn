@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const baseEvents = Array.isArray(window.INTELECT?.events) ? window.INTELECT.events.slice() : [];
-  const basePlaces = window.INTELECT?.places || {};
+  const basePlaces = { ...(window.INTELECT_PLACES || {}), ...(window.INTELECT?.places || {}) };
   const D = { events: baseEvents.slice() };
   let places = { ...basePlaces };
   const SAVE_KEY = 'intelect-saved-v10';
@@ -15,6 +15,7 @@
     ca: {
       skip: 'Salta al programa', views: 'Vistes', more: 'Altres seccions', filters: 'Filtres',
       navList: 'Programa', navMap: 'Mapa', navSaved: 'Desats', navExpo: 'Exposicions', navForYou: 'Per a tu',
+      navCal: 'Calendari', navScience: 'Ciència', navGroups: 'Grups',
       recoTop: 'No t’ho perdis', recoMore: 'També per a tu', recoCount: n => `${n} ${n === 1 ? 'recomanació' : 'recomanacions'}`,
       recoSessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`, recoEmpty: 'Encara no hi ha recomanacions. Mira el programa complet.',
       recoNote: 'Triat automàticament cada dia segons el teu perfil: IA, matemàtiques, física, tecnologia, negoci, geopolítica i filosofia, amb prioritat per als centres de recerca i l’escena jove local.',
@@ -23,7 +24,12 @@
       expoUntil: (d, m) => `Fins al ${d} ${T.ca.monthOf(m)}`, expoFrom: (d, m) => `Des del ${d} ${T.ca.monthOf(m)}`,
       expoOpens: 'Inaugura', expoLast: 'Últim dia', expoCount: n => `${n} ${n === 1 ? 'exposició' : 'exposicions'}`,
       expoEmpty: 'No s’ha pogut carregar la llista d’exposicions.', expoNote: 'Exposicions dels principals museus i centres d’art, segons l’Agenda Cultural de la Generalitat.',
-      moreScience: 'Ciència', moreGroups: 'Grups', moreRoute: 'Recorregut',
+      calNote: 'Els dies marcats tenen activitats. El punt vermell vol dir que n’hi ha alguna triada per a tu. Toca un dia per veure’l.',
+      calPick: 'Triat per a tu', calNone: 'Aquest dia no hi ha cap activitat.', calLegend: 'activitats',
+      sciKicker: 'Física, matemàtiques, astronomia i IA', sciUpcoming: 'Pròximes activitats', sciPlaces: 'On seguir la ciència',
+      sciNote: 'Activitats de centres de recerca i divulgació dels pròxims tres mesos. Les fonts es revisen cada dia.',
+      grpHead: 'Escena local', grpNote: 'Grups i cercles de l’escena local que val la pena seguir. Quan tenen una activitat anunciada, surt aquí.',
+      nextOne: 'Pròxima activitat', noNext: 'Sense data anunciada', follow: 'Agenda', sessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`,
       prevWeek: 'Setmana anterior', nextWeek: 'Setmana següent',
       lede: 'Conferències, debats i ciència a Barcelona, amb gent que en sap. Consulta l’accés i la inscripció de cada activitat.',
       footer: "Comprova sempre l’horari, l’aforament i la inscripció a la web de l’organitzador.",
@@ -33,7 +39,7 @@
       monthOf: m => (/^[aeiou]/.test(m) ? 'd’' : 'de ') + m,
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `Del ${a} ${T.ca.monthOf(ma)} de ${ya} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : ma === mb ? `Del ${a} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : `Del ${a} ${T.ca.monthOf(ma)} al ${b} ${T.ca.monthOf(mb)} de ${yb}`,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
-      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'] },
+      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
       fromToday: 'Set dies', rangeLabel: 'Abast del programa', weekChoice: '7 dies', monthChoice: '30 dies',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
@@ -54,6 +60,7 @@
     en: {
       skip: 'Skip to programme', views: 'Views', more: 'Other sections', filters: 'Filters',
       navList: 'Programme', navMap: 'Map', navSaved: 'Saved', navExpo: 'Exhibitions', navForYou: 'For you',
+      navCal: 'Calendar', navScience: 'Science', navGroups: 'Groups',
       recoTop: 'Don’t miss', recoMore: 'Also for you', recoCount: n => `${n} ${n === 1 ? 'pick' : 'picks'}`,
       recoSessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`, recoEmpty: 'No recommendations yet. See the full programme.',
       recoNote: 'Picked automatically every day from your profile: AI, maths, physics, technology, business, geopolitics and philosophy, with priority for research centres and the local young scene.',
@@ -62,7 +69,12 @@
       expoUntil: (d, m) => `Until ${m} ${d}`, expoFrom: (d, m) => `From ${m} ${d}`,
       expoOpens: 'Opens', expoLast: 'Last day', expoCount: n => `${n} ${n === 1 ? 'exhibition' : 'exhibitions'}`,
       expoEmpty: 'The exhibitions list could not be loaded.', expoNote: 'Exhibitions at the main museums and art centres, from the Generalitat’s cultural agenda.',
-      moreScience: 'Science', moreGroups: 'Groups', moreRoute: 'Walks',
+      calNote: 'Marked days have events. A red dot means one of them was picked for you. Tap a day to see it.',
+      calPick: 'Picked for you', calNone: 'Nothing on this day.', calLegend: 'events',
+      sciKicker: 'Physics, maths, astronomy and AI', sciUpcoming: 'Coming up', sciPlaces: 'Where to follow science',
+      sciNote: 'Events at research and outreach centres over the next three months. Sources are checked every day.',
+      grpHead: 'Local scene', grpNote: 'Groups and circles from the local scene worth following. When one has an event announced, it shows here.',
+      nextOne: 'Next event', noNext: 'No date announced', follow: 'Agenda', sessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`,
       prevWeek: 'Previous week', nextWeek: 'Next week',
       lede: 'Lectures, debates and science in Barcelona, with people who know their subject. Check access and registration for each event.',
       footer: 'Always check times, capacity and registration on the organiser’s website.',
@@ -71,7 +83,7 @@
       months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `${ma} ${a}, ${ya} to ${mb} ${b}, ${yb}` : ma === mb ? `${mb} ${a} to ${b}, ${yb}` : `${ma} ${a} to ${mb} ${b}, ${yb}`,
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
-      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'] },
+      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
       fromToday: 'Seven days', rangeLabel: 'Programme date range', weekChoice: '7 days', monthChoice: '30 days',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
@@ -140,6 +152,51 @@
   const kindLabel = k => t().kinds[k] || k;
   const topicLabel = k => t().topics[k] || k;
 
+  /* ── Curated public directories: where science happens, and groups worth following.
+     `match` is tested against an event's organiser and venue to show its next date. ── */
+  const SCIENCE_PLACES = [
+    { name: 'ICCUB, Institut de Ciències del Cosmos (UB)', match: /iccub|ciencies del cosmos|facultat de fisica/, url: 'https://icc.ub.edu/events',
+      ca: 'Col·loquis i seminaris de cosmologia, astrofísica i física de partícules a la Facultat de Física.', en: 'Colloquia and seminars on cosmology, astrophysics and particle physics at the Physics Faculty.' },
+    { name: 'Centre de Recerca Matemàtica', match: /centre de recerca matematica/, url: 'https://www.crm.cat/events-calendar/',
+      ca: 'Cursos, seminaris i col·loquis de matemàtiques, també sobre IA, al campus de Bellaterra.', en: 'Maths courses, seminars and colloquia, AI included, on the Bellaterra campus.' },
+    { name: 'ICREA', match: /icrea/, url: 'https://www.icrea.cat/agenda/',
+      ca: 'Col·loquis en què investigadors ICREA expliquen recerca de frontera.', en: 'Colloquia where ICREA researchers explain frontier research.' },
+    { name: 'IFAE, Institut de Física d’Altes Energies', match: /ifae/, url: 'https://indico.ifae.es/category/14/',
+      ca: 'Seminaris i workshops de física de partícules i astrofísica a la UAB.', en: 'Particle physics and astrophysics seminars and workshops at UAB.' },
+    { name: 'ICFO, Institut de Ciències Fotòniques', match: /icfo/, url: 'https://www.icfo.eu/',
+      ca: 'Fotònica i tecnologies quàntiques a Castelldefels. La seva web no es deixa llegir automàticament: la revisa l’agent editorial.', en: 'Photonics and quantum technologies in Castelldefels. Its site blocks automatic reading, so the editorial agent checks it.' },
+    { name: 'Barcelona Supercomputing Center', match: /supercomputing|\bbsc\b/, url: 'https://www.bsc.es/',
+      ca: 'Supercomputació, IA i computació quàntica. També la revisa l’agent editorial.', en: 'Supercomputing, AI and quantum computing. Also checked by the editorial agent.' },
+    { name: 'ASTER, Agrupació Astronòmica de Barcelona', match: /aster\b|agrupacio astronomica/, url: 'https://aster.cat/events/',
+      ca: 'Conferències d’astronomia i observacions amb telescopi a la seu de l’avinguda del Tibidabo.', en: 'Astronomy lectures and telescope nights at its base on Avinguda del Tibidabo.' },
+    { name: 'Centre Cívic Vil·la Urània', match: /urania/, url: 'https://ajuntament.barcelona.cat/ccivics/vil.laurania',
+      ca: 'La casa i observatori de Josep Comas i Solà, amb xerrades de divulgació d’astronomia i ciència.', en: 'Josep Comas i Solà’s house and observatory, with astronomy and science talks.' },
+    { name: 'Museu de Ciències Naturals', match: /museu de ciencies|museu blau/, url: 'https://museuciencies.cat/',
+      ca: 'Conferències i activitats per a adults al Museu Blau.', en: 'Lectures and adult activities at the Museu Blau.' },
+    { name: 'Cafès Científics UB', match: /cafes cientifics/, url: 'https://lanitdelarecerca.cat/',
+      ca: 'Investigadors de la UB expliquen la seva recerca de manera propera, amb preguntes al final.', en: 'UB researchers explain their work informally, with questions at the end.' },
+  ];
+  const GROUPS = [
+    { name: 'Begudes amb Classe', match: /begudes/, url: 'https://begudesambclasse.cat/',
+      ca: 'Una classe magistral en un bar històric, en català, amb torn de preguntes. Anuncien les sessions a Instagram.', en: 'A masterclass in a historic bar, in Catalan, with questions. Sessions are announced on Instagram.' },
+    { name: 'Club Tocqueville', match: /tocqueville/, url: 'https://clubtocqueville.com/events',
+      ca: 'Seminaris i xerrades de pensament polític i econòmic, a Barcelona i Madrid.', en: 'Seminars and talks on political and economic thought, in Barcelona and Madrid.' },
+    { name: 'Youth Economic Circle', match: /youth economic/, url: 'https://www.youtheconomiccircle.com/',
+      ca: 'Joves professionals que es troben en sopars i xerrades sobre economia, política i empresa.', en: 'Young professionals meeting over dinners and talks on economics, politics and business.' },
+    { name: 'Deep Dive Lectures', match: /deep dive/, url: 'https://www.deepdive-lectures.com/',
+      ca: 'Conferències d’experts en bars, de ciència i humanitats, amb preguntes al final.', en: 'Expert lectures in bars, on science and the humanities, with questions at the end.' },
+    { name: 'LOGOS, filosofia analítica (UB)', match: /logos/, url: 'https://www.ub.edu/grc_logos/activities/',
+      ca: 'Grup de recerca de la UB amb seminaris i conferències de filosofia del llenguatge, de la ment i lògica.', en: 'UB research group with seminars and lectures on philosophy of language, mind and logic.' },
+    { name: 'AI Safety Barcelona', match: /ai safety/, url: 'https://www.aisbar.org/',
+      ca: 'Trobades sobre la seguretat i l’alineament dels sistemes d’IA.', en: 'Meetings on the safety and alignment of AI systems.' },
+    { name: 'AI Tinkerers Barcelona', match: /tinkerers/, url: 'https://barcelona.aitinkerers.org/events',
+      ca: 'Demostracions tècniques de gent que construeix productes amb IA.', en: 'Technical demos by people building products with AI.' },
+    { name: 'Claude Community Barcelona', match: /claude community/, url: 'https://luma.com/claude-4qpg',
+      ca: 'Trobades sobre IA aplicada a la feina amb els models de Claude.', en: 'Meetings on applied AI at work with Claude models.' },
+    { name: 'Itnig', match: /itnig/, url: 'https://itnig.net/events/',
+      ca: 'Xerrades sobre empresa, producte i inversió amb fundadors i inversors.', en: 'Talks on business, product and investment with founders and investors.' },
+  ];
+
   let saved;
   try { saved = new Set(JSON.parse(localStorage.getItem(SAVE_KEY) || '[]')); } catch { saved = new Set(); }
   const persist = () => { try { localStorage.setItem(SAVE_KEY, JSON.stringify([...saved])); } catch {} };
@@ -151,9 +208,21 @@
   let ALL = [];
   let EXPOS = [];
   let RECO = [];
+  // Several slots of one programme on the same day (a course's two sessions, a
+  // symposium's talks) share a page: show them as one row with the extra times.
+  const sessionKey = e => e.date + '|' + (linkKey(e.extra?.auto?.sourceUrl || e.url) || e.id);
   const load = () => {
-    ALL = (D.events || []).map(ev).filter(e => e.date >= TODAY)
+    const rows = (D.events || []).map(ev).filter(e => e.date >= TODAY)
       .sort((a, b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start));
+    const first = new Map();
+    ALL = [];
+    for (const e of rows) {
+      const k = sessionKey(e), lead = first.get(k);
+      if (lead && e.url) { lead.more.push(e.start); continue; }
+      e.more = [];
+      first.set(k, e);
+      ALL.push(e);
+    }
   };
   const listDays = () => [...Array(WEEK_DAYS)].map((_, i) => addDays(TODAY, i));
   const lastList = () => addDays(TODAY, state.programmeDays - 1);
@@ -175,10 +244,12 @@
 
   /* ── Masthead ── */
   function renderMast() {
-    const last = state.view === 'mapa' ? lastMap() : lastList();
-    const n = state.view === 'guardados' ? ALL.filter(e => saved.has(e.id)).length : ALL.filter(e => e.date <= last).length;
-    $('#week-range').textContent = ['guardados', 'expos', 'perati'].includes(state.view) ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
-    $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : state.view === 'perati' ? t().recoCount(RECO.length) : t().count(n);
+    const last = state.view === 'mapa' ? lastMap() : ['calendari', 'ciencia', 'grups'].includes(state.view) ? lastCal() : lastList();
+    const n = state.view === 'guardados' ? ALL.filter(e => saved.has(e.id)).length
+      : state.view === 'ciencia' ? sciEvents().length : ALL.filter(e => e.date <= last).length;
+    $('#week-range').textContent = ['guardados', 'expos', 'perati', 'grups'].includes(state.view) ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
+    $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : state.view === 'perati' ? t().recoCount(RECO.length)
+      : state.view === 'grups' ? '' : t().count(n);
     const headline = state.view === 'lista' && state.programmeDays === MONTH_DAYS ? 'mapa' : state.view;
     $('#titular').innerHTML = t().h1[headline].map(l => `<span>${l}</span>`).join('');
   }
@@ -208,7 +279,7 @@
     $('#days').hidden = state.programmeDays !== WEEK_DAYS;
     $('#days').innerHTML = html;
     $('#days').setAttribute('aria-label', t().filters);
-    $('.week-nav').hidden = state.view === 'mapa';
+    $('.week-nav').hidden = state.view === 'mapa' || state.view === 'calendari';
     $('#topics').innerHTML = GROUP_KEYS.map(k => `<button type="button" data-group="${k}" aria-pressed="${state.group === k}">${t().groups[k]}</button>`).join('');
   }
 
@@ -225,6 +296,7 @@
         <button type="button" class="title" data-open="${esc(e.id)}">${esc(clean(e.title))}</button>
         ${where ? `<p class="where">${esc(where)}</p>` : ''}
         ${e.org ? `<p class="who">${esc(clean(e.org))}</p>` : ''}
+        ${e.more?.length ? `<p class="more-times">${esc(t().sessions(e.more.length))}${e.more.some(Boolean) ? ': ' + esc(e.more.filter(Boolean).join(', ')) : ''}</p>` : ''}
         ${what ? `<p class="what">${esc(what)}</p>` : ''}
       </div>
       <button type="button" class="save" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(e.title)}">${BOOK}</button>
@@ -361,6 +433,73 @@
       : `<div class="empty"><p>${t().empty}</p>${state.group !== 'todos' || state.day !== 'all' ? `<button type="button" data-reset>${t().reset}</button>` : ''}</div>`;
   }
 
+  /* ── Calendar: three months ahead, a day's events below the grid ── */
+  const CAL_DAYS = 92;
+  const lastCal = () => addDays(TODAY, CAL_DAYS - 1);
+  let calDay = null, calPicked = false;
+  const calVisible = () => ALL.filter(e => e.date <= lastCal()).filter(byGroup);
+  const pickDays = () => new Set(RECO.map(p => p.date));
+  function renderCal() {
+    const el = $('#calendari');
+    const list = calVisible(), by = new Map(), picks = pickDays();
+    list.forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
+    // Until the reader picks a day, show the first day that has something on.
+    if (!calPicked || !calDay || calDay < TODAY || calDay > lastCal()) calDay = [...by.keys()][0] || TODAY;
+    const months = [];
+    for (let m = TODAY.slice(0, 7); m <= lastCal().slice(0, 7);) {
+      months.push(m);
+      const d = toDate(m + '-01'); d.setUTCMonth(d.getUTCMonth() + 1); m = iso(d).slice(0, 7);
+    }
+    const head = t().days.map(d => `<span aria-hidden="true">${esc(cap(d).replace('.', ''))}</span>`).join('');
+    const grid = months.map(m => {
+      const first = m + '-01', end = toDate(first); end.setUTCMonth(end.getUTCMonth() + 1); end.setUTCDate(0);
+      // In the current month, start at this week's Monday: past weeks are noise.
+      const from = m === TODAY.slice(0, 7) && mondayOf(TODAY) > first ? dayNum(mondayOf(TODAY)) : 1;
+      const cells = [...Array(from === 1 ? wdIndex(first) : 0)].map(() => '<span></span>');
+      for (let i = from; i <= end.getUTCDate(); i++) {
+        const d = m + '-' + String(i).padStart(2, '0'), n = (by.get(d) || []).length;
+        const out = d < TODAY || d > lastCal(), expo = EXPOS.some(x => (x.start === d && d >= TODAY) || x.end === d);
+        const label = `${t().daysLong[wdIndex(d)]} ${i}, ${t().count(n)}${picks.has(d) ? ', ' + t().calPick : ''}`;
+        cells.push(`<button type="button" class="cal-day${n ? ' has' : ''}${d === TODAY ? ' today' : ''}" data-cal="${d}" aria-pressed="${d === calDay}" aria-label="${esc(label)}" ${out ? 'disabled' : ''}>
+          <b>${i}</b>${n ? `<span class="cal-n">${n}</span>` : ''}${picks.has(d) ? '<i class="cal-pick" aria-hidden="true"></i>' : ''}${expo ? '<i class="cal-expo" aria-hidden="true"></i>' : ''}</button>`);
+      }
+      return `<section class="cal-month" aria-label="${esc(cap(month(first)))} ${year(first)}">
+        <h2>${esc(cap(month(first)))} <span>${year(first)}</span></h2>
+        <div class="cal-grid">${head}${cells.join('')}</div></section>`;
+    }).join('');
+    const day = by.get(calDay) || [];
+    el.innerHTML = `<div class="cal-months">${grid}</div><p class="expo-note cal-note">${t().calNote}</p>
+      <div class="cal-detail">${day.length ? grouped(day) : `<section class="daygroup"><header><h2>${dayTitle(calDay)}<span>${t().dayHead(dayNum(calDay), month(calDay))}</span></h2></header><p class="cal-none">${t().calNone}</p>${expoMarks(calDay)}</section>`}</div>`;
+  }
+
+  /* ── Science and Groups: live events plus a curated directory ── */
+  const nextFor = (re, list) => list.find(e => re.test(norm(e.org + ' ' + placeOf(e.place).name)));
+  function dirRow(item, list) {
+    const e = nextFor(item.match, list);
+    const when = e ? `${dayNum(e.date)} ${month(e.date).slice(0, 3)}.` : '';
+    return `<li class="row dir-row"${e ? ` data-id="${esc(e.id)}"` : ''}>
+      <time${e ? ` datetime="${e.date}"` : ''}>${e ? esc(when) : '<small>—</small>'}</time>
+      <div class="body">
+        <a class="title" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.name)}</a>
+        <p class="who">${esc(item[lang] || item.ca)}</p>
+        ${e ? `<p class="dir-next"><b>${t().nextOne}</b> <button type="button" data-open="${esc(e.id)}">${esc(clean(e.title))}</button></p>` : `<p class="dir-next none">${t().noNext}</p>`}
+      </div><span></span></li>`;
+  }
+  const sciEvents = () => ALL.filter(e => e.date <= lastCal() && groupOf(e.topic, e.title) === 'ciencia');
+  function renderScience() {
+    const list = sciEvents();
+    $('#ciencia').innerHTML = `<p class="section-kicker">${t().sciKicker}</p>
+      ${list.length ? grouped(list) : `<div class="empty"><p>${t().empty}</p></div>`}
+      <p class="expo-note">${t().sciNote}</p>
+      <section class="daygroup dir"><header><h2>${t().sciPlaces}</h2></header>
+        <ul class="rows">${SCIENCE_PLACES.map(x => dirRow(x, list)).join('')}</ul></section>`;
+  }
+  function renderGroups() {
+    const list = ALL.filter(e => e.date <= lastCal());
+    $('#grups').innerHTML = `<section class="daygroup dir"><header><h2>${t().grpHead}</h2><p>${t().grpNote}</p></header>
+      <ul class="rows">${GROUPS.map(x => dirRow(x, list)).join('')}</ul></section>`;
+  }
+
   /* ── Map ── */
   let map, layer;
   function renderMap() {
@@ -448,14 +587,13 @@
     applyStatic();
     renderMast();
     renderControls();
-    const isMap = state.view === 'mapa', isSaved = state.view === 'guardados', isExpo = state.view === 'expos', isReco = state.view === 'perati';
-    $('.controls').hidden = isSaved || isExpo || isReco;
-    $('#programa').hidden = isMap || isExpo || isReco;
-    $('#mapa').hidden = !isMap;
-    $('#expos').hidden = !isExpo;
-    $('#perati').hidden = !isReco;
-    document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
-    if (isMap) renderMap(); else if (isExpo) renderExpos(); else if (isReco) renderReco(); else renderList();
+    const v = state.view;
+    const own = { mapa: renderMap, expos: renderExpos, perati: renderReco, calendari: renderCal, ciencia: renderScience, grups: renderGroups };
+    $('.controls').hidden = !['lista', 'mapa', 'calendari'].includes(v);
+    $('#programa').hidden = !!own[v];
+    ['mapa', 'expos', 'perati', 'calendari', 'ciencia', 'grups'].forEach(id => { $('#' + id).hidden = id !== v; });
+    document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === v));
+    (own[v] || renderList)();
     updateSavedCount();
     renderChecked();
     stickyOffset();
@@ -487,6 +625,11 @@
       render(); return;
     }
     if (el.dataset.day) { state.day = el.dataset.day; render(); return; }
+    if (el.dataset.cal) {
+      calDay = el.dataset.cal; calPicked = true; renderCal();
+      document.querySelector('.cal-detail')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
     if (el.dataset.group) { state.group = el.dataset.group; render(); return; }
     if (el.hasAttribute('data-reset')) { state.group = 'todos'; state.day = 'all'; render(); return; }
     if (el.dataset.save) {
@@ -515,7 +658,13 @@
   const FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json';
   const FEED_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed';
   const FEED_MAX_AGE = 72 * 3600e3, FEED_MAX_BYTES = 2600000;
-  const SOURCE_PLACE = { ateneu: 'ateneu', cccb: 'cccb', 'tertulia-atomica': 'cccb', 'can-carol': 'carol', 'cafes-ub': 'altair' };
+  // Where a source's events happen when the listing gives no venue or only a room.
+  const SOURCE_PLACE = { ateneu: 'ateneu', cccb: 'cccb', 'tertulia-atomica': 'cccb', 'can-carol': 'carol', 'cafes-ub': 'altair',
+    crm: 'crm', iccub: 'fisica-ub', filmoteca: 'filmoteca', zumzeig: 'zumzeig', 'mooby-balmes': 'balmes',
+    'villa-urania': 'urania', aster: 'aster', 'museu-ciencies': 'museu-ciencies', icrea: 'fcri', itnig: 'itnig' };
+  // Research and outreach centres: whatever the title says, these are science.
+  const SCIENCE_SOURCES = new Set(['crm', 'iccub', 'icrea', 'ifae-talks', 'ifae-workshops', 'mat-upc', 'aster', 'villa-urania',
+    'museu-ciencies', 'cafes-ub', 'scfis', 'upc', 'i2cat', 'tertulia-atomica']);
   const ROOM = /^(sala|auditori|aula|zona|biblioteca|jard[ií]|pati|espai)\b/i;
   let feedChecked = null, showingFeedCache = false;
   const norm = s => String(s ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -526,6 +675,8 @@
   const linkKey = s => { try { const u = new URL(s); return u.hostname + u.pathname.replace(/\/$/, ''); } catch { return ''; } };
   function taxonomy(sid, title) {
     const s = norm(sid + ' ' + title);
+    if (SCIENCE_SOURCES.has(sid)) return [/seminar|colloqu|col.loqui|workshop|congres|conference|meeting|symposi/.test(s) ? 'congreso' : 'charla', 'Ciencia'];
+    if (['filmoteca', 'zumzeig', 'mooby-balmes'].includes(sid)) return [/col.loqui|coloquio|presentacio|acompanyada|q a/.test(s) ? 'cineforo' : 'proyeccion', 'Cine y medios'];
     if (/tertuli|socratic|\bdebat|begudes/.test(s)) return ['dialogo', /\b(ia|ai|ml|llm)\b/.test(s) ? 'IA y datos' : 'Filosofía'];
     if (/\b(ai|ia|llm|python|software|tech|datos|dades|hackathon|tecnologic)\b/.test(s)) return ['charla', 'IA y datos'];
     if (/club de lectura|klub|lectura|llibre|libro|literatur|novel/.test(s)) return [/club|klub/.test(s) ? 'lectura' : 'charla', 'Literatura'];
@@ -536,21 +687,31 @@
   }
   function placeFor(sid, venue) {
     const v = norm(venue);
+    // A known venue named in the listing, keeping any room the listing adds.
     if (v) {
       for (const [key, p] of Object.entries(places)) {
         const n = norm(Array.isArray(p) ? p[0] : '');
-        if (n && (n === v || (v.length >= 6 && n.length >= 6 && (n.includes(v) || v.includes(n))))) return key;
+        if (!n || n.length < 4) continue;
+        if (n === v) return key;
+        const inside = v.startsWith(n + ' ') || (v.length >= 6 && n.length >= 6 && v.includes(n));
+        if (inside && Number.isFinite(p[3])) {
+          const k = key + '--' + v.replace(/ /g, '-').slice(0, 60);
+          if (!places[k]) places[k] = [venue, p[1], p[2], p[3], p[4]];
+          return k;
+        }
+        if (v.length >= 6 && n.length >= 6 && n.includes(v)) return key;
       }
     }
+    // No venue, a room name, or a source that only ever uses its own building.
     const home = SOURCE_PLACE[sid];
-    if (home && places[home] && (!venue || (sid === 'ateneu' && ROOM.test(venue)) || sid !== 'ateneu')) {
-      if (!venue || norm(places[home]?.[0]) === v) return home;
-      const key = home + '--' + v.replace(/ /g, '-').slice(0, 60);
-      if (!places[key]) { const h = places[home]; places[key] = [h[0] + ', ' + venue, h[1], h[2], h[3], h[4]]; }
-      return key;
+    if (home && places[home] && (!venue || ROOM.test(venue) || sid !== 'ateneu')) {
+      if (!venue) return home;
+      const h = places[home], k = home + '--' + v.replace(/ /g, '-').slice(0, 60);
+      if (!places[k]) places[k] = [ROOM.test(venue) ? h[0] + ', ' + venue : venue, h[1], h[2], h[3], h[4]];
+      return k;
     }
     const key = 'auto-' + (v.replace(/ /g, '-').slice(0, 60) || 'sense-lloc');
-    if (!places[key]) places[key] = [venue, '', ''];
+    if (!places[key]) places[key] = [/^https?:/.test(venue) ? '' : venue, '', ''];
     return key;
   }
   /* ── Editorial file: researched on the web twice a week by a scheduled agent ── */
@@ -689,10 +850,8 @@
     el.textContent = [fresh, showingFeedCache ? t().cacheNotice : ''].filter(Boolean).join(' ');
   }
 
-  /* Science, Groups and Walks pages exist only on the Sites deployment that ships data-v7.js. */
-  if (!window.INTELECT) document.querySelector('.more')?.remove();
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-  if (/^#(mapa|guardados|expos|programa)$/.test(location.hash)) state.view = location.hash === '#programa' ? 'lista' : location.hash.slice(1);
+  if (/^#(mapa|guardados|expos|programa|calendari|ciencia|grups)$/.test(location.hash)) state.view = location.hash === '#programa' ? 'lista' : location.hash.slice(1);
   function showEditions() {
     D.events = baseEvents.slice();
     places = { ...basePlaces };

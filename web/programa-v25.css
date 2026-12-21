@@ -31,9 +31,6 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 .views button:hover{background:var(--paper-2)}
 .views button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .count{display:inline-block;min-width:20px;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center}
-.more{display:flex;gap:18px}
-.more a{font-size:15px;color:var(--ink-2);text-decoration:none}
-.more a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .lang{display:flex;border:1px solid var(--ink);border-radius:999px;padding:2px}
 .lang button{border:0;background:none;padding:4px 10px;font-size:13px;font-weight:700;border-radius:999px}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
@@ -137,7 +134,11 @@ h1 .red{color:var(--red)}
 .btn:not(.primary):hover{background:var(--paper-2)}
 
 /* Responsive */
-@media (max-width:1000px){.more{display:none}}
+@media (max-width:1180px){
+  .views{overflow-x:auto;scrollbar-width:none;min-width:0}
+  .views::-webkit-scrollbar{display:none}
+  .views button{white-space:nowrap;padding:7px 10px}
+}
 @media (max-width:900px){
   .daygroup{grid-template-columns:1fr;padding-top:18px}
   .daygroup>header{position:static;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding-bottom:8px}
@@ -198,3 +199,46 @@ h1 .red{color:var(--red)}
 .reco-top .reco-why li:first-child{border-color:var(--red);color:var(--red-ink)}
 .reco-all{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .reco-sum{margin:6px 0 4px;font-size:15px;line-height:1.4;color:var(--ink);max-width:46em}
+
+/* Grouped sessions of one programme */
+.more-times{margin:4px 0 0;font-size:13px;color:var(--ink-3)}
+
+/* Calendar: three months */
+.cal-months{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px clamp(20px,3vw,44px);padding:26px 0 8px;border-bottom:1px solid var(--ink)}
+.cal-month h2{margin:0 0 12px;font:850 clamp(30px,2.9vw,48px)/.9 var(--font);font-stretch:62%;text-transform:uppercase;white-space:nowrap}
+.cal-month h2 span{color:var(--red)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.cal-grid>span{font-size:12px;font-weight:600;color:var(--ink-3);padding:0 0 4px 4px}
+.cal-day{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;aspect-ratio:1/1;min-height:40px;padding:5px 6px;border:1px solid var(--hair);border-radius:6px;background:none;text-align:left}
+.cal-day b{font:800 clamp(15px,1.3vw,19px)/1 var(--font);font-stretch:75%;font-variant-numeric:tabular-nums}
+.cal-day .cal-n{font-size:11px;font-weight:700;color:var(--ink-2)}
+.cal-day.has{border-color:var(--ink);background:var(--paper-2)}
+.cal-day.today b{color:var(--red-ink)}
+.cal-day:disabled{opacity:.3;cursor:default}
+.cal-day:hover:not(:disabled){border-color:var(--red)}
+.cal-day[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.cal-day[aria-pressed=true] .cal-n{color:var(--paper)}
+.cal-pick{position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.cal-expo{position:absolute;bottom:6px;right:6px;width:10px;height:3px;background:var(--red)}
+.cal-note{margin:12px 0 0}
+.cal-detail{scroll-margin-top:var(--stick,190px)}
+.cal-none{margin:4px 0 18px;font-size:16px;color:var(--ink-2)}
+
+/* Science and Groups directories */
+.section-kicker{margin:22px 0 0;font-size:15px;font-weight:700;color:var(--red-ink)}
+.dir{margin-top:8px}
+.dir-row{cursor:default}
+.dir-row[data-id]{cursor:pointer}
+.dir-row time{font-size:clamp(20px,2vw,28px)}
+.dir-row a.title{color:var(--ink);text-decoration:none}
+.dir-row a.title:hover{color:var(--red-ink);text-decoration:underline}
+.dir-next{margin:8px 0 0;font-size:14px;line-height:1.35}
+.dir-next b{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--red-ink)}
+.dir-next button{border:0;background:none;padding:0;font:inherit;font-weight:600;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.dir-next.none{color:var(--ink-3)}
+@media (max-width:640px){
+  .cal-months{grid-template-columns:1fr;gap:24px}
+  .cal-day{min-height:0;padding:4px}
+  .cal-day .cal-n{font-size:10px}
+  .dir-row time{font-size:18px}
+}
