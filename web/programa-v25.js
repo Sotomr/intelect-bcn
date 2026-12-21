@@ -370,12 +370,13 @@
     const e = recoEvent(p), on = e && saved.has(e.id);
     const title = e ? `<button type="button" class="title" data-open="${esc(e.id)}">${esc(clean(p.title))}</button>`
       : `<a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(clean(p.title))}</a>`;
-    const when = t().when(t().daysLong[wdIndex(p.date)], dayNum(p.date), month(p.date), '', '');
+    const when = p.date === TODAY ? (p.time ? `${t().today} · ${p.time}` : t().today)
+      : t().when(t().daysLong[wdIndex(p.date)], dayNum(p.date), month(p.date), p.time || '', '');
     const why = p.reasons.map(r => `<li>${esc(r[lang] || r.ca)}</li>`).join('');
     return `<li class="row reco${big ? ' reco-top' : ''}"${e ? ` data-id="${esc(e.id)}"` : ''}>
-      <time datetime="${p.date}T${p.time || '00:00'}">${p.time || `<small>${t().tbc}</small>`}</time>
+      <time class="reco-day" datetime="${p.date}T${p.time || '00:00'}">${dayNum(p.date)}<small>${t().days[wdIndex(p.date)]} ${month(p.date).slice(0, 3)}</small></time>
       <div class="body">
-        <p class="reco-when">${esc(p.date === TODAY ? t().today : when)}</p>
+        <p class="reco-when">${esc(when)}</p>
         ${title}
         ${p.venue ? `<p class="where">${esc(clean(p.venue))}</p>` : ''}
         ${p.summary ? `<p class="reco-sum">${esc(p.summary)}</p>` : ''}

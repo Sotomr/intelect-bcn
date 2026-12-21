@@ -242,3 +242,4 @@ h1 .red{color:var(--red)}
   .cal-day .cal-n{font-size:10px}
   .dir-row time{font-size:18px}
 }
+.row time.reco-day small{text-transform:uppercase;letter-spacing:.04em;font-weight:700}
