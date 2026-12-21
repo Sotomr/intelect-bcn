@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T20:22:55.902984+00:00",
+ "generated_at": "2026-12-21T23:16:13.055453+00:00",
  "sources": {
   "scfis-news": "ok",
   "tech-barcelona": "ok",
-  "ai-safety-bcn-substack": "ok"
+  "ai-safety-bcn-substack": "failed"
  },
  "leads": [
   {
@@ -86,16 +86,6 @@
    "url": "https://www.techbarcelona.com/event/winter-beforework-at-tech-barcelona/",
    "published": "2026-12-07T08:40:15+00:00",
    "text": "La entrada Winter Beforework at Tech Barcelona se publicó primero en Tech Barcelona ."
-  },
-  {
-   "id": "4ae20a2e8af87f856e09",
-   "kind": "rss",
-   "source_id": "scfis-news",
-   "organizer": "Societat Catalana de Física",
-   "title": "Conveni marc de col·laboració amb la RSEF",
-   "url": "https://scfis.iec.cat/conveni-marc-de-collaboracio-amb-la-rsef/",
-   "published": "2026-11-30T20:58:08+00:00",
-   "text": "La Societat Catalana de Física (SCFísica) i la Real Sociedad Española de Física (RSEF) hem acordat un conveni marc de col·laboració, signat pels respectius presidents, amb el que volem establir enllaços entre les dues entitats i fomentar l’intercanvi de coneixement entre els seus membres. Aquest acord estableix un marc de referència per al desenvolupament d’actuacions coordinades, dins dels nostres àmbits de competències: l’intercanvi d’informació d’interès mutu, l’elaboració de recomanacions sobre la pràctica professional, el foment de la formació i la millora de la competència, com també l’organització conjunta de seminaris, cursos, conferències i sessions en congressos i reunions científiques d’interès comú. Nota de premsa de la SCFìs – RSEF"
   }
  ]
 }
