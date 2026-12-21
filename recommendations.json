@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T20:17:24.376170+00:00",
+ "generated_at": "2026-12-21T20:22:55.827467+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-21",
@@ -12,7 +12,7 @@
    "organizer": "Centre de Recerca Matemàtica",
    "date": "2026-12-22",
    "time": "12:00",
-   "venue": "",
+   "venue": "Centre de Recerca Matemàtica, Bellaterra",
    "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
    "summary": "",
    "score": 11.0,
@@ -56,6 +56,29 @@
    "sessions": 1,
    "highlight": true,
    "id": "b884311bdbdbe4834a07"
+  },
+  {
+   "title": "What Gaia DR4 tell us about black holes and star clusters",
+   "organizer": "ICCUB",
+   "date": "2027-01-11",
+   "time": "12:00",
+   "venue": "Facultat de Física UB, Pere Pascual 540 Room, 5th floor",
+   "url": "https://icc.ub.edu/event/what-gaia-dr4-tell-us-about-black-holes-and-star-clusters",
+   "summary": "",
+   "score": 8.0,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "8d2be275cd3219b0a7f9"
   },
   {
    "title": "Koibumi: Presentació i col·loqui a càrrec de Ramon Faura (ELISAVA)",
@@ -112,6 +135,33 @@
    "id": "bb252efc09752420d583"
   },
   {
+   "title": "Building Discovery Engines for Multi-Messenger Astrophysics",
+   "organizer": "ICCUB",
+   "date": "2027-01-14",
+   "time": "12:00",
+   "venue": "Facultat de Física UB, Aula Magna Enric Casassas",
+   "url": "https://icc.ub.edu/event/building-discovery-engines-multi-messenger-astrophysics",
+   "summary": "",
+   "score": 9.5,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Astronomia",
+     "en": "Astronomy"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "e4c65b31627c6728fd3b"
+  },
+  {
    "title": "Chocolat: Presentació i col·loqui a càrrec de Claire Denis",
    "organizer": "Filmoteca de Catalunya",
    "date": "2027-01-14",
@@ -166,29 +216,6 @@
    "id": "70320dd880f13197690d"
   },
   {
-   "title": "America first! Aïllacionistes versus internacionalistes",
-   "organizer": "Ateneu Barcelonès",
-   "date": "2027-01-14",
-   "time": "18:30",
-   "venue": "Sala Jacint Verdaguer",
-   "url": "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/",
-   "summary": "",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "Geopolítica",
-     "en": "Geopolitics"
-    },
-    {
-     "ca": "Debat",
-     "en": "Debate"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "54d8ee519253f2a43674"
-  },
-  {
    "title": "AI Leaders in Tech // Barcelona",
    "organizer": "Devworld Conference (AI Leaders in Tech)",
    "date": "2027-01-18",
@@ -216,34 +243,11 @@
    "id": "75bf92ccb25d7d06cf40"
   },
   {
-   "title": "Desconfiança, semblança i engany visual en temps d’IA",
-   "organizer": "Biblioteques de Barcelona · Què és real?",
-   "date": "2027-01-18",
-   "time": "18:30",
-   "venue": "Biblioteca Joan Maragall",
-   "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
-   "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "IA",
-     "en": "AI"
-    },
-    {
-     "ca": "Filosofia i idees",
-     "en": "Philosophy and ideas"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "d904bcd2e03334b48e59"
-  },
-  {
    "title": "Introduction to Double Affine Hecke Algebras and applications: Session 1",
    "organizer": "Centre de Recerca Matemàtica",
    "date": "2027-01-25",
    "time": "16:00",
-   "venue": "",
+   "venue": "Centre de Recerca Matemàtica, Bellaterra",
    "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
    "summary": "",
    "score": 10.0,
