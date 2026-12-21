@@ -1,217 +1,327 @@
 {
- "schema_version": 1,
- "timezone": "Europe/Madrid",
- "generated_at": "2026-12-19T18:40:09.136Z",
- "events": [
-  {
-   "id": "vilaurania-radioastronomia-20270113",
-   "date": "2027-01-13",
-   "time": "18:00",
-   "end_time": "19:30",
-   "title": "Radioastronomia, ¿qué onda?",
-   "organizer": "Centre Cívic Vil·la Urània",
-   "kind": "charla",
-   "topic": "Ciencia",
-   "venue": {
-    "name": "Centre Cívic Vil·la Urània",
-    "address": "Carrer de Saragossa, 29",
-    "area": "El Putxet i el Farró",
-    "lat": 41.40144911965885,
-    "lng": 2.149816841793133
-   },
-   "price": "Gratuït · inscripció prèvia",
-   "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
-   "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
-   "language": ""
-  },
-  {
-   "id": "guinardo-telescopi-20270121",
-   "date": "2027-01-21",
-   "time": "19:00",
-   "end_time": "",
-   "title": "Observació amb telescopi per a adults",
-   "organizer": "Centre Cívic Guinardó",
-   "kind": "taller",
-   "topic": "Ciencia",
-   "venue": {
-    "name": "Centre Cívic Guinardó",
-    "address": "Carrer de Brussel·les, 34–40",
-    "area": "Guinardó",
-    "lat": null,
-    "lng": null
-   },
-   "price": "Gratuït · inscripció prèvia",
-   "summary": "Observació guiada amb Jaume Mas; les inscripcions s’obren quinze dies abans i les places són limitades.",
-   "url": "https://guia.barcelona.cat/ca/detall/sessio-dobservacio-amb-telescopi-per-a-adults_99400791783.html",
-   "language": ""
-  },
-  {
-   "id": "icrea-xai-20270126",
-   "date": "2027-01-26",
-   "time": "18:00",
-   "end_time": "",
-   "title": "XAI in the physical sciences and the quest for rigor",
-   "organizer": "ICREA",
-   "kind": "charla",
-   "topic": "IA y datos",
-   "venue": {
-    "name": "FCRI",
-    "address": "Passeig de Lluís Companys, 23",
-    "area": "Ciutat Vella",
-    "lat": null,
-    "lng": null
-   },
-   "price": "",
-   "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
-   "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
-   "language": ""
-  },
-  {
-   "id": "poblenou-quantica-20270126",
-   "date": "2027-01-26",
-   "time": "18:30",
-   "end_time": "",
-   "title": "Què és real? Aproximacions a la realitat segons la física quàntica",
-   "organizer": "Biblioteques de Barcelona",
-   "kind": "charla",
-   "topic": "Ciencia",
-   "venue": {
-    "name": "Biblioteca El Poblenou – Manuel Arranz",
-    "address": "Carrer del Joncar, 35",
-    "area": "Poblenou",
-    "lat": null,
-    "lng": null
-   },
-   "price": "Gratuït · aforament limitat",
-   "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
-   "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
-   "language": ""
-  },
-  {
-   "id": "guinardo-jazz-fisica-2027-01-29",
-   "title": "Com sona l’univers? Un diàleg entre jazz i física",
-   "organizer": "Centre Cívic Guinardó · IFAE",
-   "date": "2027-01-29",
-   "time": "19:00",
-   "end_time": "",
-   "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
-   "kind": "charla",
-   "topic": "Física, mates y universo",
-   "language": "",
-   "price": "Gratuït; inscripció a partir del 14 de gener. Places no confirmades.",
-   "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
-   "venue": {
-    "name": "Centre Cívic Guinardó",
-    "address": "Ronda del Guinardó, 113–133",
-    "area": "El Guinardó",
-    "lat": 41.41607687588995,
-    "lng": 2.1733610333293782
-   }
-  },
-  {
-   "id": "biblioteques-99400792964-2027-01-14",
-   "title": "La construcció de la realitat: comunicació, subjectivitat i poder",
-   "organizer": "Biblioteques de Barcelona · Què és real?",
-   "date": "2027-01-14",
-   "time": "18:30",
-   "end_time": "",
-   "url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
-   "kind": "charla",
-   "topic": "Filosofía",
-   "language": "",
-   "price": "Entrada gratuïta; aforament limitat.",
-   "summary": "Francis García Collado explora com el llenguatge i les relacions de poder condicionen allò que donem per real.",
-   "venue": {
-    "name": "Biblioteca Vapor Vell",
-    "address": "Passatge del Vapor Vell, 1",
-    "area": "Sants",
-    "lat": null,
-    "lng": null
-   }
-  },
-  {
-   "id": "biblioteques-99400792967-2027-01-18",
-   "title": "Desconfiança, semblança i engany visual en temps d’IA",
-   "organizer": "Biblioteques de Barcelona · Què és real?",
-   "date": "2027-01-18",
-   "time": "18:30",
-   "end_time": "",
-   "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
-   "kind": "charla",
-   "topic": "Filosofía",
-   "language": "",
-   "price": "Entrada gratuïta; aforament limitat.",
-   "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
-   "venue": {
-    "name": "Biblioteca Joan Maragall",
-    "address": "Carrer de Sant Gervasi de Cassoles, 85",
-    "area": "Sant Gervasi",
-    "lat": null,
-    "lng": null
-   }
-  },
-  {
-   "id": "biblioteques-99400792971-2027-01-19",
-   "title": "Hiperrealitat i veritat de la societat espectacular descrita per Debord",
-   "organizer": "Biblioteques de Barcelona · Què és real?",
-   "date": "2027-01-19",
-   "time": "18:30",
-   "end_time": "",
-   "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibmercerodoreda/activitats/xxi-cicle-de-filosofia-que-es-real-hiperrealitat-i-veritat-de-la-societat-espectacular-descrita-per-debord-99400792971",
-   "kind": "charla",
-   "topic": "Filosofía",
-   "language": "",
-   "price": "Entrada gratuïta; aforament limitat.",
-   "summary": "Oriol Diez revisita la societat de l’espectacle a través del llibre i el cinema de Guy Debord.",
-   "venue": {
-    "name": "Biblioteca Mercè Rodoreda",
-    "address": "Carrer de les Camèlies, 76–80",
-    "area": "Horta-Guinardó",
-    "lat": null,
-    "lng": null
-   }
-  },
-  {
-   "id": "la-barraca-72391-2027-01-21",
-   "title": "Historias del buen valle · projecció i col·loqui amb José Luis Guerín",
-   "organizer": "Centre Cívic La Sagrera – La Barraca · Pantalla BDC",
-   "date": "2027-01-21",
-   "time": "18:00",
-   "end_time": "",
-   "url": "https://ajuntament.barcelona.cat/ccivics/lasagrera/p/72391/pellicula-historias-del-buen-valle-jose-luis-guerin-colloqui",
-   "kind": "cineforo",
-   "topic": "Cine y cultura",
-   "language": "Versió original subtitulada en castellà",
-   "price": "Gratuït amb inscripció nominal a partir del 6 de gener.",
-   "summary": "Projecció presencial del documental sobre la memòria i els canvis del barri de Vallbona. El director s’afegeix al col·loqui en línia després de la pel·lícula.",
-   "venue": {
-    "name": "Centre Cívic La Sagrera – La Barraca",
-    "address": "Carrer de Martí Molins, 29",
-    "area": "La Sagrera",
-    "lat": null,
-    "lng": null
-   }
-  },
-  {
-   "id": "guinardo-99400772310-2027-01-26",
-   "title": "No miris amunt: la incertesa d’un impacte d’asteroide",
-   "organizer": "Centre Cívic Guinardó",
-   "date": "2027-01-26",
-   "time": "19:15",
-   "end_time": "",
-   "url": "https://guia.barcelona.cat/ca/detall/xerrada-no-miris-amunt-la-incertesa-d-un-impacte-d-asteroide_99400772310.html",
-   "kind": "charla",
-   "topic": "Física, mates y universo",
-   "language": "",
-   "price": "Gratuït amb inscripció; s’obre l’11 de gener (hora no anunciada).",
-   "summary": "Pau Grèbol (ICE-CSIC, IEEC) explica què ens revelen els meteorits sobre el Sistema Solar i com DART i Hera ajuden a estudiar la defensa planetària.",
-   "venue": {
-    "name": "Centre Cívic Guinardó",
-    "address": "Ronda del Guinardó, 113–133",
-    "area": "El Guinardó",
-    "lat": null,
-    "lng": null
-   }
-  }
- ]
+  "schema_version": 1,
+  "timezone": "Europe/Madrid",
+  "generated_at": "2026-12-21T07:53:25.556Z",
+  "events": [
+    {
+      "id": "ateneu-2026-12-23-nietzsche",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "end_time": "13:30",
+      "title": "La genealogia de la moral de F. Nietzsche",
+      "organizer": "Ateneu Barcelonès, Bernat Castany",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Ateneu Barcelonès",
+        "address": "Carrer de la Canuda, 6",
+        "area": "Gòtic",
+        "lat": 41.3845,
+        "lng": 2.1725
+      },
+      "price": "Gratuït amb inscripció",
+      "summary": "Seminari d’assaig contemporani amb Bernat Castany, a la Sala Montserrat Roig. Cal inscripció prèvia segons la fitxa oficial.",
+      "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
+      "language": "",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "macaya-2027-01-11-utopies",
+      "date": "2027-01-11",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "I demà, què? Utopies del passat per imaginar futurs possibles",
+      "organizer": "Palau Macaya, Peter Neumann i Josep Ramoneda",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Palau Macaya",
+        "address": "Passeig de Sant Joan, 108",
+        "area": "Dreta de l’Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb reserva",
+      "summary": "El filòsof Peter Neumann conversa amb Josep Ramoneda sobre si les utopies del passat ens poden ajudar a imaginar futurs possibles. El centre encara no ha obert les reserves.",
+      "url": "https://palaumacaya.fundacionlacaixa.org/ca/p/i-dema-que-",
+      "language": "",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "vilaurania-radioastronomia-20270113",
+      "date": "2027-01-13",
+      "time": "18:00",
+      "end_time": "19:30",
+      "title": "Radioastronomia, ¿qué onda?",
+      "organizer": "Centre Cívic Vil·la Urània",
+      "kind": "charla",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Centre Cívic Vil·la Urània",
+        "address": "Carrer de Saragossa, 29",
+        "area": "El Putxet i el Farró",
+        "lat": 41.40144911965885,
+        "lng": 2.149816841793133
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
+      "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
+      "language": ""
+    },
+    {
+      "id": "biblioteques-99400792964-2027-01-14",
+      "title": "La construcció de la realitat: comunicació, subjectivitat i poder",
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "language": "",
+      "price": "Entrada gratuïta; aforament limitat.",
+      "summary": "Francis García Collado explora com el llenguatge i les relacions de poder condicionen allò que donem per real.",
+      "venue": {
+        "name": "Biblioteca Vapor Vell",
+        "address": "Passatge del Vapor Vell, 1",
+        "area": "Sants",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "lleialtat-2027-01-14-epidemiologia",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Un model matemàtic per la epidemiologia",
+      "organizer": "La Lleialtat Santsenca, Ciència entre amigues",
+      "kind": "charla",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "La Lleialtat Santsenca",
+        "address": "Carrer d’Olzinelles, 31",
+        "area": "Sants",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb accés lliure",
+      "summary": "Una xerrada sobre com es poden modelitzar els fenòmens epidemiològics. El cicle deixa espai per fer preguntes i conversar.",
+      "url": "https://lleialtat.cat/entrades/",
+      "language": "",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "biblioteques-99400792967-2027-01-18",
+      "title": "Desconfiança, semblança i engany visual en temps d’IA",
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "date": "2027-01-18",
+      "time": "18:30",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "language": "",
+      "price": "Entrada gratuïta; aforament limitat.",
+      "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
+      "venue": {
+        "name": "Biblioteca Joan Maragall",
+        "address": "Carrer de Sant Gervasi de Cassoles, 85",
+        "area": "Sant Gervasi",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "biblioteques-99400792971-2027-01-19",
+      "title": "Hiperrealitat i veritat de la societat espectacular descrita per Debord",
+      "organizer": "Biblioteques de Barcelona · Què és real?",
+      "date": "2027-01-19",
+      "time": "18:30",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibmercerodoreda/activitats/xxi-cicle-de-filosofia-que-es-real-hiperrealitat-i-veritat-de-la-societat-espectacular-descrita-per-debord-99400792971",
+      "kind": "charla",
+      "topic": "Filosofía",
+      "language": "",
+      "price": "Entrada gratuïta; aforament limitat.",
+      "summary": "Oriol Diez revisita la societat de l’espectacle a través del llibre i el cinema de Guy Debord.",
+      "venue": {
+        "name": "Biblioteca Mercè Rodoreda",
+        "address": "Carrer de les Camèlies, 76–80",
+        "area": "Horta-Guinardó",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "lleialtat-2027-01-19-capitalisme",
+      "date": "2027-01-19",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Idees bàsiques per entendre el capitalisme",
+      "organizer": "La Lleialtat Santsenca, Seminari d’Economia Crítica Taifa",
+      "kind": "charla",
+      "topic": "Economía",
+      "venue": {
+        "name": "La Lleialtat Santsenca",
+        "address": "Carrer d’Olzinelles, 31",
+        "area": "Sants",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb accés lliure",
+      "summary": "El Seminari d’Economia Crítica Taifa presenta els fonaments del capitalisme i els connecta amb fenòmens econòmics quotidians.",
+      "url": "https://lleialtat.cat/pensament2026/",
+      "language": "",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "la-barraca-72391-2027-01-21",
+      "title": "Historias del buen valle · projecció i col·loqui amb José Luis Guerín",
+      "organizer": "Centre Cívic La Sagrera – La Barraca · Pantalla BDC",
+      "date": "2027-01-21",
+      "time": "18:00",
+      "end_time": "",
+      "url": "https://ajuntament.barcelona.cat/ccivics/lasagrera/p/72391/pellicula-historias-del-buen-valle-jose-luis-guerin-colloqui",
+      "kind": "cineforo",
+      "topic": "Cine y cultura",
+      "language": "Versió original subtitulada en castellà",
+      "price": "Gratuït amb inscripció nominal a partir del 6 de gener.",
+      "summary": "Projecció presencial del documental sobre la memòria i els canvis del barri de Vallbona. El director s’afegeix al col·loqui en línia després de la pel·lícula.",
+      "venue": {
+        "name": "Centre Cívic La Sagrera – La Barraca",
+        "address": "Carrer de Martí Molins, 29",
+        "area": "La Sagrera",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "guinardo-telescopi-20270121",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Observació amb telescopi per a adults",
+      "organizer": "Centre Cívic Guinardó",
+      "kind": "taller",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Centre Cívic Guinardó",
+        "address": "Carrer de Brussel·les, 34–40",
+        "area": "Guinardó",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · inscripció prèvia",
+      "summary": "Observació guiada amb Jaume Mas; les inscripcions s’obren quinze dies abans i les places són limitades.",
+      "url": "https://guia.barcelona.cat/ca/detall/sessio-dobservacio-amb-telescopi-per-a-adults_99400791783.html",
+      "language": ""
+    },
+    {
+      "id": "icrea-xai-20270126",
+      "date": "2027-01-26",
+      "time": "18:00",
+      "end_time": "",
+      "title": "XAI in the physical sciences and the quest for rigor",
+      "organizer": "ICREA",
+      "kind": "charla",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "FCRI",
+        "address": "Passeig de Lluís Companys, 23",
+        "area": "Ciutat Vella",
+        "lat": null,
+        "lng": null
+      },
+      "price": "",
+      "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
+      "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
+      "language": ""
+    },
+    {
+      "id": "poblenou-quantica-20270126",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Què és real? Aproximacions a la realitat segons la física quàntica",
+      "organizer": "Biblioteques de Barcelona",
+      "kind": "charla",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Biblioteca El Poblenou – Manuel Arranz",
+        "address": "Carrer del Joncar, 35",
+        "area": "Poblenou",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · aforament limitat",
+      "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
+      "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
+      "language": ""
+    },
+    {
+      "id": "properess-2027-01-26-transicio-ecosocial",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "Sentit i viabilitat de la transició ecosocial",
+      "organizer": "ProperESS i XES Sant Andreu, Jordi Garcia Jané",
+      "kind": "dialogo",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Canòdrom",
+        "address": "Carrer de Concepció Arenal, 165",
+        "area": "Sant Andreu",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció",
+      "summary": "Jordi Garcia Jané introdueix el debat sobre la viabilitat de la transició ecosocial, a la Sala Margarita Salas. Es pot reservar només aquesta sessió. Lectura prèvia: capítols 2 i 3.",
+      "url": "https://properess.cat/noticies/organitzem-el-primer-seminari-de-la-comunalitat/",
+      "language": "",
+      "verified_on": "2026-12-21"
+    },
+    {
+      "id": "guinardo-99400772310-2027-01-26",
+      "title": "No miris amunt: la incertesa d’un impacte d’asteroide",
+      "organizer": "Centre Cívic Guinardó",
+      "date": "2027-01-26",
+      "time": "19:15",
+      "end_time": "",
+      "url": "https://guia.barcelona.cat/ca/detall/xerrada-no-miris-amunt-la-incertesa-d-un-impacte-d-asteroide_99400772310.html",
+      "kind": "charla",
+      "topic": "Física, mates y universo",
+      "language": "",
+      "price": "Gratuït amb inscripció; s’obre l’11 de gener (hora no anunciada).",
+      "summary": "Pau Grèbol (ICE-CSIC, IEEC) explica què ens revelen els meteorits sobre el Sistema Solar i com DART i Hera ajuden a estudiar la defensa planetària.",
+      "venue": {
+        "name": "Centre Cívic Guinardó",
+        "address": "Ronda del Guinardó, 113–133",
+        "area": "El Guinardó",
+        "lat": null,
+        "lng": null
+      }
+    },
+    {
+      "id": "guinardo-jazz-fisica-2027-01-29",
+      "title": "Com sona l’univers? Un diàleg entre jazz i física",
+      "organizer": "Centre Cívic Guinardó · IFAE",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "end_time": "",
+      "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
+      "kind": "charla",
+      "topic": "Física, mates y universo",
+      "language": "",
+      "price": "Gratuït; inscripció a partir del 14 de gener. Places no confirmades.",
+      "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
+      "venue": {
+        "name": "Centre Cívic Guinardó",
+        "address": "Ronda del Guinardó, 113–133",
+        "area": "El Guinardó",
+        "lat": 41.41607687588995,
+        "lng": 2.1733610333293782
+      }
+    }
+  ]
 }
