@@ -1,0 +1,101 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-21T09:20:37.431609+00:00",
+ "sources": {
+  "scfis-news": "ok",
+  "tech-barcelona": "ok",
+  "ai-safety-bcn-substack": "failed"
+ },
+ "leads": [
+  {
+   "id": "13bb64e6c6eab7367db5",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "ChallengeDCA",
+   "url": "https://www.techbarcelona.com/event/challengedca/",
+   "published": "2026-12-17T10:04:03+00:00",
+   "text": "La entrada ChallengeDCA se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "505e921de4d993d0e08f",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "UBACH MUNNÉ PODCAST x WATCHITY",
+   "url": "https://www.techbarcelona.com/event/ubach-munne-podcast-x-watchity/",
+   "published": "2026-12-16T11:53:53+00:00",
+   "text": "La entrada UBACH MUNNÉ PODCAST x WATCHITY se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "7bb92323d24ad2a9a019",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "Finnovation Night Party @ ICE Barcelona 2027",
+   "url": "https://www.techbarcelona.com/event/finnovation-night-party-ice-barcelona-2027/",
+   "published": "2026-12-15T08:39:21+00:00",
+   "text": "La entrada Finnovation Night Party @ ICE Barcelona 2027 se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "5f2c2ead31de726b4db2",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "Food and Water tech DemoDay – Kuwait Innovators meet Spain",
+   "url": "https://www.techbarcelona.com/event/food-and-water-tech-demoday-kuwait-innovators-meet-spain/",
+   "published": "2026-12-10T08:36:29+00:00",
+   "text": "La entrada Food and Water tech DemoDay – Kuwait Innovators meet Spain se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "1259a1071383c96924f6",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "UBACH MUNNÉ PODCAST",
+   "url": "https://www.techbarcelona.com/event/ubach-munne-podcast/",
+   "published": "2026-12-10T08:20:26+00:00",
+   "text": "La entrada UBACH MUNNÉ PODCAST se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "1253a49d3b829b169faa",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "Product Owner en el mundo real",
+   "url": "https://www.techbarcelona.com/event/product-owner-en-el-mundo-real/",
+   "published": "2026-12-07T14:51:38+00:00",
+   "text": "La entrada Product Owner en el mundo real se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "88d55b06d7795f0ec19d",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "Abierta la convocatoria de la 20.ª edición de los Premios EmprènXXI",
+   "url": "https://www.techbarcelona.com/event/abierta-la-convocatoria-de-la-20-a-edicion-de-los-premios-emprenxxi/",
+   "published": "2026-12-07T12:07:53+00:00",
+   "text": "La entrada Abierta la convocatoria de la 20.ª edición de los Premios EmprènXXI se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "944e3754736a4927fc8e",
+   "kind": "rss",
+   "source_id": "tech-barcelona",
+   "organizer": "Tech Barcelona (Pier01)",
+   "title": "Winter Beforework at Tech Barcelona",
+   "url": "https://www.techbarcelona.com/event/winter-beforework-at-tech-barcelona/",
+   "published": "2026-12-07T08:40:15+00:00",
+   "text": "La entrada Winter Beforework at Tech Barcelona se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "4ae20a2e8af87f856e09",
+   "kind": "rss",
+   "source_id": "scfis-news",
+   "organizer": "Societat Catalana de Física",
+   "title": "Conveni marc de col·laboració amb la RSEF",
+   "url": "https://scfis.iec.cat/conveni-marc-de-collaboracio-amb-la-rsef/",
+   "published": "2026-11-30T20:58:08+00:00",
+   "text": "La Societat Catalana de Física (SCFísica) i la Real Sociedad Española de Física (RSEF) hem acordat un conveni marc de col·laboració, signat pels respectius presidents, amb el que volem establir enllaços entre les dues entitats i fomentar l’intercanvi de coneixement entre els seus membres. Aquest acord estableix un marc de referència per al desenvolupament d’actuacions coordinades, dins dels nostres àmbits de competències: l’intercanvi d’informació d’interès mutu, l’elaboració de recomanacions sobre la pràctica professional, el foment de la formació i la millora de la competència, com també l’organització conjunta de seminaris, cursos, conferències i sessions en congressos i reunions científiques d’interès comú. Nota de premsa de la SCFìs – RSEF"
+  }
+ ]
+}

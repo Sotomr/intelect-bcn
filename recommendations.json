@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-21T09:20:37.324867+00:00",
+ "timezone": "Europe/Madrid",
+ "window": {
+  "start": "2026-12-21",
+  "end": "2027-02-04"
+ },
+ "picks": [
+  {
+   "title": "Mathematics in the age of AI: Part II, generative modeling (1/2)",
+   "organizer": "Centre de Recerca Matemàtica",
+   "date": "2026-12-21",
+   "time": "12:00",
+   "venue": "",
+   "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
+   "summary": "",
+   "score": 11.0,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Matemàtiques",
+     "en": "Maths"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 2,
+   "highlight": true,
+   "id": "66ee82617f7df47f47bc"
+  },
+  {
+   "title": "Delineating the OPE",
+   "organizer": "IFAE · Seminaris i col·loquis",
+   "date": "2026-12-21",
+   "time": "12:00",
+   "venue": "C7b/058 - Seminar (IFAE Main Building C7b)",
+   "url": "https://indico.ifae.es/event/2784/",
+   "summary": "",
+   "score": 6.5,
+   "reasons": [
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": true,
+   "id": "23451a3f6c6cb67ed39c"
+  },
+  {
+   "title": "La genealogia de la moral de F. Nietzsche",
+   "organizer": "Ateneu Barcelonès, Bernat Castany",
+   "date": "2026-12-23",
+   "time": "11:00",
+   "venue": "Ateneu Barcelonès",
+   "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
+   "summary": "Seminari d’assaig contemporani amb Bernat Castany, a la Sala Montserrat Roig. Cal inscripció prèvia segons la fitxa oficial.",
+   "score": 7.5,
+   "reasons": [
+    {
+     "ca": "Filosofia i idees",
+     "en": "Philosophy and ideas"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    }
+   ],
+   "sessions": 1,
+   "highlight": true,
+   "id": "b884311bdbdbe4834a07"
+  },
+  {
+   "title": "Koibumi: Presentació i col·loqui a càrrec de Ramon Faura (ELISAVA)",
+   "organizer": "Filmoteca de Catalunya",
+   "date": "2027-01-13",
+   "time": "17:00",
+   "venue": "Filmoteca de Catalunya",
+   "url": "https://www.filmoteca.cat/web/ca/film/koibumi",
+   "summary": "",
+   "score": 6.0,
+   "reasons": [
+    {
+     "ca": "Cinema d'autor",
+     "en": "Auteur cinema"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    },
+    {
+     "ca": "Els teus cinemes",
+     "en": "Your cinemas"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "947dbef41badeff94b73"
+  },
+  {
+   "title": "Le cri des gardes: Presentació i col·loqui a càrrec de Claire Denis",
+   "organizer": "Filmoteca de Catalunya",
+   "date": "2027-01-13",
+   "time": "20:00",
+   "venue": "Filmoteca de Catalunya",
+   "url": "https://www.filmoteca.cat/web/ca/film/le-cri-des-gardes",
+   "summary": "",
+   "score": 6.0,
+   "reasons": [
+    {
+     "ca": "Cinema d'autor",
+     "en": "Auteur cinema"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    },
+    {
+     "ca": "Els teus cinemes",
+     "en": "Your cinemas"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "bb252efc09752420d583"
+  },
+  {
+   "title": "Chocolat: Presentació i col·loqui a càrrec de Claire Denis",
+   "organizer": "Filmoteca de Catalunya",
+   "date": "2027-01-14",
+   "time": "17:00",
+   "venue": "Filmoteca de Catalunya",
+   "url": "https://www.filmoteca.cat/web/ca/film/chocolat",
+   "summary": "",
+   "score": 6.0,
+   "reasons": [
+    {
+     "ca": "Cinema d'autor",
+     "en": "Auteur cinema"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    },
+    {
+     "ca": "Els teus cinemes",
+     "en": "Your cinemas"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "276f147fac089c5b2b1a"
+  },
+  {
+   "title": "Un model matemàtic per la epidemiologia",
+   "organizer": "La Lleialtat Santsenca, Ciència entre amigues",
+   "date": "2027-01-14",
+   "time": "18:30",
+   "venue": "La Lleialtat Santsenca",
+   "url": "https://lleialtat.cat/entrades/",
+   "summary": "Una xerrada sobre com es poden modelitzar els fenòmens epidemiològics. El cicle deixa espai per fer preguntes i conversar.",
+   "score": 7.5,
+   "reasons": [
+    {
+     "ca": "Matemàtiques",
+     "en": "Maths"
+    },
+    {
+     "ca": "Astronomia",
+     "en": "Astronomy"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "70320dd880f13197690d"
+  },
+  {
+   "title": "America first! Aïllacionistes versus internacionalistes",
+   "organizer": "Ateneu Barcelonès",
+   "date": "2027-01-14",
+   "time": "18:30",
+   "venue": "Sala Jacint Verdaguer",
+   "url": "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/",
+   "summary": "",
+   "score": 6.0,
+   "reasons": [
+    {
+     "ca": "Geopolítica",
+     "en": "Geopolitics"
+    },
+    {
+     "ca": "Debat",
+     "en": "Debate"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "54d8ee519253f2a43674"
+  },
+  {
+   "title": "AI Leaders in Tech // Barcelona",
+   "organizer": "Devworld Conference (AI Leaders in Tech)",
+   "date": "2027-01-18",
+   "time": "17:00",
+   "venue": "AI Campus Barcelona",
+   "url": "https://luma.com/83d7ympj",
+   "summary": "",
+   "score": 8.5,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "75bf92ccb25d7d06cf40"
+  },
+  {
+   "title": "Desconfiança, semblança i engany visual en temps d’IA",
+   "organizer": "Biblioteques de Barcelona · Què és real?",
+   "date": "2027-01-18",
+   "time": "18:30",
+   "venue": "Biblioteca Joan Maragall",
+   "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/xxi-cicle-de-filosofia-que-es-real-desconfianca-semblanca-i-engany-visual-en-temps-dia_99400792967.html",
+   "summary": "El cineasta i antropòleg Roger Canals pregunta què ens fa confiar en una imatge quan la IA pot imitar l’aspecte d’una fotografia.",
+   "score": 6.0,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Filosofia i idees",
+     "en": "Philosophy and ideas"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "d904bcd2e03334b48e59"
+  },
+  {
+   "title": "Introduction to Double Affine Hecke Algebras and applications: Session 1",
+   "organizer": "Centre de Recerca Matemàtica",
+   "date": "2027-01-25",
+   "time": "16:00",
+   "venue": "",
+   "url": "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/",
+   "summary": "",
+   "score": 10.0,
+   "reasons": [
+    {
+     "ca": "Matemàtiques",
+     "en": "Maths"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 4,
+   "highlight": false,
+   "id": "4cb2c4058406eb5f2cda"
+  },
+  {
+   "title": "The 122nd ICREA Colloquium ‘XAI in the physical sciences and the quest for rigor’",
+   "organizer": "ICREA",
+   "date": "2027-01-26",
+   "time": "18:00",
+   "venue": "FCRI, Passeig Lluís Companys 23, 08010 Barcelona",
+   "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
+   "summary": "",
+   "score": 10.0,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "2f7baa1399a48e24d969"
+  },
+  {
+   "title": "No miris amunt: la incertesa d’un impacte d’asteroide",
+   "organizer": "Centre Cívic Guinardó",
+   "date": "2027-01-26",
+   "time": "19:15",
+   "venue": "Centre Cívic Guinardó",
+   "url": "https://guia.barcelona.cat/ca/detall/xerrada-no-miris-amunt-la-incertesa-d-un-impacte-d-asteroide_99400772310.html",
+   "summary": "Pau Grèbol (ICE-CSIC, IEEC) explica què ens revelen els meteorits sobre el Sistema Solar i com DART i Hera ajuden a estudiar la defensa planetària.",
+   "score": 7.5,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Geopolítica",
+     "en": "Geopolitics"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "3a59c5d6fe26c9a09f79"
+  },
+  {
+   "title": "Totalitarisme tecnològic",
+   "organizer": "CCCB",
+   "date": "2027-01-28",
+   "time": "18:30",
+   "venue": "CCCB",
+   "url": "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic",
+   "summary": "",
+   "score": 7.0,
+   "reasons": [
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
+    {
+     "ca": "Política",
+     "en": "Politics"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "5e1a81cb9979c905b230"
+  },
+  {
+   "title": "Com sona l’univers? Un diàleg entre jazz i física",
+   "organizer": "Centre Cívic Guinardó · IFAE",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "venue": "Centre Cívic Guinardó",
+   "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
+   "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
+   "score": 10.5,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Astronomia",
+     "en": "Astronomy"
+    },
+    {
+     "ca": "Debat",
+     "en": "Debate"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "a8831632462ce6f6cbef"
+  }
+ ]
+}
