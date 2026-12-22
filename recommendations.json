@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T14:18:22.095998+00:00",
+ "generated_at": "2026-12-22T18:02:19.731265+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-22",
@@ -52,6 +52,29 @@
    "sessions": 1,
    "highlight": false,
    "id": "8d2be275cd3219b0a7f9"
+  },
+  {
+   "title": "Economia i Geopolítica. Europa davant el nou món",
+   "organizer": "Ateneu Barcelonès",
+   "date": "2027-01-11",
+   "time": "18:30",
+   "venue": "Auditori Oriol Bohigas",
+   "url": "https://ateneubcn.cat/activitats/economia-i-geopolitica-europa-davant-el-nou-mon/",
+   "summary": "",
+   "score": 9.0,
+   "reasons": [
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Geopolítica",
+     "en": "Geopolitics"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "55e7ab8f0b599eb4e333"
   },
   {
    "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
@@ -156,33 +179,6 @@
    "sessions": 1,
    "highlight": false,
    "id": "e4c65b31627c6728fd3b"
-  },
-  {
-   "title": "Chocolat: Presentació i col·loqui a càrrec de Claire Denis",
-   "organizer": "Filmoteca de Catalunya",
-   "date": "2027-01-14",
-   "time": "17:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/chocolat",
-   "summary": "",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
-    },
-    {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
-    },
-    {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "276f147fac089c5b2b1a"
   },
   {
    "title": "Un model matemàtic per la epidemiologia",
