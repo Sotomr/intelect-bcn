@@ -1,39 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T02:41:27.352041+00:00",
+ "generated_at": "2026-12-22T14:18:22.095998+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-22",
   "end": "2027-02-05"
  },
  "picks": [
-  {
-   "title": "Mathematics in the age of AI: AI for mathematics",
-   "organizer": "Centre de Recerca Matemàtica",
-   "date": "2026-12-22",
-   "time": "12:00",
-   "venue": "Centre de Recerca Matemàtica, Bellaterra",
-   "url": "https://www.crm.cat/mathematics-in-the-age-of-ai/",
-   "summary": "",
-   "score": 11.0,
-   "reasons": [
-    {
-     "ca": "IA",
-     "en": "AI"
-    },
-    {
-     "ca": "Matemàtiques",
-     "en": "Maths"
-    },
-    {
-     "ca": "Centre de recerca",
-     "en": "Research centre"
-    }
-   ],
-   "sessions": 1,
-   "highlight": true,
-   "id": "50a8549e96968abc2440"
-  },
   {
    "title": "La genealogia de la moral de F. Nietzsche",
    "organizer": "Ateneu Barcelonès, Bernat Castany",
@@ -79,6 +52,29 @@
    "sessions": 1,
    "highlight": false,
    "id": "8d2be275cd3219b0a7f9"
+  },
+  {
+   "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
+   "organizer": "ICCUB",
+   "date": "2027-01-13",
+   "time": "14:00",
+   "venue": "Facultat de Física UB, Pere Pascual 540 Room, 5th floor",
+   "url": "https://icc.ub.edu/event/lives-and-afterlives-massive-stars-black-holes-in-era-gwtc-6-and-gaia-dr4",
+   "summary": "",
+   "score": 8.0,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "fb073afff7ce38d76625"
   },
   {
    "title": "Koibumi: Presentació i col·loqui a càrrec de Ramon Faura (ELISAVA)",
