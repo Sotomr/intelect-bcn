@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T01:25:39.797832+00:00",
+ "generated_at": "2026-12-24T14:04:10.626081+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-24",
@@ -54,6 +54,33 @@
    "id": "55e7ab8f0b599eb4e333"
   },
   {
+   "title": "Transformaciones eco-sociales y cohesión territorial",
+   "organizer": "Palau Macaya, Marta Lozano Molano, África Rodríguez García i Federica Ravera Cerda",
+   "date": "2027-01-12",
+   "time": "18:30",
+   "venue": "Palau Macaya",
+   "url": "https://palaumacaya.fundacionlacaixa.org/es/p/transformaciones-eco-sociales-y-cohesion-territorial",
+   "summary": "Debat sobre els pactes entre el camp i la ciutat, la sostenibilitat dels recursos i la innovació social. Modera Ricard Espelt (UOC). El centre anuncia format presencial i streaming.",
+   "score": 9.5,
+   "reasons": [
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Política",
+     "en": "Politics"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "73efac0e1630a5257301"
+  },
+  {
    "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
    "organizer": "ICCUB",
    "date": "2027-01-13",
@@ -77,58 +104,31 @@
    "id": "fb073afff7ce38d76625"
   },
   {
-   "title": "Koibumi: Presentació i col·loqui a càrrec de Ramon Faura (ELISAVA)",
-   "organizer": "Filmoteca de Catalunya",
+   "title": "Esben Friis-Jensen on VC vs. Bootstrapping, Selling, and Starting a Third Time",
+   "organizer": "AI Campus Barcelona, Vincent Jong i Esben Friis-Jensen",
    "date": "2027-01-13",
-   "time": "17:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/koibumi",
-   "summary": "",
-   "score": 6.0,
+   "time": "19:00",
+   "venue": "AI Campus Barcelona",
+   "url": "https://www.aicampus.barcelona/es/program/esben-friis-jensen-on-vc-vs-bootstrapping-selling-and-starting-a-third-time-2027-01-13",
+   "summary": "Conversa amb el cofundador de Cobalt, Userflow i Summerbase sobre capital risc, autofinançament i venda d’empreses. Portes 18:30, conversa 19 h i preguntes 19:30.",
+   "score": 10.5,
    "reasons": [
     {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
+     "ca": "IA",
+     "en": "AI"
     },
     {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
+     "ca": "Economia",
+     "en": "Economics"
     },
     {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
+     "ca": "Debat",
+     "en": "Debate"
     }
    ],
    "sessions": 1,
    "highlight": false,
-   "id": "947dbef41badeff94b73"
-  },
-  {
-   "title": "Le cri des gardes: Presentació i col·loqui a càrrec de Claire Denis",
-   "organizer": "Filmoteca de Catalunya",
-   "date": "2027-01-13",
-   "time": "20:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/le-cri-des-gardes",
-   "summary": "",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
-    },
-    {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
-    },
-    {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "bb252efc09752420d583"
+   "id": "bae44e88f74a52585586"
   },
   {
    "title": "Building Discovery Engines for Multi-Messenger Astrophysics",
@@ -156,33 +156,6 @@
    "sessions": 1,
    "highlight": false,
    "id": "e4c65b31627c6728fd3b"
-  },
-  {
-   "title": "Chocolat: Presentació i col·loqui a càrrec de Claire Denis",
-   "organizer": "Filmoteca de Catalunya",
-   "date": "2027-01-14",
-   "time": "17:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/chocolat",
-   "summary": "",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
-    },
-    {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
-    },
-    {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "276f147fac089c5b2b1a"
   },
   {
    "title": "Un model matemàtic per la epidemiologia",
@@ -237,6 +210,33 @@
    "sessions": 1,
    "highlight": false,
    "id": "75bf92ccb25d7d06cf40"
+  },
+  {
+   "title": "Cuando todos pueden programar: democratizar el código sin morir en el intento.",
+   "organizer": "AI Campus Barcelona, Vicente Torres (Holded)",
+   "date": "2027-01-21",
+   "time": "18:30",
+   "venue": "AI Campus Barcelona",
+   "url": "https://www.aicampus.barcelona/es/program/cuando-todos-pueden-programar-democratizar-el-codigo-sin-morir-en-el-intento-2027-01-21",
+   "summary": "El tech lead de Holded explica com els equips no tècnics creen codi amb IA, problemes amb PRs i permisos, i com gestionen les revisions i tests abans de publicar. Portes 18 h; preguntes 19:10.",
+   "score": 10.0,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "a921aa9f01ce285c2b5a"
   },
   {
    "title": "Introduction to Double Affine Hecke Algebras and applications: Session 1",

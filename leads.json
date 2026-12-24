@@ -1,12 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T01:25:39.880133+00:00",
+ "generated_at": "2026-12-24T14:04:10.716819+00:00",
  "sources": {
   "scfis-news": "ok",
   "tech-barcelona": "ok",
-  "ai-safety-bcn-substack": "ok"
+  "ai-safety-bcn-substack": "failed"
  },
  "leads": [
+  {
+   "id": "2d0de0ba0b2002e264a6",
+   "kind": "rss",
+   "source_id": "scfis-news",
+   "organizer": "Societat Catalana de Física",
+   "title": "La Societat Catalana de Física us desitja bon Nadal i bon Any Nou 2027!",
+   "url": "https://scfis.iec.cat/la-societat-catalana-de-fisica-us-desitja-bon-nadal-i-bon-any-nou-2027/",
+   "published": "2026-12-24T11:16:40+00:00",
+   "text": "La Societat Catalana de Física us desitja bon Nadal i bon Any Nou 2027, amb una de les imatges precioses que ens ha regalat aquest any 2026 que s’acaba. Ara fa 5 anys el telescopi espacial JWST va ser llançat a l’espai, i des de llavors explora l’Univers des d’uns 1.5 milions de quilòmetres de distància, en el punt de Lagrange L2. Aquesta imatge presa recentment és del cúmul de galàxies MACS J0454.1-0300, que ha estat batejat com la Casa de Miralls Còsmica, i ens el mostra tal com es veu amb ulls sensibles a l’infraroig proper, utilitzant filtres que van de 0.9 a 4.5 micròmetres de longitud d’ona. Crèdits de la imatge: ESA/Webb, NASA & CSA, L. Furtak, S. Fujimoto Si en voleu saber més ... Les galàxies el·líptiques que veiem blanques amb aquests filtres són les del cúmul massiu, a un decalatge al roig de 0.55 (la longitud d’ona de la seva llum s’ha expandit per un factor 1.55 en el viatge cap a nosaltres), que fa de gran deflector gravitatori de la llum que ve del seu darrere. Les galàxies que veiem de color carbassa són un grup de 6 galàxies a un decalatge de 2.9, vistes quan l’Univers tenia poc més de 2 mil milions d’anys (actualment en té 14 mil milions). Si ens hi fixem bé, veur"
+  },
   {
    "id": "13bb64e6c6eab7367db5",
    "kind": "rss",
