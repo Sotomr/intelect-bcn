@@ -1,30 +1,8 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Madrid",
-  "generated_at": "2026-12-21T07:53:25.556Z",
+  "generated_at": "2026-12-24T07:39:52.982Z",
   "events": [
-    {
-      "id": "ateneu-2026-12-23-nietzsche",
-      "date": "2026-12-23",
-      "time": "11:00",
-      "end_time": "13:30",
-      "title": "La genealogia de la moral de F. Nietzsche",
-      "organizer": "Ateneu Barcelonès, Bernat Castany",
-      "kind": "dialogo",
-      "topic": "Filosofía",
-      "venue": {
-        "name": "Ateneu Barcelonès",
-        "address": "Carrer de la Canuda, 6",
-        "area": "Gòtic",
-        "lat": 41.3845,
-        "lng": 2.1725
-      },
-      "price": "Gratuït amb inscripció",
-      "summary": "Seminari d’assaig contemporani amb Bernat Castany, a la Sala Montserrat Roig. Cal inscripció prèvia segons la fitxa oficial.",
-      "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
-      "language": "",
-      "verified_on": "2026-12-21"
-    },
     {
       "id": "macaya-2027-01-11-utopies",
       "date": "2027-01-11",
@@ -45,7 +23,51 @@
       "summary": "El filòsof Peter Neumann conversa amb Josep Ramoneda sobre si les utopies del passat ens poden ajudar a imaginar futurs possibles. El centre encara no ha obert les reserves.",
       "url": "https://palaumacaya.fundacionlacaixa.org/ca/p/i-dema-que-",
       "language": "",
-      "verified_on": "2026-12-21"
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "escola-pensament-2027-01-12-ribas",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "end_time": "",
+      "title": "La conspiració dels astres: Ignasi Ribas",
+      "organizer": "Biblioteques de Barcelona, Escola de pensament",
+      "kind": "dialogo",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Biblioteca Vilapicina i la Torre Llobeta – Carmen Laforet",
+        "address": "Plaça de Carmen Laforet, 11",
+        "area": "Nou Barris",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció; des del 29 de desembre a les 16 h.",
+      "summary": "L’astrofísic Ignasi Ribas (ICE-CSIC, IEEC) aborda la relació entre la nostra vida i les lleis de l’univers, en un cicle de debat dinamitzat per Marina Garcés i Albert Lladó.",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibvilapicina/activitats/xerrada-la-conspiracio-dels-astres-ignasi-ribas-99400787902",
+      "language": "",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "macaya-2027-01-12-cohesio",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "Transformaciones eco-sociales y cohesión territorial",
+      "organizer": "Palau Macaya, Marta Lozano Molano, África Rodríguez García i Federica Ravera Cerda",
+      "kind": "dialogo",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Palau Macaya",
+        "address": "Passeig de Sant Joan, 108",
+        "area": "Dreta de l’Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït; reserva presencial no confirmada.",
+      "summary": "Debat sobre els pactes entre el camp i la ciutat, la sostenibilitat dels recursos i la innovació social. Modera Ricard Espelt (UOC). El centre anuncia format presencial i streaming.",
+      "url": "https://palaumacaya.fundacionlacaixa.org/es/p/transformaciones-eco-sociales-y-cohesion-territorial",
+      "language": "",
+      "verified_on": "2026-12-24"
     },
     {
       "id": "vilaurania-radioastronomia-20270113",
@@ -66,7 +88,30 @@
       "price": "Gratuït · inscripció prèvia",
       "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
-      "language": ""
+      "language": "",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "aicampus-2027-01-13-friis-jensen",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "end_time": "21:00",
+      "title": "Esben Friis-Jensen on VC vs. Bootstrapping, Selling, and Starting a Third Time",
+      "organizer": "AI Campus Barcelona, Vincent Jong i Esben Friis-Jensen",
+      "kind": "dialogo",
+      "topic": "Empresa y producto",
+      "venue": {
+        "name": "AI Campus Barcelona",
+        "address": "Carrer de Jesús, 3",
+        "area": "Gràcia",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït; cal sol·licitar assistència.",
+      "summary": "Conversa amb el cofundador de Cobalt, Userflow i Summerbase sobre capital risc, autofinançament i venda d’empreses. Portes 18:30, conversa 19 h i preguntes 19:30.",
+      "url": "https://www.aicampus.barcelona/es/program/esben-friis-jensen-on-vc-vs-bootstrapping-selling-and-starting-a-third-time-2027-01-13",
+      "language": "",
+      "verified_on": "2026-12-24"
     },
     {
       "id": "biblioteques-99400792964-2027-01-14",
@@ -109,7 +154,7 @@
       "summary": "Una xerrada sobre com es poden modelitzar els fenòmens epidemiològics. El cicle deixa espai per fer preguntes i conversar.",
       "url": "https://lleialtat.cat/entrades/",
       "language": "",
-      "verified_on": "2026-12-21"
+      "verified_on": "2026-12-24"
     },
     {
       "id": "biblioteques-99400792967-2027-01-18",
@@ -173,7 +218,29 @@
       "summary": "El Seminari d’Economia Crítica Taifa presenta els fonaments del capitalisme i els connecta amb fenòmens econòmics quotidians.",
       "url": "https://lleialtat.cat/pensament2026/",
       "language": "",
-      "verified_on": "2026-12-21"
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "collaboratorium-2027-01-21-chemotaxis",
+      "date": "2027-01-21",
+      "time": "10:00",
+      "end_time": "",
+      "title": "Mechanical intelligence in chemotaxis: how morphodynamics supports accurate sensing",
+      "organizer": "Barcelona Collaboratorium, Robert Endres",
+      "kind": "congreso",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Barcelona Collaboratorium",
+        "address": "Edifici Marenostrum, Torre B, Doctor Aiguader 38–52, 7a planta",
+        "area": "Barceloneta",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Cal registre previ; preu no especificat.",
+      "summary": "Seminari d’Imperial College London sobre els límits físics de la detecció química cel·lular i com la forma i la dinàmica de les cèl·lules permeten orientar-se. El cicle té conversa informal després.",
+      "url": "https://barcelonacollaboratorium.com/seminars/mechanical-intelligence-chemotaxis-how-morphodynamics-supports-accurate-sensing",
+      "language": "",
+      "verified_on": "2026-12-24"
     },
     {
       "id": "la-barraca-72391-2027-01-21",
@@ -194,7 +261,30 @@
         "area": "La Sagrera",
         "lat": null,
         "lng": null
-      }
+      },
+      "verified_on": "2026-12-24"
+    },
+    {
+      "id": "aicampus-2027-01-21-holded",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "end_time": "21:00",
+      "title": "Cuando todos pueden programar: democratizar el código sin morir en el intento.",
+      "organizer": "AI Campus Barcelona, Vicente Torres (Holded)",
+      "kind": "charla",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "AI Campus Barcelona",
+        "address": "Carrer de Jesús, 3",
+        "area": "Gràcia",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït; cal sol·licitar assistència.",
+      "summary": "El tech lead de Holded explica com els equips no tècnics creen codi amb IA, problemes amb PRs i permisos, i com gestionen les revisions i tests abans de publicar. Portes 18 h; preguntes 19:10.",
+      "url": "https://www.aicampus.barcelona/es/program/cuando-todos-pueden-programar-democratizar-el-codigo-sin-morir-en-el-intento-2027-01-21",
+      "language": "Castellano",
+      "verified_on": "2026-12-24"
     },
     {
       "id": "guinardo-telescopi-20270121",
@@ -236,7 +326,8 @@
       "price": "",
       "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
       "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
-      "language": ""
+      "language": "",
+      "verified_on": "2026-12-24"
     },
     {
       "id": "poblenou-quantica-20270126",
@@ -279,7 +370,7 @@
       "summary": "Jordi Garcia Jané introdueix el debat sobre la viabilitat de la transició ecosocial, a la Sala Margarita Salas. Es pot reservar només aquesta sessió. Lectura prèvia: capítols 2 i 3.",
       "url": "https://properess.cat/noticies/organitzem-el-primer-seminari-de-la-comunalitat/",
       "language": "",
-      "verified_on": "2026-12-21"
+      "verified_on": "2026-12-24"
     },
     {
       "id": "guinardo-99400772310-2027-01-26",
@@ -322,6 +413,28 @@
         "lat": 41.41607687588995,
         "lng": 2.1733610333293782
       }
+    },
+    {
+      "id": "orlandai-2027-02-03-ia-desordres",
+      "date": "2027-02-03",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Els nous desordres i amenaces que planteja la IA",
+      "organizer": "Casa Orlandai, Joan Torrent Sellens i Ignasi Beltran de Heredia Ruiz",
+      "kind": "dialogo",
+      "topic": "Ciencia y sociedad",
+      "venue": {
+        "name": "Centre Cívic Casa Orlandai",
+        "address": "Carrer de Jaume Piquet, 23",
+        "area": "Sarrià",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció prèvia; places limitades.",
+      "summary": "Dos catedràtics de la UOC, d’economia i dret laboral, debaten la transformació social i professional provocada per la IA, amb moderació d’Elsa Corominas.",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/es/detall/xerrada-els-nous-desordres-i-amenaces-que-planteja-la-ia_99400770411.html",
+      "language": "",
+      "verified_on": "2026-12-24"
     }
   ]
 }
