@@ -188,9 +188,10 @@
         "ideas"
       ],
       "type": "organizer-calendar",
-      "state": "no-future-verified",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": null
+      "state": "unavailable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": null,
+      "access_note": "No future exact date was verified today; public web could not be loaded. Recheck public organiser or official ticketing."
     },
     {
       "organizer": "Centre Cívic Guinardó · Xerrades de ciència",
@@ -342,7 +343,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-24",
       "last_confirmed_future_event": "2027-03-09"
     },
     {
@@ -354,7 +355,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-24",
       "last_confirmed_future_event": "2027-05-25"
     },
     {
@@ -417,6 +418,147 @@
       "state": "usable",
       "checked_date": "2026-12-21",
       "last_confirmed_future_event": "2027-01-27"
+    },
+    {
+      "organizer": "La Locomotora · Can Basté",
+      "url": "https://www.canbaste.com/grups-de-la-casa_canbaste/",
+      "themes": [
+        "young-led",
+        "classics and contemporary ideas",
+        "participatory discussion"
+      ],
+      "type": "organizer-channel",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": null,
+      "access_note": "Public group directory describes monthly readings; next date, book and first-time access not announced. Source only."
+    },
+    {
+      "organizer": "Objectiu CB · Can Basté",
+      "url": "https://objectiucb.wordpress.com/",
+      "themes": [
+        "photography",
+        "local creative community",
+        "discussion"
+      ],
+      "type": "organizer-channel",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": null,
+      "access_note": "Public archive of outings and shared exercises; no new timed session verified. Do not mix with paid centre courses."
+    },
+    {
+      "organizer": "SIMBa · Seminari Informal de Matemàtiques de Barcelona",
+      "url": "https://seminari-simba.github.io/next-talks.html",
+      "themes": [
+        "mathematics",
+        "early-career research",
+        "seminars"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-03-10",
+      "access_note": "January 13 UAB named lecture; January 27 UB title and room still TBA. Verify exact venue and public access before posting, within geographic scope."
+    },
+    {
+      "organizer": "TechBio BCN",
+      "url": "https://luma.com/TechBioBCN",
+      "themes": [
+        "AI",
+        "philosophy of science",
+        "biology and discussion"
+      ],
+      "type": "organizer-calendar",
+      "state": "repeat-date-ambiguity",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-01-21",
+      "access_note": "Ticket page previously confirmed €20 and host approval with doors 18:30 and roundtable 19:00; exact header time not reverified today. Source only pending resolution."
+    },
+    {
+      "organizer": "Creative Coding Barcelona · The Generative Art Museum",
+      "url": "https://creativecoding.barcelona/",
+      "themes": [
+        "creative programming",
+        "generative technology",
+        "community discussions"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-01-21",
+      "access_note": "Public organizer advertises RSS, endpoint not verified. January 21 performance and audience conversation at Hangar, admission subject to host approval. Monitor expert talks, not generic performances."
+    },
+    {
+      "organizer": "Barcelona Collaboratorium for Modelling and Predictive Biology",
+      "url": "https://barcelonacollaboratorium.com/seminars",
+      "themes": [
+        "mathematical modelling",
+        "biophysics",
+        "complex systems"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-02-04",
+      "access_note": "Seminars typically Thursdays at 10 with pre-registration. Jan 21 Endres talk confirmed; Feb 4 title confirmed, check registration and exclude TBA slots. Exact visitor room and cost not specified."
+    },
+    {
+      "organizer": "AI Campus Barcelona",
+      "url": "https://www.aicampus.barcelona/es/program",
+      "themes": [
+        "AI engineering",
+        "founders",
+        "product"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-01-27",
+      "access_note": "Check each distinct event: free request-to-attend is not guaranteed admission. Exclude generic sales, introductory workshops, invitation-only sessions and duplicates of partner calendars."
+    },
+    {
+      "organizer": "Biblioteques de Barcelona · Escola de pensament",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/activitats/cicles-tematics/escola-de-pensament",
+      "themes": [
+        "philosophy",
+        "science",
+        "politics",
+        "facilitated debate"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-06-01",
+      "access_note": "Ignasi Ribas Jan 12 at Vilapicina, free reservation opens Dec 29 at 16 h. Verify each library and reservation, not the cycle date alone."
+    },
+    {
+      "organizer": "Open Brains · Visions de la ciència",
+      "url": "https://ajuntament.barcelona.cat/biblioteques/ca/activitats/cicles-tematics/neurociencia-i-autoritarisme",
+      "themes": [
+        "neuroscience",
+        "critical thinking",
+        "participatory science"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-03-09",
+      "access_note": "February 16 to March 9 four sessions at different Barcelona libraries; free preregistration opens Jan 7 at 10 h, outside today's 45-day range. Verify each individual date and venue."
+    },
+    {
+      "organizer": "IQS",
+      "url": "https://iqs.edu/ca/iqs/agenda/",
+      "themes": [
+        "AI",
+        "science and engineering",
+        "academic research"
+      ],
+      "type": "institute-calendar",
+      "state": "unavailable",
+      "checked_date": "2026-12-24",
+      "last_confirmed_future_event": "2027-01-15",
+      "access_note": "Prior organizer listed Jan 15 symposium on AI in universities; site not retrievable in today's search and external eligibility still unconfirmed. Source only."
     }
   ]
 }
