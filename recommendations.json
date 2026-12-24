@@ -1,35 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T21:35:40.392760+00:00",
+ "generated_at": "2026-12-24T01:25:39.797832+00:00",
  "timezone": "Europe/Madrid",
  "window": {
-  "start": "2026-12-23",
-  "end": "2027-02-06"
+  "start": "2026-12-24",
+  "end": "2027-02-07"
  },
  "picks": [
-  {
-   "title": "La genealogia de la moral de F. Nietzsche",
-   "organizer": "Ateneu Barcelonès, Bernat Castany",
-   "date": "2026-12-23",
-   "time": "11:00",
-   "venue": "Ateneu Barcelonès",
-   "url": "https://ateneubcn.cat/activitats/la-genealogia-de-la-moral-de-f-nietzsche-seminari-de-lectura-dassaig-contemporani-2/",
-   "summary": "Seminari d’assaig contemporani amb Bernat Castany, a la Sala Montserrat Roig. Cal inscripció prèvia segons la fitxa oficial.",
-   "score": 7.5,
-   "reasons": [
-    {
-     "ca": "Filosofia i idees",
-     "en": "Philosophy and ideas"
-    },
-    {
-     "ca": "Nivell acadèmic",
-     "en": "Academic level"
-    }
-   ],
-   "sessions": 1,
-   "highlight": true,
-   "id": "b884311bdbdbe4834a07"
-  },
   {
    "title": "What Gaia DR4 tell us about black holes and star clusters",
    "organizer": "ICCUB",
@@ -179,6 +156,33 @@
    "sessions": 1,
    "highlight": false,
    "id": "e4c65b31627c6728fd3b"
+  },
+  {
+   "title": "Chocolat: Presentació i col·loqui a càrrec de Claire Denis",
+   "organizer": "Filmoteca de Catalunya",
+   "date": "2027-01-14",
+   "time": "17:00",
+   "venue": "Filmoteca de Catalunya",
+   "url": "https://www.filmoteca.cat/web/ca/film/chocolat",
+   "summary": "",
+   "score": 6.0,
+   "reasons": [
+    {
+     "ca": "Cinema d'autor",
+     "en": "Auteur cinema"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    },
+    {
+     "ca": "Els teus cinemes",
+     "en": "Your cinemas"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "276f147fac089c5b2b1a"
   },
   {
    "title": "Un model matemàtic per la epidemiologia",
