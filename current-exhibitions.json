@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "checked_at": "2026-12-24T21:31:47.246790+00:00",
+ "checked_at": "2026-12-25T01:17:31.025145+00:00",
  "timezone": "Europe/Madrid",
  "status": "current",
  "exhibitions": [
   {
    "id": "f267069f5e63d86efff8",
    "title": "Festival Panoràmic",
-   "venue": "Zumzeig",
+   "venue": "La Capella",
    "start": "2026-10-15",
    "end": "2026-12-27",
    "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026101900003",
