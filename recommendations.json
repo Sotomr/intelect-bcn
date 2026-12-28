@@ -1,35 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T21:01:38.825528+00:00",
+ "generated_at": "2026-12-28T00:59:44.946080+00:00",
  "timezone": "Europe/Madrid",
  "window": {
-  "start": "2026-12-27",
-  "end": "2027-02-10"
+  "start": "2026-12-28",
+  "end": "2027-02-11"
  },
  "picks": [
-  {
-   "title": "Fjord (VOSE)",
-   "organizer": "Mooby Balmes",
-   "date": "2027-01-07",
-   "time": "20:00",
-   "venue": "Mooby Balmes",
-   "url": "https://www.moobycinemas.com/fjord",
-   "summary": "",
-   "score": 5.0,
-   "reasons": [
-    {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
-    },
-    {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
-    }
-   ],
-   "sessions": 1,
-   "highlight": true,
-   "id": "9bb4219832a6805c2f55"
-  },
   {
    "title": "What Gaia DR4 tell us about black holes and star clusters",
    "organizer": "ICCUB",
@@ -50,7 +27,7 @@
     }
    ],
    "sessions": 1,
-   "highlight": false,
+   "highlight": true,
    "id": "8d2be275cd3219b0a7f9"
   },
   {
@@ -73,8 +50,35 @@
     }
    ],
    "sessions": 1,
-   "highlight": false,
+   "highlight": true,
    "id": "55e7ab8f0b599eb4e333"
+  },
+  {
+   "title": "Transformaciones eco-sociales y cohesión territorial",
+   "organizer": "Palau Macaya, Marta Lozano Molano, África Rodríguez García i Federica Ravera Cerda",
+   "date": "2027-01-12",
+   "time": "18:30",
+   "venue": "Palau Macaya",
+   "url": "https://palaumacaya.fundacionlacaixa.org/es/p/transformaciones-eco-sociales-y-cohesion-territorial",
+   "summary": "Debat sobre els pactes entre el camp i la ciutat, la sostenibilitat dels recursos i la innovació social. Modera Ricard Espelt (UOC). El centre anuncia format presencial i streaming.",
+   "score": 9.5,
+   "reasons": [
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Política",
+     "en": "Politics"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "73efac0e1630a5257301"
   },
   {
    "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
@@ -100,58 +104,31 @@
    "id": "fb073afff7ce38d76625"
   },
   {
-   "title": "Koibumi: Presentació i col·loqui a càrrec de Ramon Faura (ELISAVA)",
-   "organizer": "Filmoteca de Catalunya",
+   "title": "Esben Friis-Jensen on VC vs. Bootstrapping, Selling, and Starting a Third Time",
+   "organizer": "AI Campus Barcelona, Vincent Jong i Esben Friis-Jensen",
    "date": "2027-01-13",
-   "time": "17:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/koibumi",
-   "summary": "",
-   "score": 6.0,
+   "time": "19:00",
+   "venue": "AI Campus Barcelona",
+   "url": "https://www.aicampus.barcelona/es/program/esben-friis-jensen-on-vc-vs-bootstrapping-selling-and-starting-a-third-time-2027-01-13",
+   "summary": "Conversa amb el cofundador de Cobalt, Userflow i Summerbase sobre capital risc, autofinançament i venda d’empreses. Portes 18:30, conversa 19 h i preguntes 19:30.",
+   "score": 10.5,
    "reasons": [
     {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
+     "ca": "IA",
+     "en": "AI"
     },
     {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
+     "ca": "Economia",
+     "en": "Economics"
     },
     {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
+     "ca": "Debat",
+     "en": "Debate"
     }
    ],
    "sessions": 1,
    "highlight": false,
-   "id": "947dbef41badeff94b73"
-  },
-  {
-   "title": "Le cri des gardes: Presentació i col·loqui a càrrec de Claire Denis",
-   "organizer": "Filmoteca de Catalunya",
-   "date": "2027-01-13",
-   "time": "20:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/le-cri-des-gardes",
-   "summary": "",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
-    },
-    {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
-    },
-    {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "bb252efc09752420d583"
+   "id": "bae44e88f74a52585586"
   },
   {
    "title": "Building Discovery Engines for Multi-Messenger Astrophysics",
@@ -181,54 +158,31 @@
    "id": "e4c65b31627c6728fd3b"
   },
   {
-   "title": "Chocolat: Presentació i col·loqui a càrrec de Claire Denis",
-   "organizer": "Filmoteca de Catalunya",
+   "title": "Un model matemàtic per la epidemiologia",
+   "organizer": "La Lleialtat Santsenca, Ciència entre amigues",
    "date": "2027-01-14",
-   "time": "17:00",
-   "venue": "Filmoteca de Catalunya",
-   "url": "https://www.filmoteca.cat/web/ca/film/chocolat",
-   "summary": "",
-   "score": 6.0,
+   "time": "18:30",
+   "venue": "La Lleialtat Santsenca",
+   "url": "https://lleialtat.cat/entrades/",
+   "summary": "Una xerrada sobre com es poden modelitzar els fenòmens epidemiològics. El cicle deixa espai per fer preguntes i conversar.",
+   "score": 7.5,
    "reasons": [
     {
-     "ca": "Cinema d'autor",
-     "en": "Auteur cinema"
+     "ca": "Matemàtiques",
+     "en": "Maths"
+    },
+    {
+     "ca": "Astronomia",
+     "en": "Astronomy"
     },
     {
      "ca": "Amb preguntes",
      "en": "With Q&A"
-    },
-    {
-     "ca": "Els teus cinemes",
-     "en": "Your cinemas"
     }
    ],
    "sessions": 1,
    "highlight": false,
-   "id": "276f147fac089c5b2b1a"
-  },
-  {
-   "title": "America first! Aïllacionistes versus internacionalistes",
-   "organizer": "Ateneu Barcelonès",
-   "date": "2027-01-14",
-   "time": "18:30",
-   "venue": "Sala Jacint Verdaguer",
-   "url": "https://ateneubcn.cat/activitats/america-first-aillacionistes-versus-internacionalistes/",
-   "summary": "",
-   "score": 6.0,
-   "reasons": [
-    {
-     "ca": "Geopolítica",
-     "en": "Geopolitics"
-    },
-    {
-     "ca": "Debat",
-     "en": "Debate"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "54d8ee519253f2a43674"
+   "id": "70320dd880f13197690d"
   },
   {
    "title": "AI Leaders in Tech // Barcelona",
@@ -258,27 +212,58 @@
    "id": "75bf92ccb25d7d06cf40"
   },
   {
-   "title": "Comencem a preparar l’observació, la captació d’imatges i vídeos i dades dels propers eclipsis de Sol i de Lluna del 2027 i 2028",
-   "organizer": "Agrupació Astronòmica de Barcelona (ASTER)",
-   "date": "2027-01-21",
-   "time": "18:30",
-   "venue": "Seu d’Aster",
-   "url": "https://aster.cat/event/comencem-a-preparar-lobservacio-la-captacio-dimatges-i-videos-i-dades-dels-propers-eclipsis-de-sol-i-de-lluna-del-2027-i-2028/",
+   "title": "AI Leaders in Tech // Networking Drinks",
+   "organizer": "Devworld Conference (AI Leaders in Tech)",
+   "date": "2027-01-18",
+   "time": "21:00",
+   "venue": "Nola Cocktail Bar & Food",
+   "url": "https://luma.com/ct5y16ob",
    "summary": "",
-   "score": 5.5,
+   "score": 7.5,
    "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
     {
      "ca": "Tecnologia",
      "en": "Technology"
     },
     {
-     "ca": "Astronomia",
-     "en": "Astronomy"
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
     }
    ],
    "sessions": 1,
    "highlight": false,
-   "id": "7f74816ef9db4bbd91dd"
+   "id": "dae0f643bd478a60fccb"
+  },
+  {
+   "title": "Cuando todos pueden programar: democratizar el código sin morir en el intento.",
+   "organizer": "AI Campus Barcelona, Vicente Torres (Holded)",
+   "date": "2027-01-21",
+   "time": "18:30",
+   "venue": "AI Campus Barcelona",
+   "url": "https://www.aicampus.barcelona/es/program/cuando-todos-pueden-programar-democratizar-el-codigo-sin-morir-en-el-intento-2027-01-21",
+   "summary": "El tech lead de Holded explica com els equips no tècnics creen codi amb IA, problemes amb PRs i permisos, i com gestionen les revisions i tests abans de publicar. Portes 18 h; preguntes 19:10.",
+   "score": 10.0,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
+    {
+     "ca": "Amb preguntes",
+     "en": "With Q&A"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "a921aa9f01ce285c2b5a"
   },
   {
    "title": "Introduction to Double Affine Hecke Algebras and applications: Session 1",
@@ -335,6 +320,29 @@
    "id": "2f7baa1399a48e24d969"
   },
   {
+   "title": "No miris amunt: la incertesa d’un impacte d’asteroide",
+   "organizer": "Centre Cívic Guinardó",
+   "date": "2027-01-26",
+   "time": "19:15",
+   "venue": "Centre Cívic Guinardó",
+   "url": "https://guia.barcelona.cat/ca/detall/xerrada-no-miris-amunt-la-incertesa-d-un-impacte-d-asteroide_99400772310.html",
+   "summary": "Pau Grèbol (ICE-CSIC, IEEC) explica què ens revelen els meteorits sobre el Sistema Solar i com DART i Hera ajuden a estudiar la defensa planetària.",
+   "score": 7.5,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Geopolítica",
+     "en": "Geopolitics"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "3a59c5d6fe26c9a09f79"
+  },
+  {
    "title": "BARCCSYN Retreat 2027: Something on food",
    "organizer": "Centre de Recerca Matemàtica",
    "date": "2027-01-28",
@@ -358,27 +366,31 @@
    "id": "24a742b0d95a9b5f1290"
   },
   {
-   "title": "Totalitarisme tecnològic",
-   "organizer": "CCCB",
-   "date": "2027-01-28",
-   "time": "18:30",
-   "venue": "CCCB",
-   "url": "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic",
-   "summary": "",
-   "score": 7.0,
+   "title": "Com sona l’univers? Un diàleg entre jazz i física",
+   "organizer": "Centre Cívic Guinardó · IFAE",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "venue": "Centre Cívic Guinardó",
+   "url": "https://guia.barcelona.cat/ca/detall/concert-com-sona-lunivers-un-dialeg-entre-jazz-i-fisica_99400791679.html",
+   "summary": "El Néstor Giménez Trio improvisa entre les explicacions de Diego Blas sobre l’espai-temps, la gravetat i els forats negres. Hi ha conversa amb el públic i no cal formació prèvia.",
+   "score": 10.5,
    "reasons": [
     {
-     "ca": "Tecnologia",
-     "en": "Technology"
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
     },
     {
-     "ca": "Política",
-     "en": "Politics"
+     "ca": "Astronomia",
+     "en": "Astronomy"
+    },
+    {
+     "ca": "Debat",
+     "en": "Debate"
     }
    ],
    "sessions": 1,
    "highlight": false,
-   "id": "5e1a81cb9979c905b230"
+   "id": "a8831632462ce6f6cbef"
   }
  ]
 }
