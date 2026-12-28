@@ -573,6 +573,16 @@
       "event_host": "scfis.iec.cat",
       "event_path": "/(?:event|esdeveniment)/[^/]+/?",
       "note": "Física Oberta lectures, Nobel lecture, courses at IEC. Also announced on its RSS (leads)."
+    },
+    {
+      "id": "deep-dive-lectures",
+      "organizer": "Deep Dive Lectures",
+      "adapter": "ics",
+      "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-OivFIZSIflq3piK",
+      "event_host": "luma.com",
+      "event_path": "/[A-Za-z0-9-]{6,60}/?",
+      "exclude": "drug|gene|genes|baby|sexual|attraction|ayahuasca|brain|cervell|cerebro|health",
+      "note": "Bar lectures with Q&A (en/ca). Their website dropped its JSON-LD in Dec 2026; the Luma calendar is the organiser's own ticketing. Health and psychology topics excluded."
     }
   ]
 }

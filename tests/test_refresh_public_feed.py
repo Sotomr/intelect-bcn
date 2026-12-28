@@ -8,7 +8,7 @@ NOW = datetime(2026, 12, 13, 9, tzinfo=timezone.utc)
 BASE = {"source":"Ateneu Barcelonès", "title":"Tertúlia de filosofia", "url":"https://ateneubcn.cat/activitats/test-debat/",
         "date":"2026-12-15","time":"19:00","end_time":"20:30","venue":"Ateneu",
         "summary":"should never leave scanner", "evidence":"organizer structured calendar"}
-NEXT = {"source":"Deep Dive Lectures", "title":"Philosophy in a bar", "url":"https://www.deepdive-lectures.com/prologue-test",
+NEXT = {"source":"Deep Dive Lectures", "title":"Philosophy in a bar", "url":"https://luma.com/philosophy-in-a-bar",
         "registration":"https://luma.com/test-lecture?utm=tracking", "date":"2026-12-16","time":"18:00",
         "door_time":"18:00","venue":"","evidence":"official structured event"}
 

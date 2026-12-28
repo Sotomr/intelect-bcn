@@ -46,13 +46,12 @@ FORBIDDEN_PATH = re.compile(r"(?:^|/)(?:login|sign.?in|account|private|admin|use
 POLICY = {
     "ateneu": ("Ateneu Barcelonès", "ateneubcn.cat", r"/programacio/?", "ateneubcn.cat", r"/activitats/[^/]+/?"),
     "begudes-official": ("Begudes amb Classe", "begudesambclasse.cat", r"/", "ticketing.cat", r"/begudes-amb-classe-begudes-amb-classe/[^/]+/?"),
-    "deep-dive-lectures": ("Deep Dive Lectures", "www.deepdive-lectures.com", r"/", "www.deepdive-lectures.com", r"/prologue-[A-Za-z0-9-]+/?"),
     "ateneu-enciclopedic": ("Ateneu Enciclopèdic Popular", "ateneuenciclopedicpopular.org", r"/activitats/llista/?", "ateneuenciclopedicpopular.org", r"/activitat/[^/]+/?"),
     "canodrom": ("Comunitat Canòdrom", "comunitat.canodrom.barcelona", r"/meetings/?", "comunitat.canodrom.barcelona", r"/(?:assemblies|conferences|processes)/[A-Za-z0-9-]+/f/\d+/meetings/\d+/?"),
     "cafes-ub": ("Cafès Científics UB", "lanitdelarecerca.cat", r"/(?:[A-Za-z0-9-]+/?)?", "lanitdelarecerca.cat", r"/[A-Za-z0-9-]+/?"),
     "larc": ("Laboratori de Reflexió Cultural", "larc.cat", r"/es/?", "larc.cat", r"/es/[A-Za-z0-9-]+/?"),
     "tertulia-atomica": ("CCCB · Tertulia Atómica", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?", "www.cccb.org", r"/es/w/actividades/tertulia-atomica/?"),
-    "biap": ("BIAP", "biap.ub.edu", r"/wp-json/tribe/events/v1/events/?", "biap.ub.edu", r"/(?:event|events)/[^/]+/?"),
+    "biap": ("BIAP", "biap.ub.edu", r"/wp-json/tribe/events/v1/events/?", "biap.ub.edu", r"/(?:event|events|calendar)/[^/]+/?"),
     "can-carol": ("Can Carol", "cancarol.cat", r"/events(?:/[A-Za-z0-9-]+)?/?", "cancarol.cat", r"/events/[^/]+/?"),
     "icrea": ("ICREA", "www.icrea.cat", r"/(?:agenda|[a-z0-9-]+)/?", "www.icrea.cat", r"/[a-z0-9-]+/?"),
     "crm": ("Centre de Recerca Matemàtica", "www.crm.cat", r"/(?:events-calendar|[a-z0-9-]+)/?", "www.crm.cat", r"/[a-z0-9-]+/?"),
@@ -516,11 +515,18 @@ def load_feed_bytes(blob, *, complete=True):
         raise ValueError("feed exceeds output size bound")
     feed = json.loads(blob)
     if not complete and isinstance(feed, dict):
-        # A source switched off since the previous run is simply forgotten.
+        # A source switched off, or moved to another endpoint, since the previous run
+        # is simply forgotten: its old links no longer match the current policy.
         if isinstance(feed.get("sources"), list):
-            feed["sources"] = [s for s in feed["sources"] if not isinstance(s, dict) or s.get("id") in POLICY]
+            moved = {s.get("id") for s in feed["sources"] if isinstance(s, dict) and s.get("id") in POLICY
+                     and s.get("url") != "https://" + POLICY[s["id"]][1]}
+            feed["sources"] = [s for s in feed["sources"]
+                               if not isinstance(s, dict) or (s.get("id") in POLICY and s.get("id") not in moved)]
+        else:
+            moved = set()
         if isinstance(feed.get("events"), list):
-            feed["events"] = [e for e in feed["events"] if not isinstance(e, dict) or e.get("source_id") in POLICY]
+            feed["events"] = [e for e in feed["events"] if not isinstance(e, dict)
+                              or (e.get("source_id") in POLICY and e.get("source_id") not in moved)]
     return validate(feed, complete=complete)
 
 

@@ -846,7 +846,6 @@ SOURCES = {
     "villa-urania": (URANIA_AGENDA, urania_cards),
     "ateneu": ("https://ateneubcn.cat/programacio/", cards_ateneu),
     "begudes-official": ("https://begudesambclasse.cat/", cards_begudes),
-    "deep-dive-lectures": ("https://www.deepdive-lectures.com/", cards_deep_dive),
     "ateneu-enciclopedic": ("https://ateneuenciclopedicpopular.org/activitats/llista/", cards_tribe_aep),
     "canodrom": ("https://comunitat.canodrom.barcelona/meetings?locale=es", cards_canodrom),
     "larc": ("https://larc.cat/es/", cards_larc),
