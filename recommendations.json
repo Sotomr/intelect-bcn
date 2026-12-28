@@ -1,12 +1,39 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T00:59:44.946080+00:00",
+ "generated_at": "2026-12-28T21:35:29.848024+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-28",
   "end": "2027-02-11"
  },
  "picks": [
+  {
+   "title": "AI Engineers Barcelona · trobada de builders",
+   "organizer": "AI Engineers Barcelona",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "venue": "Alice Secret Garden",
+   "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317751307/?eventOrigin=group_upcoming_events",
+   "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
+   "score": 11.0,
+   "reasons": [
+    {
+     "ca": "IA",
+     "en": "AI"
+    },
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    }
+   ],
+   "sessions": 3,
+   "highlight": true,
+   "id": "9b88e8b3eb451558ef7c"
+  },
   {
    "title": "What Gaia DR4 tell us about black holes and star clusters",
    "organizer": "ICCUB",
@@ -239,6 +266,29 @@
    "id": "dae0f643bd478a60fccb"
   },
   {
+   "title": "Club de lectura Emma Goldman · primera trobada",
+   "organizer": "CGT Barcelona · Biblioteca Emma Goldman",
+   "date": "2027-01-20",
+   "time": "18:00",
+   "venue": "Biblioteca Emma Goldman",
+   "url": "https://www.cgtbarcelona.org/club-de-lectura-emma-goldman/",
+   "summary": "Espai mensual per llegir i discutir textos sobre anarquisme, anarcosindicalisme i feminisme. Primera trobada sobre Emma Goldman; no calen coneixements previs.",
+   "score": 7.5,
+   "reasons": [
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Política",
+     "en": "Politics"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "1c2c17bacfd3283f9d5c"
+  },
+  {
    "title": "Cuando todos pueden programar: democratizar el código sin morir en el intento.",
    "organizer": "AI Campus Barcelona, Vicente Torres (Holded)",
    "date": "2027-01-21",
@@ -318,52 +368,6 @@
    "sessions": 1,
    "highlight": false,
    "id": "2f7baa1399a48e24d969"
-  },
-  {
-   "title": "No miris amunt: la incertesa d’un impacte d’asteroide",
-   "organizer": "Centre Cívic Guinardó",
-   "date": "2027-01-26",
-   "time": "19:15",
-   "venue": "Centre Cívic Guinardó",
-   "url": "https://guia.barcelona.cat/ca/detall/xerrada-no-miris-amunt-la-incertesa-d-un-impacte-d-asteroide_99400772310.html",
-   "summary": "Pau Grèbol (ICE-CSIC, IEEC) explica què ens revelen els meteorits sobre el Sistema Solar i com DART i Hera ajuden a estudiar la defensa planetària.",
-   "score": 7.5,
-   "reasons": [
-    {
-     "ca": "Quàntica i física",
-     "en": "Quantum and physics"
-    },
-    {
-     "ca": "Geopolítica",
-     "en": "Geopolitics"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "3a59c5d6fe26c9a09f79"
-  },
-  {
-   "title": "BARCCSYN Retreat 2027: Something on food",
-   "organizer": "Centre de Recerca Matemàtica",
-   "date": "2027-01-28",
-   "time": "15:10",
-   "venue": "",
-   "url": "https://www.crm.cat/barccsyn-retreat-2027-2/",
-   "summary": "",
-   "score": 8.0,
-   "reasons": [
-    {
-     "ca": "Matemàtiques",
-     "en": "Maths"
-    },
-    {
-     "ca": "Centre de recerca",
-     "en": "Research centre"
-    }
-   ],
-   "sessions": 2,
-   "highlight": false,
-   "id": "24a742b0d95a9b5f1290"
   },
   {
    "title": "Com sona l’univers? Un diàleg entre jazz i física",

@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T00:59:45.058650+00:00",
+ "generated_at": "2026-12-28T21:35:29.935533+00:00",
  "sources": {
   "scfis-news": "ok",
   "tech-barcelona": "ok",
-  "ai-safety-bcn-substack": "failed"
+  "ai-safety-bcn-substack": "ok"
  },
  "leads": [
   {
@@ -66,36 +66,6 @@
    "url": "https://www.techbarcelona.com/event/ubach-munne-podcast/",
    "published": "2026-12-10T08:20:26+00:00",
    "text": "La entrada UBACH MUNNÉ PODCAST se publicó primero en Tech Barcelona ."
-  },
-  {
-   "id": "1253a49d3b829b169faa",
-   "kind": "rss",
-   "source_id": "tech-barcelona",
-   "organizer": "Tech Barcelona (Pier01)",
-   "title": "Product Owner en el mundo real",
-   "url": "https://www.techbarcelona.com/event/product-owner-en-el-mundo-real/",
-   "published": "2026-12-07T14:51:38+00:00",
-   "text": "La entrada Product Owner en el mundo real se publicó primero en Tech Barcelona ."
-  },
-  {
-   "id": "88d55b06d7795f0ec19d",
-   "kind": "rss",
-   "source_id": "tech-barcelona",
-   "organizer": "Tech Barcelona (Pier01)",
-   "title": "Abierta la convocatoria de la 20.ª edición de los Premios EmprènXXI",
-   "url": "https://www.techbarcelona.com/event/abierta-la-convocatoria-de-la-20-a-edicion-de-los-premios-emprenxxi/",
-   "published": "2026-12-07T12:07:53+00:00",
-   "text": "La entrada Abierta la convocatoria de la 20.ª edición de los Premios EmprènXXI se publicó primero en Tech Barcelona ."
-  },
-  {
-   "id": "944e3754736a4927fc8e",
-   "kind": "rss",
-   "source_id": "tech-barcelona",
-   "organizer": "Tech Barcelona (Pier01)",
-   "title": "Winter Beforework at Tech Barcelona",
-   "url": "https://www.techbarcelona.com/event/winter-beforework-at-tech-barcelona/",
-   "published": "2026-12-07T08:40:15+00:00",
-   "text": "La entrada Winter Beforework at Tech Barcelona se publicó primero en Tech Barcelona ."
   }
  ]
 }
