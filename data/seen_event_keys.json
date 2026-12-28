@@ -1,8 +1,5 @@
 {
   "keys": {
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-26": "2026-08-24T09:33:46.317780+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/cinema-destiu-per-a-tota-la-familia|2026-08-29": "2026-08-24T09:33:46.317780+00:00",
-    "guia_bcn|https://guia.barcelona.cat/ca/agenda/99400713093|2026-08-29": "2026-08-24T09:33:46.317780+00:00",
     "guia_bcn|https://guia.barcelona.cat/ca/agenda/99400773689|2026-09-01": "2026-08-31T16:26:54.724627+00:00",
     "guia_bcn|https://guia.barcelona.cat/ca/agenda/99400772333|2026-09-01": "2026-08-31T16:26:54.724627+00:00",
     "guia_bcn|https://guia.barcelona.cat/ca/agenda/99400771979|2026-09-01": "2026-08-31T16:26:54.724627+00:00",
@@ -345,7 +342,12 @@
     "rss:hangar|https://hangar.org/ca/ultimes-noticies/felic-solstici-dhivern/|2026-12-25": "2026-12-21T18:19:28.800361+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-26": "2026-12-21T18:19:28.800361+00:00",
     "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-27": "2026-12-21T18:19:28.800361+00:00",
-    "cccb|https://www.cccb.org/ca/w/activitats/visita-el-mirador-del-cccb-2026|2026-12-27": "2026-12-21T18:19:28.800361+00:00"
+    "cccb|https://www.cccb.org/ca/w/activitats/visita-el-mirador-del-cccb-2026|2026-12-27": "2026-12-21T18:19:28.800361+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-29": "2026-12-28T19:32:02.871430+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-30": "2026-12-28T19:32:02.871430+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2026-12-31": "2026-12-28T19:32:02.871430+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2027-01-02": "2026-12-28T19:32:02.871430+00:00",
+    "cccb|https://www.cccb.org/ca/w/activitats/anem-al-circ|2027-01-03": "2026-12-28T19:32:02.871430+00:00"
   },
-  "updated_at": "2026-12-21T18:19:28.800561+00:00"
+  "updated_at": "2026-12-28T19:32:02.871761+00:00"
 }
