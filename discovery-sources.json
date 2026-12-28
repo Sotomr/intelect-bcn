@@ -12,7 +12,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-18",
+      "checked_date": "2026-12-28",
       "last_confirmed_future_event": "2027-01-11"
     },
     {
@@ -24,8 +24,8 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2026-12-29"
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2026-12-30"
     },
     {
       "organizer": "SaaS Founders Circle",
@@ -189,9 +189,9 @@
       ],
       "type": "organizer-calendar",
       "state": "unavailable",
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-28",
       "last_confirmed_future_event": null,
-      "access_note": "No future exact date was verified today; public web could not be loaded. Recheck public organiser or official ticketing."
+      "access_note": "No public future exact date verified; organizer website could not be loaded. Recheck public organizer channels without private-group scraping."
     },
     {
       "organizer": "Centre Cívic Guinardó · Xerrades de ciència",
@@ -559,6 +559,132 @@
       "checked_date": "2026-12-24",
       "last_confirmed_future_event": "2027-01-15",
       "access_note": "Prior organizer listed Jan 15 symposium on AI in universities; site not retrievable in today's search and external eligibility still unconfirmed. Source only."
+    },
+    {
+      "organizer": "Nits de Pàgines · Ateneu Barcelonès",
+      "url": "https://ateneubcn.cat/tertulies/nits_pagines/",
+      "themes": [
+        "young-led",
+        "reading",
+        "participant discussion"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-01-12",
+      "access_note": "Monthly club age 18–30, free for nonmembers, advance signup; only public date listings."
+    },
+    {
+      "organizer": "Casal de Barri Espai Antoni Miró Peris",
+      "url": "https://casalbarrieamp.org/agenda/club-de-lectura/",
+      "themes": [
+        "participant-led",
+        "reading",
+        "grassroots conversations"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-03-03",
+      "access_note": "Open, free, no signup. Exact dated events take precedence over general first-Wednesday description."
+    },
+    {
+      "organizer": "Biblioteca Emma Goldman · CGT Barcelona",
+      "url": "https://www.cgtbarcelona.org/club-de-lectura-emma-goldman/",
+      "themes": [
+        "political ideas",
+        "reading",
+        "monthly community"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-01-20",
+      "access_note": "First meeting publicly announced with no preregistration or prior knowledge required. Future sessions not yet dated."
+    },
+    {
+      "organizer": "Can Gili Nou · Píndoles del Saber",
+      "url": "https://ajuntament.barcelona.cat/casalsdebarri/ca/casal-de-barri-vila-olimpica-can-gili-nou/agenda",
+      "themes": [
+        "science",
+        "grassroots conversations",
+        "participatory debates"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-01-21",
+      "access_note": "Free debate on science fiction; registration with venue. Check exact future topic and date."
+    },
+    {
+      "organizer": "El Sortidor · Vermut d’opinió",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/debat-vermut-d-opinio_99400741332.html",
+      "themes": [
+        "grassroots conversations",
+        "participatory debates"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-02-20",
+      "access_note": "Jan 16 and Feb 20 confirmed, free reservation; specific speakers/topics not announced."
+    },
+    {
+      "organizer": "Museu Picasso · Recórrer la ciutat",
+      "url": "https://museupicassobcn.cat/actualitat/activitat/recorrer-la-ciutat",
+      "themes": [
+        "architecture",
+        "art history",
+        "guided expert visits"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-03-02",
+      "access_note": "€5 guided visits; meeting point supplied before each visit. Verify booking and date, not just exhibition dates."
+    },
+    {
+      "organizer": "AI Safety Barcelona",
+      "url": "https://www.aisafetybcn.org/events",
+      "themes": [
+        "AI",
+        "AI safety and governance",
+        "student and early-career research"
+      ],
+      "type": "organizer-calendar",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": null,
+      "access_note": "Public talks and group research; January AGI fellowship application deadline Dec 30 but cohort times and venue unconfirmed. Keep source-only; no dated fellowship row."
+    },
+    {
+      "organizer": "UPC Statistics and Operations Research Seminar",
+      "url": "https://eio.upc.edu/en/seminar/seminar-deio-2027",
+      "themes": [
+        "mathematics",
+        "statistics",
+        "optimization",
+        "research"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-02-08",
+      "access_note": "Jan 22 and Feb 8 name speakers and campus rooms; topics and external eligibility remain unknown, no event cards."
+    },
+    {
+      "organizer": "Escola Europea d’Humanitats",
+      "url": "https://escolaeuropeadhumanitats.com/trobades/ciencia-politica-i-ciutadania/",
+      "themes": [
+        "economics",
+        "public policy",
+        "AI and society"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-28",
+      "last_confirmed_future_event": "2027-02-18",
+      "access_note": "Feb 17–18 meeting at Palau Macaya, Feb 18 17:00 algorithmic public-benefits panel. Outside 45-day horizon, booking scope pending. Deduplicate with venue."
     }
   ]
 }
