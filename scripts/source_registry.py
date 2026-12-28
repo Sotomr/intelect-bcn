@@ -20,6 +20,11 @@ def load_registry(path=REGISTRY):
         rows = json.loads(Path(path).read_text(encoding="utf-8"))["sources"]
     except FileNotFoundError:
         return []
+    return check_rows(rows)
+
+
+def check_rows(rows):
+    """The enabled rows of a registry list, refusing anything ambiguous."""
     seen_ids, seen_names, out = set(), set(), []
     for row in rows:
         if not row.get("enabled", True):

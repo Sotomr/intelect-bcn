@@ -94,3 +94,32 @@ en esdeveniment per si sol, i ho publica a `leads.json`:
 
 L'agent editorial les llegeix a cada execució, comprova cada enllaç a la web de
 l'organitzador i només llavors afegeix l'esdeveniment.
+
+## Descobriment automàtic de fonts
+
+`scripts/discover_sources.py` s'executa abans del robot, 4 cops al dia, i busca
+organitzadors que encara no són a `data/sources.json`. Els treu de:
+
+- `discovery-sources.json` (branca `intelect-editorial`), on l'agent editorial
+  apunta cada organitzador nou que troba amb les cerques obertes;
+- els organitzadors dels esdeveniments de `editorial-events.json`;
+- els enllaços de `leads.json`.
+
+Per a cada web nova busca un feed que un adaptador genèric sàpiga llegir
+(calendari de Luma, enllaç `.ics`, API de The Events Calendar, JSON-LD `Event` a
+la pàgina o a les pàgines de detall), en fa una fila de registre i la prova.
+
+- **Prova** (`probing`): un cop al dia. Ha de donar actes futurs amb hora i que
+  encaixin amb el perfil (`taste` de `data/profile.json`).
+- **Promoguda** (`promoted`): després de 3 dies bons entra a les fonts del robot
+  (`discovery.json` → `sources`, que `refresh_public_feed.py --discovered` hi
+  afegeix). Si menys del 60 % dels actes encaixen amb el perfil, la fila porta un
+  filtre de temes. Ids `auto-…`; no obren alertes.
+- **Retirada** (`dropped`): 6 execucions seguides fallant o 21 dies sense actes.
+- **Sense feed / bloquejada / irrellevant** (`no_feed`, `blocked`, `irrelevant`):
+  es torna a provar al cap de 30 dies. L'agent editorial revisa a mà les
+  `no_feed` i `blocked`.
+
+Tot queda a `discovery.json` a la branca `intelect-feed`. Per fixar una font
+descoberta per sempre (o afinar-la), copia la seva fila a `data/sources.json` amb
+un id sense `auto-`.

@@ -283,6 +283,8 @@ def alerts(health):
     """Sources that need a human: failing repeatedly, or silently emptied."""
     out = []
     for sid, s in sorted(health["sources"].items()):
+        if sid.startswith("auto-"):
+            continue  # discovered sources are demoted automatically, never reported
         counts = s.get("counts") or []
         typical = statistics.median(counts[:-1]) if len(counts) > 4 else 0
         if s.get("consecutive_failures", 0) >= ALERT_AFTER_FAILURES:

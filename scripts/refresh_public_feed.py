@@ -78,6 +78,29 @@ for _sid in DISABLED:
     POLICY.pop(_sid, None)
 # Endpoints the collector may open: every listing, plus detail pages of jsonld_detail sources.
 FETCH_ALLOW = [(row[1], row[2]) for row in POLICY.values()] + _generic.detail_fetch_rows(_REGISTRY)
+
+
+def add_registry(rows):
+    """Join sources found by scripts/discover_sources.py (ids "auto-…") for this run.
+
+    They pass the same registry checks, may not reuse a built-in id or organizer,
+    and the profile can still switch them off.
+    """
+    names = {r[0] for r in POLICY.values()}
+    added = []
+    for sid, policy in _generic.policy_rows(rows).items():
+        if not sid.startswith("auto-") or sid in POLICY or policy[0] in names or sid in DISABLED:
+            continue
+        POLICY[sid] = policy
+        SOURCES_BY_NAME[policy[0]] = sid
+        names.add(policy[0])
+        added.append(next(r for r in rows if r["id"] == sid))
+    _REGISTRY.extend(added)
+    FETCH_ALLOW.extend((POLICY[r["id"]][1], POLICY[r["id"]][2]) for r in added)
+    FETCH_ALLOW.extend(_generic.detail_fetch_rows(added))
+    return [r["id"] for r in added]
+
+
 EMPTY_CONFIRMS = set()  # No current parser attests that an empty listing is authoritative.
 INFO_FAILURE = {"unavailable", "partial", "scope_miss", "validation_rejected"}
 
@@ -159,12 +182,12 @@ def register_url(value, sid):
     return ""
 
 
-def fetch_document(url, *, json_data=False, calendar_data=False):
+def fetch_document(url, *, json_data=False, calendar_data=False, allow=None):
     """Check exact allowlisted endpoints and robots; never follow redirects."""
     u = normal_url(url, keep_query=True, max_len=2000)  # open-data queries are long
     if not u or not any(
             u.hostname == host and re.fullmatch(path, u.path)
-            for host, path in FETCH_ALLOW):
+            for host, path in (FETCH_ALLOW if allow is None else allow)):
         raise ValueError("outside public feed endpoint allowlist")
     if not robots_allowed(url):
         raise ValueError("robots policy prohibits this organizer endpoint")
@@ -559,9 +582,14 @@ def main():
     parser.add_argument("--report", type=Path, help="Where to write a Markdown health report")
     parser.add_argument("--validate", type=Path, help="Validate the feed only, no network")
     parser.add_argument("--validate-health", type=Path, help="With --validate: also check source-health.json")
+    parser.add_argument("--discovered", type=Path,
+                        help="discovery.json: promoted sources from scripts/discover_sources.py")
     parser.add_argument("--days", type=int, default=120)
     parser.add_argument("--no-link-check", action="store_true")
     args = parser.parse_args()
+    if args.discovered and args.discovered.exists():
+        added = add_registry(_generic.load_registry(args.discovered))
+        print(f"Discovered sources joined: {len(added)}")
     if args.validate:
         out = load_feed_bytes(args.validate.read_bytes())
         print(f"Valid feed: {len(out['events'])} events, {len(out['sources'])} sources, {out['status']}")
