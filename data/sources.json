@@ -583,6 +583,18 @@
       "event_path": "/[A-Za-z0-9-]{6,60}/?",
       "exclude": "drug|gene|genes|baby|sexual|attraction|ayahuasca|brain|cervell|cerebro|health",
       "note": "Bar lectures with Q&A (en/ca). Their website dropped its JSON-LD in Dec 2026; the Luma calendar is the organiser's own ticketing. Health and psychology topics excluded."
+    },
+    {
+      "id": "itnig",
+      "organizer": "Itnig",
+      "adapter": "jsonld_detail",
+      "url": "https://itnig.net/events/",
+      "event_host": "itnig.net",
+      "event_path": "/events/[0-9a-f-]{36}/?",
+      "detail_link_regex": "/events/[0-9a-f-]{36}/?$",
+      "max_details": 40,
+      "barcelona_only": true,
+      "note": "Public events listing + schema.org Event on each page. The ICS under /api/ is disallowed by robots.txt (Python's parser lets the earlier 'Allow: /' win, Google's longest-match rule does not), so it is not used. Upcoming events sit within the first ~40 links."
     }
   ]
 }

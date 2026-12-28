@@ -57,7 +57,6 @@ POLICY = {
     "crm": ("Centre de Recerca Matemàtica", "www.crm.cat", r"/(?:events-calendar|[a-z0-9-]+)/?", "www.crm.cat", r"/[a-z0-9-]+/?"),
     "villa-urania": ("Vil·la Urània", "ajuntament.barcelona.cat", r"/ccivics/vil\.laurania/l/13/4320/activitats-de-divulgacio-cientifica/?",
                      "ajuntament.barcelona.cat", r"/ccivics/vil\.laurania/p/\d+(?:/[a-z0-9-]+)?/?"),
-    "itnig": ("Itnig", "itnig.net", r"/api/events/calendar/?", "itnig.net", r"/events/(?:ev_\d+|[\da-fA-F-]{36})/?"),
     "cccb": ("CCCB", "www.cccb.org", r"/ca/(?:calendari|w/activitats/[A-Za-z0-9-]+)/?", "www.cccb.org", r"/ca/w/activitats/[A-Za-z0-9-]+/?"),
     "iccub": ("ICCUB", "icc.ub.edu", r"/(?:events|event/[a-z0-9-]+)/?", "icc.ub.edu", r"/event/[a-z0-9-]+/?"),
 }
@@ -190,6 +189,15 @@ def fetch_document(url, *, json_data=False, calendar_data=False):
     return doc
 
 
+def longest_match(rp):
+    """Python's parser applies the first matching rule; robots.txt (RFC 9309, Google)
+    applies the most specific one. With "Allow: /" before "Disallow: /api/", the stdlib
+    would allow /api/. Sorting each group's rules longest-first gives the standard result."""
+    for entry in list(rp.entries) + ([rp.default_entry] if rp.default_entry else []):
+        entry.rulelines.sort(key=lambda r: (len(r.path), r.allowance), reverse=True)  # tie: allow wins
+    return rp
+
+
 @lru_cache(maxsize=256)
 def _robots(netloc):
     """One robots.txt read per host and run (not one per page)."""
@@ -204,7 +212,7 @@ def _robots(netloc):
     for attempt in range(3):
         try:
             rp.parse(get(f"https://{netloc}/robots.txt", timeout=8).splitlines())
-            return rp
+            return longest_match(rp)
         except HTTPError as err:
             if err.code in (404, 410):
                 return None

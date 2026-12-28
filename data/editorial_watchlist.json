@@ -715,6 +715,34 @@
    "url": "https://phenomena-experience.com/index?pag=cartelera",
    "channel": "",
    "group": "cinema"
+  },
+  {
+   "name": "Casa Amèrica Catalunya",
+   "about": "Debates on Latin American politics with named speakers, and cinema sessions with conversation (sometimes at Cinemes Girona). Listing shows 'Dia / Hora: dd/mm/yyyy'.",
+   "url": "https://www.americat.barcelona/ca/agenda",
+   "channel": "",
+   "group": "ideas"
+  },
+  {
+   "name": "Representació de la Comissió Europea a Barcelona",
+   "about": "EU policy presentations and dialogues at Aula Europa (Pg. de Gràcia 90). Often by invitation; include only open ones.",
+   "url": "https://barcelona.spain.representation.ec.europa.eu/noticies-i-esdeveniments/esdeveniments_ca",
+   "channel": "",
+   "group": "ideas"
+  },
+  {
+   "name": "Biennal Ciutat i Ciència",
+   "about": "City science biennial, 23–28 Feb 2027 ('Ciència i democràcia': AI and democracy, geopolitics of science). Add the best sessions when the programme is published.",
+   "url": "https://www.biennalciutaticiencia.barcelona/ca",
+   "channel": "",
+   "group": "science"
+  },
+  {
+   "name": "CRM Lecture Series on Mathematics of Machine Learning",
+   "about": "Open lectures at UB Edifici Històric; Andrea Agazzi due in February 2027, date TBA.",
+   "url": "https://www.crm.cat/lecture-series-on-mathematics-of-machine-learning/",
+   "channel": "",
+   "group": "science"
   }
  ],
  "known_venues": {

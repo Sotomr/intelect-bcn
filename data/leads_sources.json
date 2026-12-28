@@ -19,5 +19,19 @@
     "organizer": "AI Safety Barcelona",
     "url": "https://aisafetybcn.substack.com/feed",
     "page": "https://aisafetybcn.substack.com/"
+  },
+  {
+    "id": "racab-news",
+    "kind": "rss",
+    "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+    "url": "https://www.racab.cat/feed/",
+    "page": "https://www.racab.cat/"
+  },
+  {
+    "id": "icip-news",
+    "kind": "rss",
+    "organizer": "ICIP (Institut Català Internacional per la Pau)",
+    "url": "https://www.icip.cat/ca/feed/",
+    "page": "https://www.icip.cat/ca/agenda/"
   }
 ]

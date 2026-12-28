@@ -186,3 +186,12 @@ def test_cccb_reservation_narrow_public_validation_keeps_occurrence_identity():
     new = f.update(scan([{**row, "registration":spanish}], **{sid:"ok"}), old, NOW, 45)
     assert f.validate(new)["events"][0]["registration_url"] == spanish
     assert old["events"][0]["id"] == new["events"][0]["id"]
+
+
+def test_robots_most_specific_rule_wins():
+    from urllib.robotparser import RobotFileParser
+    rp = RobotFileParser()
+    rp.parse(["User-agent: *", "Allow: /", "Disallow: /api/"])
+    rp = f.longest_match(rp)
+    assert not rp.can_fetch("IntelectBCN-Radar/1.0", "https://itnig.net/api/events/calendar/")
+    assert rp.can_fetch("IntelectBCN-Radar/1.0", "https://itnig.net/events/abc/")

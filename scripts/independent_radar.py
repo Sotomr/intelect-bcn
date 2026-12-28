@@ -489,7 +489,9 @@ CCCB_SESSION = re.compile(r"(\d{1,2})\s+(?:de\s+|d['’])?([a-z]+)(?:\s+(?:de\s+
 CCCB_ONLY_HOURS = re.compile(r"^\s*([01]?\d|2[0-3])[:.]([0-5]\d)(?:\s*h)?(?:\s*-\s*([01]?\d|2[0-3])[:.]([0-5]\d))?")
 
 
-def cccb_calendar(doc, base, start, end):
+def cccb_calendar(doc, base, start, end, screenings=False):
+    """Talks and debates; with screenings=True, the Xcèntric film sessions instead
+    (kept later only when the filmmaker is present)."""
     month, rows = None, []
     for node in doc.find_all(["h2", "div"]):
         if node.name == "h2":
@@ -509,7 +511,10 @@ def cccb_calendar(doc, base, start, end):
             title = clean(a.get("title")) or txt(a.select_one(".agenda-card-title"))
             label = fold(txt(a.select_one(".agenda-card-pretitle")))
             url = absolute(base, a.get("href"))
-            if (title and url and CCCB_KEEP.search(label) and not CCCB_SKIP.search(label)
+            if screenings:
+                if title and url and "xcentric" in label:
+                    rows.append((d, title, url))
+            elif (title and url and CCCB_KEEP.search(label) and not CCCB_SKIP.search(label)
                     and "tertulia atomica" not in fold(title)):
                 rows.append((d, title, url))
     return list(dict.fromkeys(rows))
@@ -533,9 +538,11 @@ def cccb_session(doc, day):
 
 def from_cccb(start, end):
     base = "https://www.cccb.org/ca/calendari"
-    rows = cccb_calendar(read(base), base, start, end)
+    calendar = read(base)
+    rows = cccb_calendar(calendar, base, start, end)
+    films = set(cccb_calendar(calendar, base, start, end, screenings=True)[:20])
     pages, records, failures = {}, [], 0
-    for d, title, url in rows[:70]:
+    for d, title, url in rows[:70] + sorted(films):
         if url not in pages:
             pages[url] = None
             for attempt in range(2):
@@ -550,6 +557,9 @@ def from_cccb(start, end):
         doc = pages[url]
         if doc is None:
             continue
+        if (d, title, url) in films and not re.search(r"amb la presencia|en presencia|amb el cineasta|amb la cineasta|col.loqui",
+                                                       fold(txt(doc))):
+            continue  # an ordinary screening, not a session with the filmmaker
         hh, until = cccb_session(doc, d)
         if hh and (e := make("CCCB", title, url, d, time=hh, end_time=until if until > hh else "",
                              venue="CCCB", evidence="official CCCB calendar + activity timetable")):
@@ -790,8 +800,10 @@ def from_iccub(start, end):
         except (OSError, ValueError):
             missed += 1
             continue
-        if not place or re.search(r"online|zoom|virtual|webinar", place, re.I):
-            continue  # In-person only.
+        hybrid = re.search(r"room|sala|aula|floor|planta|facultat|faculty|building|edifici|pere pascual", place or "", re.I)
+        if not place or (re.search(r"online|zoom|virtual|webinar", place, re.I) and not hybrid):
+            continue  # In-person only; "Room 540 and via Zoom" is in person too.
+        place = re.sub(r",?\s*(?:and\s+)?(?:via|on|by)\s+zoom\b.*$", "", place, flags=re.I).strip(" ,")
         room = re.sub(r",?\s*physics faculty\s*$", "", place, flags=re.I).strip(" ,")
         venue = (f"Facultat de Física UB, {room}"
                  if re.search(r"physics faculty|facultat de f|pere pascual|aula magna enric|fontser", place, re.I) else place)
@@ -877,7 +889,6 @@ def builtin_jobs(start, end):
     jobs["cafes-ub"] = ("https://lanitdelarecerca.cat/", partial(from_cafes_ub, start, end))
     jobs["icrea"] = (ICREA_AGENDA, partial(from_icrea, start, end))
     jobs["crm"] = (CRM_AGENDA, partial(from_crm, start, end))
-    jobs["itnig"] = (ITNIG_CALENDAR, partial(from_itnig, start, end))
     jobs["cccb"] = ("https://www.cccb.org/ca/calendari", partial(from_cccb, start, end))
     jobs["iccub"] = (ICCUB_EVENTS, partial(from_iccub, start, end))
     return jobs
