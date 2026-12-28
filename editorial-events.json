@@ -1,8 +1,118 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Madrid",
-  "generated_at": "2026-12-24T07:39:52.982Z",
+  "generated_at": "2026-12-28T07:45:09.367Z",
   "events": [
+    {
+      "id": "ai-engineers-317751307",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "end_time": "22:00",
+      "title": "AI Engineers Barcelona · trobada de builders",
+      "organizer": "AI Engineers Barcelona",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "Alice Secret Garden",
+        "address": "Carrer de Pau Claris, 90",
+        "area": "Dreta de l'Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "RSVP; preu i consumició no especificats.",
+      "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317751307/?eventOrigin=group_upcoming_events",
+      "language": "",
+      "verified_on": "2026-12-28"
+    },
+    {
+      "id": "socrates-2026-12-29-es",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "end_time": "21:00",
+      "title": "Sócrates Café · conversa filosòfica en castellà",
+      "organizer": "Socrates Café Barcelona",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Cafè de l'Òpera",
+        "address": "La Rambla, 74",
+        "area": "El Gòtic",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Cal RSVP; consumició de pagament, sense preu de tiquet anunciat.",
+      "summary": "Els participants proposen i voten el tema, i en parlen amb el mètode socràtic. Màxim 25 persones; inscripcions fins a les 19:20. Places no confirmades.",
+      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/vprxwtyjcqbmc/",
+      "language": "Castellano",
+      "verified_on": "2026-12-28"
+    },
+    {
+      "id": "socrates-2026-12-30-en",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "end_time": "21:00",
+      "title": "Socrates Café · conversa filosòfica en anglès",
+      "organizer": "Socrates Café Barcelona",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "The Central House Barcelona Gracia",
+        "address": "Carrer de Còrsega, 302",
+        "area": "Esquerra de l'Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Cal RSVP; preu de tiquet no anunciat.",
+      "summary": "Conversa en anglès amb tema escollit pels participants. No cal formació acadèmica de filosofia. Inscripcions del 28/12 a les 19:30 fins al 30/12 a les 19:30; places no confirmades.",
+      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/cnhhztyjcqbnc/",
+      "language": "English",
+      "verified_on": "2026-12-28"
+    },
+    {
+      "id": "ai-engineers-317544006",
+      "date": "2027-01-04",
+      "time": "19:00",
+      "end_time": "22:00",
+      "title": "AI Engineers Barcelona · trobada de builders",
+      "organizer": "AI Engineers Barcelona",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "Alice Secret Garden",
+        "address": "Carrer de Pau Claris, 90",
+        "area": "Dreta de l'Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "RSVP; preu i consumició no especificats.",
+      "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317544006/?eventOrigin=group_upcoming_events",
+      "language": "",
+      "verified_on": "2026-12-28"
+    },
+    {
+      "id": "iguana-2027-01-08",
+      "date": "2027-01-08",
+      "time": "18:00",
+      "end_time": "",
+      "title": "Cinefòrum del Col·lectiu Iguana",
+      "organizer": "Col·lectiu Iguana · Vil·la Urània",
+      "kind": "cineforo",
+      "topic": "Cine y cultura",
+      "venue": {
+        "name": "Centre Cívic Vil·la Urània",
+        "address": "Carrer de Saragossa, 29",
+        "area": "El Putxet i el Farró",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció; des del 28/12 a les 10 h.",
+      "summary": "Trobada mensual d’un grup veïnal aficionat al cinema d’autor per veure una pel·lícula en companyia. Títol de la pel·lícula encara no anunciat.",
+      "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72355",
+      "language": "",
+      "verified_on": "2026-12-28"
+    },
     {
       "id": "macaya-2027-01-11-utopies",
       "date": "2027-01-11",
@@ -26,6 +136,28 @@
       "verified_on": "2026-12-24"
     },
     {
+      "id": "ai-engineers-317191068",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "end_time": "22:00",
+      "title": "AI Engineers Barcelona · trobada de builders",
+      "organizer": "AI Engineers Barcelona",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "Alice Secret Garden",
+        "address": "Carrer de Pau Claris, 90",
+        "area": "Dreta de l'Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "RSVP; preu i consumició no especificats.",
+      "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
+      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317191068/?eventOrigin=group_upcoming_events",
+      "language": "",
+      "verified_on": "2026-12-28"
+    },
+    {
       "id": "escola-pensament-2027-01-12-ribas",
       "date": "2027-01-12",
       "time": "18:30",
@@ -46,6 +178,28 @@
       "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibvilapicina/activitats/xerrada-la-conspiracio-dels-astres-ignasi-ribas-99400787902",
       "language": "",
       "verified_on": "2026-12-24"
+    },
+    {
+      "id": "nits-pagines-2027-01-12",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Les nits blanques · Nits de Pàgines",
+      "organizer": "Nits de Pàgines · Ateneu Barcelonès",
+      "kind": "lectura",
+      "topic": "Literatura",
+      "venue": {
+        "name": "Ateneu Barcelonès · Sala Montserrat Roig",
+        "address": "Carrer de la Canuda, 6",
+        "area": "El Gòtic",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït per a socis i no socis; inscripció prèvia.",
+      "summary": "Club de lectura de 18 a 30 anys impulsat per estudiants universitàries. Aquesta sessió debat Les nits blanques de Dostoievski; consulta el procediment d’inscripció al web del grup.",
+      "url": "https://ateneubcn.cat/activitats/les-nits-blanques-club-de-lectura-jove-nits-de-pagines/",
+      "language": "",
+      "verified_on": "2026-12-28"
     },
     {
       "id": "macaya-2027-01-12-cohesio",
@@ -90,6 +244,28 @@
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
       "language": "",
       "verified_on": "2026-12-24"
+    },
+    {
+      "id": "eamp-2027-01-13",
+      "date": "2027-01-13",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "Club de lectura autogestionat · Mar de fons",
+      "organizer": "Casal de Barri Espai Antoni Miró Peris",
+      "kind": "lectura",
+      "topic": "Literatura",
+      "venue": {
+        "name": "Casal de Barri Espai Antoni Miró Peris",
+        "address": "Plaça de Carme Montoriol, 10",
+        "area": "El Clot",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · no cal inscripció.",
+      "summary": "Club obert que tria els llibres entre les persones participants i rota la moderació. Lectura d’aquesta sessió: Mar de fons, de Maylis de Kerangal.",
+      "url": "https://casalbarrieamp.org/agenda/club-de-lectura/",
+      "language": "",
+      "verified_on": "2026-12-28"
     },
     {
       "id": "aicampus-2027-01-13-friis-jensen",
@@ -157,6 +333,28 @@
       "verified_on": "2026-12-24"
     },
     {
+      "id": "sortidor-vermut-2027-01-16",
+      "date": "2027-01-16",
+      "time": "11:00",
+      "end_time": "13:00",
+      "title": "Vermut d’opinió",
+      "organizer": "Centre Cívic El Sortidor · Coordinadora d’Entitats del Poble-sec",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Centre Cívic El Sortidor",
+        "address": "Plaça del Sortidor, 12",
+        "area": "Poble-sec",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït; inscripció prèvia i aforament limitat.",
+      "summary": "Una persona convidada planteja un tema i obre una conversa amb el públic al voltant d’un vermut. El tema concret i la persona convidada encara no s’han publicat.",
+      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/debat-vermut-d-opinio_99400741332.html",
+      "language": "",
+      "verified_on": "2026-12-28"
+    },
+    {
       "id": "biblioteques-99400792967-2027-01-18",
       "title": "Desconfiança, semblança i engany visual en temps d’IA",
       "organizer": "Biblioteques de Barcelona · Què és real?",
@@ -176,6 +374,28 @@
         "lat": null,
         "lng": null
       }
+    },
+    {
+      "id": "picasso-pavello-2027-01-19",
+      "date": "2027-01-19",
+      "time": "16:30",
+      "end_time": "",
+      "title": "Recórrer la ciutat · visita comentada al Pavelló de la República",
+      "organizer": "Museu Picasso · El Globus Vermell",
+      "kind": "charla",
+      "topic": "Cine y cultura",
+      "venue": {
+        "name": "Pavelló de la República",
+        "address": "Avinguda de Cardenal Vidal i Barraquer, 34–36",
+        "area": "La Vall d'Hebron",
+        "lat": null,
+        "lng": null
+      },
+      "price": "5 € general; reserva. Places no confirmades.",
+      "summary": "Visita guiada que situa Picasso en el context de l’arquitectura del Pavelló. El museu comunicarà el punt de trobada el dia abans; no és una conferència a les sales del Picasso.",
+      "url": "https://museupicassobcn.cat/actualitat/activitat/recorrer-la-ciutat",
+      "language": "Català",
+      "verified_on": "2026-12-28"
     },
     {
       "id": "biblioteques-99400792971-2027-01-19",
@@ -219,6 +439,28 @@
       "url": "https://lleialtat.cat/pensament2026/",
       "language": "",
       "verified_on": "2026-12-24"
+    },
+    {
+      "id": "cgt-emma-goldman-2027-01-20",
+      "date": "2027-01-20",
+      "time": "18:00",
+      "end_time": "19:30",
+      "title": "Club de lectura Emma Goldman · primera trobada",
+      "organizer": "CGT Barcelona · Biblioteca Emma Goldman",
+      "kind": "lectura",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Biblioteca Emma Goldman",
+        "address": "Carrer de Pare Laínez, 18–24, àtic",
+        "area": "Gràcia",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Sense inscripció prèvia; preu no especificat.",
+      "summary": "Espai mensual per llegir i discutir textos sobre anarquisme, anarcosindicalisme i feminisme. Primera trobada sobre Emma Goldman; no calen coneixements previs.",
+      "url": "https://www.cgtbarcelona.org/club-de-lectura-emma-goldman/",
+      "language": "",
+      "verified_on": "2026-12-28"
     },
     {
       "id": "collaboratorium-2027-01-21-chemotaxis",
@@ -285,6 +527,28 @@
       "url": "https://www.aicampus.barcelona/es/program/cuando-todos-pueden-programar-democratizar-el-codigo-sin-morir-en-el-intento-2027-01-21",
       "language": "Castellano",
       "verified_on": "2026-12-24"
+    },
+    {
+      "id": "can-gili-2027-01-21-cienciaficcio",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Quanta ciència s’amaga darrere de la ciència-ficció?",
+      "organizer": "Casal de Barri Can Gili Nou · Píndoles del Saber",
+      "kind": "dialogo",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Casal de Barri Comunitari Vila Olímpica – Can Gili Nou",
+        "address": "Carrer del Taulat, 3–5",
+        "area": "El Poblenou",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció al casal.",
+      "summary": "Aguas Rodríguez i Judith Sánchez condueixen un debat sobre com els descobriments científics alimenten la ficció i com aquesta imagina futurs possibles.",
+      "url": "https://guia.barcelona.cat/detall/debat-quanta-ciencia-s-amaga-darrera-de-la-ciencia-ficcio_99400793909.html",
+      "language": "",
+      "verified_on": "2026-12-28"
     },
     {
       "id": "guinardo-telescopi-20270121",
@@ -413,6 +677,28 @@
         "lat": 41.41607687588995,
         "lng": 2.1733610333293782
       }
+    },
+    {
+      "id": "eamp-2027-02-03",
+      "date": "2027-02-03",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "Club de lectura autogestionat",
+      "organizer": "Casal de Barri Espai Antoni Miró Peris",
+      "kind": "lectura",
+      "topic": "Literatura",
+      "venue": {
+        "name": "Casal de Barri Espai Antoni Miró Peris",
+        "address": "Plaça de Carme Montoriol, 10",
+        "area": "El Clot",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït · no cal inscripció.",
+      "summary": "Debat de lectura amb elecció col·lectiva dels llibres i moderació rotativa. Llibre de febrer pendent d’anunci.",
+      "url": "https://casalbarrieamp.org/agenda/club-de-lectura/",
+      "language": "",
+      "verified_on": "2026-12-28"
     },
     {
       "id": "orlandai-2027-02-03-ia-desordres",
