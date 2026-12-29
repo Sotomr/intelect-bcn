@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T21:35:29.935533+00:00",
+ "generated_at": "2026-12-29T00:07:22.965986+00:00",
  "sources": {
   "scfis-news": "ok",
   "tech-barcelona": "ok",
-  "ai-safety-bcn-substack": "ok"
+  "ai-safety-bcn-substack": "failed",
+  "racab-news": "ok",
+  "icip-news": "ok"
  },
  "leads": [
   {
@@ -18,6 +20,66 @@
    "text": "La Societat Catalana de Física us desitja bon Nadal i bon Any Nou 2027, amb una de les imatges precioses que ens ha regalat aquest any 2026 que s’acaba. Ara fa 5 anys el telescopi espacial JWST va ser llançat a l’espai, i des de llavors explora l’Univers des d’uns 1.5 milions de quilòmetres de distància, en el punt de Lagrange L2. Aquesta imatge presa recentment és del cúmul de galàxies MACS J0454.1-0300, que ha estat batejat com la Casa de Miralls Còsmica, i ens el mostra tal com es veu amb ulls sensibles a l’infraroig proper, utilitzant filtres que van de 0.9 a 4.5 micròmetres de longitud d’ona. Crèdits de la imatge: ESA/Webb, NASA & CSA, L. Furtak, S. Fujimoto Si en voleu saber més ... Les galàxies el·líptiques que veiem blanques amb aquests filtres són les del cúmul massiu, a un decalatge al roig de 0.55 (la longitud d’ona de la seva llum s’ha expandit per un factor 1.55 en el viatge cap a nosaltres), que fa de gran deflector gravitatori de la llum que ve del seu darrere. Les galàxies que veiem de color carbassa són un grup de 6 galàxies a un decalatge de 2.9, vistes quan l’Univers tenia poc més de 2 mil milions d’anys (actualment en té 14 mil milions). Si ens hi fixem bé, veur"
   },
   {
+   "id": "e519e214cccfbd332d1b",
+   "kind": "rss",
+   "source_id": "icip-news",
+   "organizer": "ICIP (Institut Català Internacional per la Pau)",
+   "title": "Educar en el pensament crític: l’ICIP promou el diàleg entre joves a les aules",
+   "url": "https://www.icip.cat/ca/educar-en-el-pensament-critic-licip-promou-el-dialeg-entre-joves-a-les-aules/",
+   "published": "2026-12-23T09:50:44+00:00",
+   "text": "El projecte Diàlegs democràtics ha implicat alumnat de secundària en espais de diàleg sobre els riscos i les oportunitats de les xarxes socials i la intel·ligència artificial Fomentar el pensament crític, l’alfabetització mediàtica i el debat entre el jovent és l’objectiu del projecte Diàlegs Democràtics , impulsat per l’associació Verificat, amb el suport de l’ICIP i del Centre d’Estudis de Temes Contemporanis de la Generalitat de Catalunya. El projecte s’ha desenvolupat durant els mesos d’octubre i novembre de 2026 en sis centres educatius i ha permès situar la veu dels i les adolescents al centre de la reflexió crítica sobre l’entorn digital, concretament sobre l’impacte de les xarxes socials i la intel·ligència artificial. La iniciativa ha comptat amb la participació de 84 alumnes d’ESO i Batxillerat de Barcelona, Badalona, Sant Cugat del Vallès i Molins de Rei, els quals han treballat a partir d’una metodologia que combina sessions d’alfabetització mediàtica, recerca amb suport de la intel·ligència artificial i diàlegs socràtics. Al llarg de quatre sessions, els i les estudiants han après a contrastar fonts, investigar i construir arguments fonamentats , en un espai de debat q"
+  },
+  {
+   "id": "8385ce0e5d17f44f2fc2",
+   "kind": "rss",
+   "source_id": "racab-news",
+   "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+   "title": "Dijous 21 de Gener. Treball de torn: «Hidrogen: solució energètica o falsa esperança?»",
+   "url": "https://www.racab.cat/dijous-21-de-gener-treball-de-torn-dels-meteorits-i-lorigen-de-la-vida-a-la-quimica-industrial/",
+   "published": "2026-12-22T17:19:13+00:00",
+   "text": "Dijous 21 de gener de 2027 a les 18:30h tindrà lloc a l’Acadèmia la lectura del treball de torn “ Hidrogen: solució energètica o falsa esperança? ” (Treball de torn. Secció 6ª Tecnologia), a càrrec de l’acadèmic Excm. Sr. Jordi Llorca. L’hidrogen s’ha situat al centre del debat sobre la transició energètica i la descarbonització de l’economia. Les seves propietats, especialment la seva elevada densitat energètica per unitat de massa i el fet que el seu ús només generi aigua, el converteixen en un vector energètic amb un potencial considerable. Tanmateix, cal preguntar-se si les expectatives que s’han dipositat en aquesta tecnologia estan justificades des d’un punt de vista científic, tecnològic, econòmic i ambiental. Aquest treball analitza les diferents vies de producció de l’hidrogen, des dels processos convencionals basats en combustibles fòssils fins a l’electròlisi de l’aigua utilitzant electricitat d’origen renovable, així com les seves implicacions ambientals i energètiques. També s’examinen els principals reptes associats al seu emmagatzematge, transport i conversió en energia útil. Així mateix, es discuteixen les aplicacions en què l’hidrogen pot aportar un valor diferenci"
+  },
+  {
+   "id": "5f15e7948836b48e6225",
+   "kind": "rss",
+   "source_id": "racab-news",
+   "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+   "title": "L’acadèmic Lluís Torner nou conseller delegat del Munich Quantum Valley",
+   "url": "https://www.racab.cat/lacademic-lluis-torner-nou-conseller-delegat-del-munich-quantum-valley/",
+   "published": "2026-12-22T17:03:15+00:00",
+   "text": "El 17 de desembre de 2026 es va signar el contracte que incorpora Lluís Torner com a nou conseller delegat del Munich Quantum Valley, en un acte amb la presència dels ministres bavaresos de Ciència (Markus Blume) i Economia (Tobias Gotthardt), i de la presidenta del comitè executiu de l’entitat, Claudia Felser. Lluí Torner és catedràtic de la UPC des del 2000, Torner va fundar i dirigir fins al 2024 l’ICFO a Barcelona, que sota el seu lideratge va assolir uns 400 treballadors, més de 50 ajuts de l’ERC, dotze spin-offs i participació en programes europeus com el Quantum Technologies Flagship. El nomenament arriba en un moment clau perquè, a partir del 2027, l’organització vol passar de la recerca cap a la transferència, l’escalat i l’ús industrial. Com a CEO, liderarà l’estratègia, les infraestructures, les aliances internacionals i industrials i la captació de fons públics i privats. Torner defensa construir una economia quàntica sòlida des d’un ecosistema d’innovació actiu. El govern de Baviera avala el fitxatge —Blume el va qualificar d’un «fitxatge estrella absolut»— amb l’objectiu de liderar tant en ciència com en economia. Més informació: Lluís Torner becomes CEO of Munich Qua"
+  },
+  {
+   "id": "92e63cec9180bb32c6f5",
+   "kind": "rss",
+   "source_id": "racab-news",
+   "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+   "title": "Entrevista a l’acadèmic Arcadi Navarro a El Matí de Catalunya Ràdio",
+   "url": "https://www.racab.cat/entrevista-a-lacademic-arcadi-navarro-a-el-mati-de-catalunya-radio/",
+   "published": "2026-12-22T16:42:31+00:00",
+   "text": "Podeu escoltar l’entrevista a l’acadèmic Arcadi Navarro, director de la Fundació Pasqual Maragall, a El matí de Catalunya Ràdio. La conversa gira entorn del llegat de Pasqual Maragall, arran del seu traspàs i recordant el seu anunci públic de l’Alzheimer l’octubre del 2007 a l’Hospital de Sant Pau, que Navarro defineix com un acte de generositat i un gest profundament polític per trencar l’estigma de la malaltia. Font original: El matí de Catalunya Ràdio | 15.12.2026"
+  },
+  {
+   "id": "7b4f5e914b230978bf23",
+   "kind": "rss",
+   "source_id": "racab-news",
+   "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+   "title": "L’acadèmic, Artur Ramon, entrevistat a La Contra de La Vanguardia",
+   "url": "https://www.racab.cat/lacademic-artur-ramon-entrevistat-a-la-contra-de-la-vanguardia/",
+   "published": "2026-12-22T15:54:32+00:00",
+   "text": "La galeria Artur Ramon (carrer Bailèn, 19) celebra el seu centenari —complert a l’octubre— amb l’exposició La pervivencia de una mirada. 100 años de Artur Ramon Art, oberta fins al 5 de febrer i formada per trenta peces d’excel·lència museogràfica. En la conversa, Artur Ramon reivindica l’ofici de galerista —juntament amb la seva germana Mònica, impulsora de nous talents— i assegura que sap reconèixer un comprador imminent per la dilatació de les pupil·les. Podeu llegir l’entrevista completa: La Vanguardia | La Contra. 14.12.2026"
+  },
+  {
+   "id": "3027f98bc295448c7b93",
+   "kind": "rss",
+   "source_id": "icip-news",
+   "organizer": "ICIP (Institut Català Internacional per la Pau)",
+   "title": "El Parlament elegeix quatre noves membres de la Junta de Govern de l’ICIP",
+   "url": "https://www.icip.cat/ca/el-parlament-elegeix-quatre-noves-membres-de-la-junta-de-govern-de-licip/",
+   "published": "2026-12-18T11:15:43+00:00",
+   "text": "El Ple del Parlament de Catalunya ha escollit aquest divendres, 18 de desembre, quatre noves membres de la Junta de Govern de l’ICIP, a proposta del Consell Català de Foment de la Pau. Es tracta d’Anahita Nassir, politòloga; Laura Feliu, professora de Relacions Internacionals; Anna Ayuso, investigadora sènior del CIDOB , i Dúnia Camps-Febrer, politòloga. La proposta ha obtingut 104 vots a favor, 14 en contra i 14 en blanc. Les noves membres substitueixen Xavier Masllorens, qui ha exercit de president de l’ICIP des del juliol de 2016; Òscar Mateos, membre de la Junta des del 2016, i Nour Salameh i Remei Sipi, que s’hi van incorporar el 2021. La Junta de Govern és el màxim òrgan de govern i d’administració de l’ICIP. D’acord amb la Llei 14/2007, de creació de la institució, la Junta està formada per deu membres: set elegits pel Parlament i tres designats pel Govern de la Generalitat. Les noves membres s’afegeixen a Marco Aparicio, Elena Jiménez-Botías i Lurdes Vidal, elegits pel Parlament, i a Andrea Costafreda, Blanca Garcés i Agustí Fernández de Losada, designats pel Govern. Amb aquesta renovació, vuit dels deu membres de la Junta de Govern són dones. En una propera sessió, la Junt"
+  },
+  {
    "id": "13bb64e6c6eab7367db5",
    "kind": "rss",
    "source_id": "tech-barcelona",
@@ -26,6 +88,16 @@
    "url": "https://www.techbarcelona.com/event/challengedca/",
    "published": "2026-12-17T10:04:03+00:00",
    "text": "La entrada ChallengeDCA se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "0c48b277afbd42d70546",
+   "kind": "rss",
+   "source_id": "icip-news",
+   "organizer": "ICIP (Institut Català Internacional per la Pau)",
+   "title": "Desinformació, polarització i discursos d’odi: com recuperar el pensament crític i construir alternatives?",
+   "url": "https://www.icip.cat/ca/desinformacio-polaritzacio-i-discursos-dodi-com-recuperar-el-pensament-critic-i-construir-alternatives/",
+   "published": "2026-12-16T15:53:24+00:00",
+   "text": "Quina responsabilitat tenen els mitjans de comunicació i les plataformes digitals davant la propagació de la desinformació? Qui decideix quins continguts veiem a les xarxes socials? Com podem construir narratives transformadores que contrarestin els discursos basats en l’odi i l’exclusió? Aquestes van ser algunes de les qüestions que es van abordar el passat 3 de desembre a Tarragona, en la jornada «Qui entrena la teva ment? Desinformació, polarització i discursos d’odi», organitzada per l’ICIP en col·laboració amb l’Ajuntament de Tarragona. La jornada va comptar amb tres taules rodones i es va celebrar coincidint amb itinerància de l’exposició “ PolsXtrems. El teu gimnàs per entrenar el pensament crític ” a l’Espai Jove Kesse de Tarragona durant quatre setmanes. Riscos de la desinformació La primera taula rodona, centrada en els riscos de la desinformació, va comptar amb la participació de Carlos Baraibar , responsable de la unitat de verificació de 3Cat; Carlota Moragas , professora de la Universitat Rovira i Virgili i membre de Learn to Check, i Ona Sindreu , coordinadora de redacció de Verificat. La sessió va ser moderada pel periodista Esteve Giralt , corresponsal de La Vangua"
   },
   {
    "id": "505e921de4d993d0e08f",
@@ -46,6 +118,16 @@
    "url": "https://www.techbarcelona.com/event/finnovation-night-party-ice-barcelona-2027/",
    "published": "2026-12-15T08:39:21+00:00",
    "text": "La entrada Finnovation Night Party @ ICE Barcelona 2027 se publicó primero en Tech Barcelona ."
+  },
+  {
+   "id": "4842e83b68b5b06129dc",
+   "kind": "rss",
+   "source_id": "icip-news",
+   "organizer": "ICIP (Institut Català Internacional per la Pau)",
+   "title": "«Quan la força s’imposa al dret»: BCN4Peace commemora el Dia dels Drets Humans amb veus d’Ucraïna i Palestina",
+   "url": "https://www.icip.cat/ca/bcn4peace-commemora-el-dia-dels-drets-humans-amb-veus-ducraina-i-palestina/",
+   "published": "2026-12-12T12:29:59+00:00",
+   "text": "El Saló de Cent de l’Ajuntament de Barcelona va acollir el 10 de desembre, Dia Internacional dels Drets Humans, la conversa «Quan la força s’imposa al dret. Pensar la pau en temps de guerra» , organitzada per BCN4Peace i l’Ajuntament de Barcelona. L’acte va reunir Oleksandra Romantsova , directora executiva del Center for Civil Liberties (Ucraïna), organització guardonada amb el Premi Nobel de la Pau 2022; Basel Sourani , del Palestinian Centre for Human Rights (Gaza), i Carme Colomina , investigadora sènior del CIDOB. La conversa la va moderar el sociòleg Miquel Missé . La benvinguda va anar a càrrec de la segona tinenta d’alcaldia, Maria Eugènia Gay, i del director de l’ICIP, Kristian Herbolzheimer. La cantautora Mar Pujol va obrir i tancar l’acte amb música. Sourani va intervenir en substitució de Shawan Jabarin, director de l’organització palestina Al-Haq, a qui Israel no permet viatjar. Totes dues organitzacions figuren entre les que els Estats Units van sancionar el setembre de 2025 per haver col·laborat amb la Cort Penal Internacional. Tot i les seves imperfeccions, Sourani va defensar la necessitat de protegir el sistema internacional de drets humans i va alertar que a Pale"
   },
   {
    "id": "5f2c2ead31de726b4db2",
