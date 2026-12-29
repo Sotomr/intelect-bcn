@@ -1,920 +1,907 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T00:22:18+00:00",
+ "generated_at": "2026-12-29T00:47:56+00:00",
  "sources": [],
  "candidates": [
   {
-   "key": "casalbarrieamp.org",
-   "events": 0,
-   "ok_days": [],
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
    "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "robots policy prohibits this page",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
    "seed_url": "https://casalbarrieamp.org/agenda/club-de-lectura/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Casal de Barri Espai Antoni Miró Peris",
-   "state": "blocked",
-   "failures": 0
-  },
-  {
-   "key": "casaorlandai.cat",
-   "events": 0,
+   "last_probe": "2026-12-29T00:20:51+00:00",
    "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:39+00:00",
-   "first_seen": "2026-12-29",
-   "note": "HTTP 429",
-   "seed_url": "https://casaorlandai.cat/cicles/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Casa Orlandai",
-   "state": "blocked",
-   "failures": 0
-  },
-  {
-   "key": "escolaeuropeadhumanitats.com",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:58+00:00",
-   "first_seen": "2026-12-29",
    "note": "robots policy prohibits this page",
-   "seed_url": "https://escolaeuropeadhumanitats.com/trobades/ciencia-politica-i-ciutadania/",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "blocked",
+   "key": "casalbarrieamp.org",
+   "organizer": "Casal de Barri Espai Antoni Miró Peris"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
    "origins": [
     "agent"
    ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Escola Europea d’Humanitats",
-   "state": "blocked",
-   "failures": 0
-  },
-  {
-   "key": "ieb.ub.edu",
-   "events": 0,
+   "seed_url": "https://casaorlandai.cat/cicles/",
+   "last_probe": "2026-12-29T00:03:39+00:00",
    "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:40+00:00",
-   "first_seen": "2026-12-29",
    "note": "HTTP 429",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "blocked",
+   "key": "casaorlandai.cat",
+   "organizer": "Casa Orlandai"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://escolaeuropeadhumanitats.com/trobades/ciencia-politica-i-ciutadania/",
+   "last_probe": "2026-12-29T00:20:58+00:00",
+   "ok_days": [],
+   "note": "robots policy prohibits this page",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "blocked",
+   "key": "escolaeuropeadhumanitats.com",
+   "organizer": "Escola Europea d’Humanitats"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
    "seed_url": "https://ieb.ub.edu/ca/actes/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Institut d’Economia de Barcelona",
-   "state": "blocked",
-   "failures": 0
-  },
-  {
-   "key": "palaumacaya.fundacionlacaixa.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:12+00:00",
-   "first_seen": "2026-12-29",
-   "note": "HTTP 403",
-   "seed_url": "https://palaumacaya.fundacionlacaixa.org/ca/p/i-dema-que-",
-   "origins": [
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Palau Macaya, Peter Neumann i Josep Ramoneda",
-   "state": "blocked",
-   "failures": 0
-  },
-  {
-   "key": "aisafetybcn.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "",
-   "last_probe": "2026-12-29T00:20:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "same feed as an existing source",
-   "seed_url": "https://www.aisafetybcn.org/events",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "AI Safety Barcelona",
-   "state": "covered",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/ccivics/vil.laurania",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "",
-   "last_probe": "",
-   "first_seen": "2026-12-29",
-   "note": "",
-   "seed_url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Vil·la Urània",
-   "state": "covered",
-   "failures": 0
-  },
-  {
-   "key": "ateneubcn.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "",
-   "last_probe": "",
-   "first_seen": "2026-12-29",
-   "note": "",
-   "seed_url": "https://ateneubcn.cat/tertulies/nits_pagines/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Cafè Continental · Ateneu Barcelonès",
-   "state": "covered",
-   "failures": 0
-  },
-  {
-   "key": "icrea.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "",
-   "last_probe": "",
-   "first_seen": "2026-12-29",
-   "note": "",
-   "seed_url": "https://www.icrea.cat/agenda/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "ICREA",
-   "state": "covered",
-   "failures": 0
-  },
-  {
-   "key": "scfis.iec.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "",
-   "last_probe": "",
-   "first_seen": "2026-12-29",
-   "note": "",
-   "seed_url": "https://scfis.iec.cat/la-societat-catalana-de-fisica-us-desitja-bon-nadal-i-bon-any-nou-2027/",
-   "origins": [
-    "lead"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Societat Catalana de Física",
-   "state": "covered",
-   "failures": 0
-  },
-  {
-   "key": "backstorybookshop.com",
-   "events": 1,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:57+00:00",
-   "first_seen": "2026-12-29",
-   "note": "1 events, none matching the profile",
-   "seed_url": "https://www.backstorybookshop.com/bookclubs",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Backstory English Bookshop",
-   "state": "irrelevant",
-   "failures": 0
-  },
-  {
-   "key": "bookish.org",
-   "events": 10,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:39+00:00",
-   "first_seen": "2026-12-29",
-   "note": "10 events, none matching the profile",
-   "seed_url": "https://www.bookish.org/eventos",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Bookish / Alibri",
-   "state": "irrelevant",
-   "failures": 0
-  },
-  {
-   "key": "luma.com/design.dialogues",
-   "events": 4,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:56+00:00",
-   "first_seen": "2026-12-29",
-   "note": "4 events, none matching the profile",
-   "seed_url": "https://luma.com/design.dialogues",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Design Dialogues",
-   "state": "irrelevant",
-   "failures": 0
-  },
-  {
-   "key": "aicampus.barcelona",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.aicampus.barcelona/es/program",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "AI Campus Barcelona",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/biblioteques/ca",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
    "last_probe": "2026-12-29T00:03:40+00:00",
+   "ok_days": [],
+   "note": "HTTP 429",
    "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/biblioteques/ca/activitats/cicles-tematics/neurociencia-i-autoritarisme",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Biblioteques de Barcelona",
-   "state": "no_feed",
-   "failures": 0
+   "events": 0,
+   "state": "blocked",
+   "key": "ieb.ub.edu",
+   "organizer": "Institut d’Economia de Barcelona"
   },
   {
-   "key": "ajuntament.barcelona.cat/casalsdebarri/ca",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/casalsdebarri/ca/casal-de-barri-vila-olimpica-can-gili-nou/agenda",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
+   "failures": 0,
    "row": null,
-   "organizer": "Can Gili Nou · Píndoles del Saber",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/ccivics/guinardo",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:41+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/ccivics/guinardo/category/aula-141/xerrades-de-ciencia/",
-   "origins": [
-    "agent"
-   ],
    "relevant": 0,
-   "row": null,
-   "organizer": "Centre Cívic Guinardó · Xerrades de ciència",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/ccivics/lamarina",
-   "events": 0,
-   "ok_days": [],
    "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:56+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/ccivics/lamarina/l/8/3932/cinefrum-",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Centre Cívic La Marina · Cinefòrum amb Zumzeig",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/ccivics/lasagrera",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:03+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/ccivics/lasagrera/p/72391/pellicula-historias-del-buen-valle-jose-luis-guerin-colloqui",
    "origins": [
     "editorial"
    ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Centre Cívic La Sagrera – La Barraca · Pantalla BDC",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/centrescivics/ca",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/debat-vermut-d-opinio_99400741332.html",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "El Sortidor · Vermut d’opinió",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/centrescivics/es",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:39+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/centrescivics/es/activitat/en-en-argumenta-bdc-contamos-el-presente",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Barcelona Districte Cultural · Argumenta",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "ajuntament.barcelona.cat/dretsidiversitat/ca",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:06+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
-   "origins": [
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Biblioteques de Barcelona · Què és real?",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "americat.barcelona",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:06+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.americat.barcelona/ca/jutjar-com-trencar-els-cicles-dimpunitat-a-centreamerica",
-   "origins": [
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Casa Amèrica Catalunya · ACDD",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "barcelona.cat/biennalartsdigitals/ca",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.barcelona.cat/biennalartsdigitals/ca",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Biennal d’Arts Digitals de Barcelona",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "barcelonacollaboratorium.com",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://barcelonacollaboratorium.com/seminars",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Barcelona Collaboratorium for Modelling and Predictive Biology",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "bcn.coop",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:49+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.bcn.coop/jovess-habits-consum/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Coòpolis · JovESS",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "bse.eu",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:39+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://bse.eu/research/bse-lecture-series",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Barcelona School of Economics",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "canbaste.com",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:58+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.canbaste.com/grups-de-la-casa_canbaste/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "La Locomotora · Can Basté",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "cgtbarcelona.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:52+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.cgtbarcelona.org/club-de-lectura-emma-goldman/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Biblioteca Emma Goldman · CGT Barcelona",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "cidob.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:39+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.cidob.org/en/search?NS-search-page=results&search_content_type=event",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "CIDOB",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "conventagusti.com",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:53+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://conventagusti.com/tallers-hivern-2027/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Convent de Sant Agustí",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "creativecoding.barcelona",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:52+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://creativecoding.barcelona/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Creative Coding Barcelona · The Generative Art Museum",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "deba-t.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:47+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.deba-t.org/que-es-deba-t-org/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Deba-t.org",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "eio.upc.edu",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:54+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://eio.upc.edu/en/seminar/seminar-deio-2027",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "UPC Statistics and Operations Research Seminar",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "equipoeuropa.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:48+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://equipoeuropa.org/delegacion/catalunya/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Equipo Europa · Delegació de Catalunya",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "fundacionmapfre.org",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:51+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.fundacionmapfre.org/arte-y-cultura/exposiciones/centro-fotografia-kbr/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "KBr Fundación MAPFRE",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "guia.barcelona.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:08+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://guia.barcelona.cat/detall/debat-quanta-ciencia-s-amaga-darrera-de-la-ciencia-ficcio_99400793909.html",
-   "origins": [
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Casal de Barri Can Gili Nou · Píndoles del Saber",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "icip.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:10+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.icip.cat/ca/event/presentacio-del-numero-66-de-la-revista-idees/",
-   "origins": [
-    "editorial",
-    "lead"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "ICIP · Revista IDEES",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "lleialtat.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:53+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://lleialtat.cat/entrades/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "La Lleialtat Santsenca",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "museupicassobcn.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:20:59+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://museupicassobcn.cat/actualitat/activitat/recorrer-la-ciutat",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Museu Picasso · Recórrer la ciutat",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "objectiucb.wordpress.com",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:00+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://objectiucb.wordpress.com/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Objectiu CB · Can Basté",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "properess.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:54+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://properess.cat/noticies/organitzem-el-primer-seminari-de-la-comunalitat/",
-   "origins": [
-    "agent",
-    "editorial"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "ProperESS i XES Sant Andreu",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "racab.cat",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
+   "seed_url": "https://palaumacaya.fundacionlacaixa.org/ca/p/i-dema-que-",
    "last_probe": "2026-12-29T00:21:12+00:00",
+   "ok_days": [],
+   "note": "HTTP 403",
    "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "blocked",
+   "key": "palaumacaya.fundacionlacaixa.org",
+   "organizer": "Palau Macaya, Peter Neumann i Josep Ramoneda"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.aisafetybcn.org/events",
+   "last_probe": "2026-12-29T00:20:51+00:00",
+   "ok_days": [],
+   "note": "same feed as an existing source",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "covered",
+   "key": "aisafetybcn.org",
+   "organizer": "AI Safety Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/",
+   "last_probe": "",
+   "ok_days": [],
+   "note": "",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "covered",
+   "key": "ajuntament.barcelona.cat/ccivics/vil.laurania",
+   "organizer": "Vil·la Urània"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://ateneubcn.cat/tertulies/nits_pagines/",
+   "last_probe": "",
+   "ok_days": [],
+   "note": "",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "covered",
+   "key": "ateneubcn.cat",
+   "organizer": "Cafè Continental · Ateneu Barcelonès"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://www.icrea.cat/agenda/",
+   "last_probe": "",
+   "ok_days": [],
+   "note": "",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "covered",
+   "key": "icrea.cat",
+   "organizer": "ICREA"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "",
+   "origins": [
+    "lead"
+   ],
+   "seed_url": "https://scfis.iec.cat/la-societat-catalana-de-fisica-us-desitja-bon-nadal-i-bon-any-nou-2027/",
+   "last_probe": "",
+   "ok_days": [],
+   "note": "",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "covered",
+   "key": "scfis.iec.cat",
+   "organizer": "Societat Catalana de Física"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.backstorybookshop.com/bookclubs",
+   "last_probe": "2026-12-29T00:03:57+00:00",
+   "ok_days": [],
+   "note": "1 events, none matching the profile",
+   "first_seen": "2026-12-29",
+   "events": 1,
+   "state": "irrelevant",
+   "key": "backstorybookshop.com",
+   "organizer": "Backstory English Bookshop"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.bookish.org/eventos",
+   "last_probe": "2026-12-29T00:03:39+00:00",
+   "ok_days": [],
+   "note": "10 events, none matching the profile",
+   "first_seen": "2026-12-29",
+   "events": 10,
+   "state": "irrelevant",
+   "key": "bookish.org",
+   "organizer": "Bookish / Alibri"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://luma.com/design.dialogues",
+   "last_probe": "2026-12-29T00:03:56+00:00",
+   "ok_days": [],
+   "note": "4 events, none matching the profile",
+   "first_seen": "2026-12-29",
+   "events": 4,
+   "state": "irrelevant",
+   "key": "luma.com/design.dialogues",
+   "organizer": "Design Dialogues"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://www.aicampus.barcelona/es/program",
+   "last_probe": "2026-12-29T00:20:51+00:00",
+   "ok_days": [],
    "note": "no machine-readable agenda found",
-   "seed_url": "https://www.racab.cat/dijous-21-de-gener-treball-de-torn-dels-meteorits-i-lorigen-de-la-vida-a-la-quimica-industrial/",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "aicampus.barcelona",
+   "organizer": "AI Campus Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/biblioteques/ca/activitats/cicles-tematics/neurociencia-i-autoritarisme",
+   "last_probe": "2026-12-29T00:03:40+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/biblioteques/ca",
+   "organizer": "Biblioteques de Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/casalsdebarri/ca/casal-de-barri-vila-olimpica-can-gili-nou/agenda",
+   "last_probe": "2026-12-29T00:20:51+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/casalsdebarri/ca",
+   "organizer": "Can Gili Nou · Píndoles del Saber"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/ccivics/guinardo/category/aula-141/xerrades-de-ciencia/",
+   "last_probe": "2026-12-29T00:03:41+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/ccivics/guinardo",
+   "organizer": "Centre Cívic Guinardó · Xerrades de ciència"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/ccivics/lamarina/l/8/3932/cinefrum-",
+   "last_probe": "2026-12-29T00:03:56+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/ccivics/lamarina",
+   "organizer": "Centre Cívic La Marina · Cinefòrum amb Zumzeig"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "editorial"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/ccivics/lasagrera/p/72391/pellicula-historias-del-buen-valle-jose-luis-guerin-colloqui",
+   "last_probe": "2026-12-29T00:21:03+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/ccivics/lasagrera",
+   "organizer": "Centre Cívic La Sagrera – La Barraca · Pantalla BDC"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/debat-vermut-d-opinio_99400741332.html",
+   "last_probe": "2026-12-29T00:20:51+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/centrescivics/ca",
+   "organizer": "El Sortidor · Vermut d’opinió"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/centrescivics/es/activitat/en-en-argumenta-bdc-contamos-el-presente",
+   "last_probe": "2026-12-29T00:03:39+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/centrescivics/es",
+   "organizer": "Barcelona Districte Cultural · Argumenta"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "editorial"
+   ],
+   "seed_url": "https://ajuntament.barcelona.cat/dretsidiversitat/ca/detail/xxi-cicle-de-filosofia-que-es-real-la-construccio-de-la-realitat-comunicacio-subjectivitat-i-poder_99400792964",
+   "last_probe": "2026-12-29T00:21:06+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "ajuntament.barcelona.cat/dretsidiversitat/ca",
+   "organizer": "Biblioteques de Barcelona · Què és real?"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "editorial"
+   ],
+   "seed_url": "https://www.americat.barcelona/ca/jutjar-com-trencar-els-cicles-dimpunitat-a-centreamerica",
+   "last_probe": "2026-12-29T00:21:06+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "americat.barcelona",
+   "organizer": "Casa Amèrica Catalunya · ACDD"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.barcelona.cat/biennalartsdigitals/ca",
+   "last_probe": "2026-12-29T00:03:51+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "barcelona.cat/biennalartsdigitals/ca",
+   "organizer": "Biennal d’Arts Digitals de Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://barcelonacollaboratorium.com/seminars",
+   "last_probe": "2026-12-29T00:20:51+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "barcelonacollaboratorium.com",
+   "organizer": "Barcelona Collaboratorium for Modelling and Predictive Biology"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.bcn.coop/jovess-habits-consum/",
+   "last_probe": "2026-12-29T00:03:49+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "bcn.coop",
+   "organizer": "Coòpolis · JovESS"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://bse.eu/research/bse-lecture-series",
+   "last_probe": "2026-12-29T00:03:39+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "bse.eu",
+   "organizer": "Barcelona School of Economics"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.canbaste.com/grups-de-la-casa_canbaste/",
+   "last_probe": "2026-12-29T00:03:58+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "canbaste.com",
+   "organizer": "La Locomotora · Can Basté"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://www.cgtbarcelona.org/club-de-lectura-emma-goldman/",
+   "last_probe": "2026-12-29T00:20:52+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "cgtbarcelona.org",
+   "organizer": "Biblioteca Emma Goldman · CGT Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.cidob.org/en/search?NS-search-page=results&search_content_type=event",
+   "last_probe": "2026-12-29T00:03:39+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "cidob.org",
+   "organizer": "CIDOB"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://conventagusti.com/tallers-hivern-2027/",
+   "last_probe": "2026-12-29T00:03:53+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "conventagusti.com",
+   "organizer": "Convent de Sant Agustí"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://creativecoding.barcelona/",
+   "last_probe": "2026-12-29T00:20:52+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "creativecoding.barcelona",
+   "organizer": "Creative Coding Barcelona · The Generative Art Museum"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.deba-t.org/que-es-deba-t-org/",
+   "last_probe": "2026-12-29T00:03:47+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "deba-t.org",
+   "organizer": "Deba-t.org"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://eio.upc.edu/en/seminar/seminar-deio-2027",
+   "last_probe": "2026-12-29T00:20:54+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "eio.upc.edu",
+   "organizer": "UPC Statistics and Operations Research Seminar"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://equipoeuropa.org/delegacion/catalunya/",
+   "last_probe": "2026-12-29T00:03:48+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "equipoeuropa.org",
+   "organizer": "Equipo Europa · Delegació de Catalunya"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.fundacionmapfre.org/arte-y-cultura/exposiciones/centro-fotografia-kbr/",
+   "last_probe": "2026-12-29T00:03:51+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "fundacionmapfre.org",
+   "organizer": "KBr Fundación MAPFRE"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "editorial"
+   ],
+   "seed_url": "https://guia.barcelona.cat/detall/debat-quanta-ciencia-s-amaga-darrera-de-la-ciencia-ficcio_99400793909.html",
+   "last_probe": "2026-12-29T00:21:08+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "guia.barcelona.cat",
+   "organizer": "Casal de Barri Can Gili Nou · Píndoles del Saber"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
    "origins": [
     "editorial",
     "lead"
    ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+   "seed_url": "https://www.icip.cat/ca/event/presentacio-del-numero-66-de-la-revista-idees/",
+   "last_probe": "2026-12-29T00:21:10+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
    "state": "no_feed",
-   "failures": 0
+   "key": "icip.cat",
+   "organizer": "ICIP · Revista IDEES"
   },
   {
-   "key": "scb.iec.cat",
-   "events": 0,
-   "ok_days": [],
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
    "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:39+00:00",
-   "first_seen": "2026-12-29",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://lleialtat.cat/entrades/",
+   "last_probe": "2026-12-29T00:03:53+00:00",
+   "ok_days": [],
    "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "lleialtat.cat",
+   "organizer": "La Lleialtat Santsenca"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://museupicassobcn.cat/actualitat/activitat/recorrer-la-ciutat",
+   "last_probe": "2026-12-29T00:20:59+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "museupicassobcn.cat",
+   "organizer": "Museu Picasso · Recórrer la ciutat"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://objectiucb.wordpress.com/",
+   "last_probe": "2026-12-29T00:21:00+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "objectiucb.wordpress.com",
+   "organizer": "Objectiu CB · Can Basté"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent",
+    "editorial"
+   ],
+   "seed_url": "https://properess.cat/noticies/organitzem-el-primer-seminari-de-la-comunalitat/",
+   "last_probe": "2026-12-29T00:03:54+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "properess.cat",
+   "organizer": "ProperESS i XES Sant Andreu"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "editorial",
+    "lead"
+   ],
+   "seed_url": "https://www.racab.cat/dijous-21-de-gener-treball-de-torn-dels-meteorits-i-lorigen-de-la-vida-a-la-quimica-industrial/",
+   "last_probe": "2026-12-29T00:21:12+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "racab.cat",
+   "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
+   "origins": [
+    "agent"
+   ],
    "seed_url": "https://scb.iec.cat/category/agenda-dactivitats/",
+   "last_probe": "2026-12-29T00:03:39+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "scb.iec.cat",
+   "organizer": "Societat Catalana de Biologia"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
    "origins": [
     "agent"
    ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Societat Catalana de Biologia",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "seminari-simba.github.io",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:03+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
    "seed_url": "https://seminari-simba.github.io/next-talks.html",
+   "last_probe": "2026-12-29T00:21:03+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "seminari-simba.github.io",
+   "organizer": "SIMBa · Seminari Informal de Matemàtiques de Barcelona"
+  },
+  {
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
    "origins": [
     "agent"
    ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "SIMBa · Seminari Informal de Matemàtiques de Barcelona",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "sesiones.klubkissabcn.com",
-   "events": 0,
-   "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:58+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
    "seed_url": "https://sesiones.klubkissabcn.com/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Klub Kissa",
+   "last_probe": "2026-12-29T00:03:58+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
    "state": "no_feed",
-   "failures": 0
+   "key": "sesiones.klubkissabcn.com",
+   "organizer": "Klub Kissa"
   },
   {
-   "key": "techbarcelona.com",
-   "events": 0,
-   "ok_days": [],
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
    "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:21:14+00:00",
-   "first_seen": "2026-12-29",
-   "note": "no machine-readable agenda found",
-   "seed_url": "https://www.techbarcelona.com/event/challengedca/",
    "origins": [
     "lead"
    ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "Tech Barcelona (Pier01)",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "toplap.cat",
-   "events": 0,
+   "seed_url": "https://www.techbarcelona.com/event/challengedca/",
+   "last_probe": "2026-12-29T00:21:14+00:00",
    "ok_days": [],
-   "retry_after": "2027-01-28",
-   "last_probe": "2026-12-29T00:03:50+00:00",
-   "first_seen": "2026-12-29",
    "note": "no machine-readable agenda found",
-   "seed_url": "https://toplap.cat/posts/upcoming_events/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "TOPLAP Barcelona",
-   "state": "no_feed",
-   "failures": 0
-  },
-  {
-   "key": "crajbcn.cat",
+   "first_seen": "2026-12-29",
    "events": 0,
-   "ok_days": [],
-   "retry_after": "",
-   "last_probe": "2026-12-29T00:03:45+00:00",
-   "first_seen": "2026-12-29",
-   "note": "jsonld: no upcoming timed events with a usable link",
-   "seed_url": "https://www.crajbcn.cat/agenda-associativa/",
-   "origins": [
-    "agent"
-   ],
-   "relevant": 0,
-   "row": null,
-   "organizer": "CRAJ · Agenda associativa i cens juvenil",
-   "state": "probing",
-   "failures": 1
+   "state": "no_feed",
+   "key": "techbarcelona.com",
+   "organizer": "Tech Barcelona (Pier01)"
   },
   {
-   "key": "luma.com/techbiobcn",
-   "events": 1,
-   "ok_days": [
-    "2026-12-29"
-   ],
-   "retry_after": "",
-   "last_probe": "2026-12-29T00:20:59+00:00",
-   "first_seen": "2026-12-29",
-   "note": "ics: 1 events, 1 relevant",
-   "seed_url": "https://luma.com/TechBioBCN",
+   "failures": 0,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "2027-01-28",
    "origins": [
     "agent"
    ],
-   "relevant": 1,
+   "seed_url": "https://toplap.cat/posts/upcoming_events/",
+   "last_probe": "2026-12-29T00:03:50+00:00",
+   "ok_days": [],
+   "note": "no machine-readable agenda found",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "no_feed",
+   "key": "toplap.cat",
+   "organizer": "TOPLAP Barcelona"
+  },
+  {
+   "failures": 1,
+   "row": null,
+   "relevant": 0,
+   "retry_after": "",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://www.crajbcn.cat/agenda-associativa/",
+   "last_probe": "2026-12-29T00:03:45+00:00",
+   "ok_days": [],
+   "note": "jsonld: no upcoming timed events with a usable link",
+   "first_seen": "2026-12-29",
+   "events": 0,
+   "state": "probing",
+   "key": "crajbcn.cat",
+   "organizer": "CRAJ · Agenda associativa i cens juvenil"
+  },
+  {
+   "failures": 0,
    "row": {
     "id": "auto-luma-com-techbiobcn",
     "organizer": "TechBio BCN",
@@ -924,9 +911,22 @@
     "event_host": "luma.com",
     "event_path": "/[A-Za-z0-9-]{6,60}/?"
    },
-   "organizer": "TechBio BCN",
+   "relevant": 1,
+   "retry_after": "",
+   "origins": [
+    "agent"
+   ],
+   "seed_url": "https://luma.com/TechBioBCN",
+   "last_probe": "2026-12-29T00:20:59+00:00",
+   "ok_days": [
+    "2026-12-29"
+   ],
+   "note": "ics: 1 events, 1 relevant",
+   "first_seen": "2026-12-29",
+   "events": 1,
    "state": "probing",
-   "failures": 0
+   "key": "luma.com/techbiobcn",
+   "organizer": "TechBio BCN"
   }
  ]
 }
