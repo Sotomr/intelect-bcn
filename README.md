@@ -1,6 +1,6 @@
 # vivere-et-cogitare-bcn
 
-Bot en Python que recull esdeveniments amb densitat intel·lectual a Barcelona (conferències, debats, geopolítica, cultura), en genera un **digest setmanal** en català (**agrupat per temes**, resum curt, enllaç oficial i **font** de cada línia) i l’envia per **Telegram** (fonts → filtre de soroll → deduplicació → digest HTML → `sendMessage`).
+Barcino, fons scientiae; iuventus, fons curiositatis. Vivat Barcino et vivat sapere!. Web-App que recull esdeveniments amb densitat intel·lectual a la millor ciutat del món (conferències, debats, geopolítica, cultura), en genera un **digest setmanal** en català (**agrupat per temes**, resum curt, enllaç oficial i **font** de cada línia) i l’envia per **Telegram** (fonts → filtre de soroll → deduplicació → digest HTML → `sendMessage`).
 
 ## Objectiu vs cobertura actual
 
