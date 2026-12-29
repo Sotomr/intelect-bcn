@@ -6,15 +6,15 @@ Web-App que recull esdeveniments amb densitat intel·lectual a la millor ciutat 
 
 ## Instal·la l'app al mòbil
 
-L'app és a **https://vivere-et-cogitare-bcn.singlepiano64.chatgpt.site** (cal iniciar sessió amb el compte de ChatGPT).
+L'app és pública a **https://sotomr.github.io/vivere-et-cogitare-bcn/** (no cal cap compte). El codi és a https://github.com/Sotomr/vivere-et-cogitare-bcn.
 
 **iPhone (Safari)**
-1. Obre l'enllaç amb Safari i inicia sessió.
+1. Obre l'enllaç amb Safari.
 2. Toca el botó **Compartir** (el quadrat amb la fletxa cap amunt).
 3. Tria **Afegeix a la pantalla d'inici** i toca **Afegeix**.
 
 **Android (Chrome)**
-1. Obre l'enllaç amb Chrome i inicia sessió.
+1. Obre l'enllaç amb Chrome.
 2. Toca el menú **⋮** (a dalt a la dreta).
 3. Tria **Instal·la l'aplicació** o **Afegeix a la pantalla d'inici**.
 
