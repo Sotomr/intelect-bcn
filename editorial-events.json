@@ -529,6 +529,28 @@
       "verified_on": "2026-12-24"
     },
     {
+      "id": "racab-2027-01-21-hidrogen",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Hidrogen: solució energètica o falsa esperança?",
+      "organizer": "Reial Acadèmia de Ciències i Arts de Barcelona",
+      "kind": "charla",
+      "topic": "Ciencia y sociedad",
+      "venue": {
+        "name": "Reial Acadèmia de Ciències i Arts",
+        "address": "La Rambla, 115",
+        "area": "Ciutat Vella",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït, aforament limitat",
+      "summary": "L’acadèmic Jordi Llorca (UPC) analitza on, com i quan té sentit l’hidrogen en la transició energètica.",
+      "url": "https://www.racab.cat/dijous-21-de-gener-treball-de-torn-dels-meteorits-i-lorigen-de-la-vida-a-la-quimica-industrial/",
+      "language": "català",
+      "verified_on": "2026-12-27"
+    },
+    {
       "id": "can-gili-2027-01-21-cienciaficcio",
       "date": "2027-01-21",
       "time": "18:30",
@@ -592,6 +614,28 @@
       "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
       "language": "",
       "verified_on": "2026-12-24"
+    },
+    {
+      "id": "americat-2027-01-26-jutjar",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Jutjar: com trencar els cicles d’impunitat a Centreamèrica?",
+      "organizer": "Casa Amèrica Catalunya · ACDD",
+      "kind": "dialogo",
+      "topic": "Política e historia",
+      "venue": {
+        "name": "Casa Amèrica Catalunya",
+        "address": "Carrer de Còrsega, 299",
+        "area": "Gràcia",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Entrada lliure, aforament limitat",
+      "summary": "Debat amb Claudia Paz y Paz (exfiscal general de Guatemala, CEJIL), David Morales, Juan Carlos Arce i María Claudia Pulido (CIDH) sobre justícia i rendició de comptes a Centreamèrica.",
+      "url": "https://www.americat.barcelona/ca/jutjar-com-trencar-els-cicles-dimpunitat-a-centreamerica",
+      "language": "",
+      "verified_on": "2026-12-27"
     },
     {
       "id": "poblenou-quantica-20270126",
@@ -658,6 +702,28 @@
       }
     },
     {
+      "id": "icip-2027-01-28-idees-seguretat",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "end_time": "",
+      "title": "La seguretat europea en disputa: taula rodona (revista IDEES 66)",
+      "organizer": "ICIP · Revista IDEES",
+      "kind": "dialogo",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "CCCB",
+        "address": "Carrer de Montalegre, 5",
+        "area": "El Raval",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït",
+      "summary": "Presentació del número 66 d’IDEES amb una taula rodona sobre la seguretat europea amb Mariano Aguirre, Dúnia Camps-Febrer i Rafael Grasa.",
+      "url": "https://www.icip.cat/ca/event/presentacio-del-numero-66-de-la-revista-idees/",
+      "language": "català",
+      "verified_on": "2026-12-27"
+    },
+    {
       "id": "guinardo-jazz-fisica-2027-01-29",
       "title": "Com sona l’univers? Un diàleg entre jazz i física",
       "organizer": "Centre Cívic Guinardó · IFAE",
@@ -677,6 +743,28 @@
         "lat": 41.41607687588995,
         "lng": 2.1733610333293782
       }
+    },
+    {
+      "id": "americat-2027-01-29-guzman",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "end_time": "",
+      "title": "La llum que roman. Homenatge a Patricio Guzmán: «Nostalgia de la luz» i conversa",
+      "organizer": "Casa Amèrica Catalunya",
+      "kind": "cineforo",
+      "topic": "Cine y medios",
+      "venue": {
+        "name": "Cinemes Girona",
+        "address": "Carrer de Girona, 175",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb reserva prèvia",
+      "summary": "Projecció de «Nostalgia de la luz» (2010), rodada entre els telescopis d’Atacama, i conversa amb Carolina Astudillo, Pere Alberó i Andrea Guzmán, moderada per Marta Nin.",
+      "url": "https://www.americat.barcelona/ca/la-llum-que-roman--homenatge-a-patricio-guzman",
+      "language": "",
+      "verified_on": "2026-12-27"
     },
     {
       "id": "eamp-2027-02-03",
