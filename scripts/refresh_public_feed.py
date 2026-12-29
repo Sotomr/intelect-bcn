@@ -1,4 +1,4 @@
-"""Build the display-safe public Intelect BCN feed from bounded organizer pages.
+"""Build the display-safe public Vivere et Cogitare BCN feed from bounded organizer pages.
 
 No raw HTML, organizer descriptions, private access notes, people details or social
 leads are exported. Source failures are distinct from an authoritative empty feed.
@@ -31,10 +31,14 @@ class NoRedirect(HTTPRedirectHandler):
 VERSION = 1
 MADRID = ZoneInfo("Europe/Madrid")
 MAX_DOCUMENT_BYTES = 2_500_000
-CONTEXT = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json'
-CONTENT_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed'
-BRANCH_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/branches/intelect-feed'
-HEALTH_URL = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/source-health.json'
+try:
+    from .source_registry import RAW, API, UA
+except ImportError:
+    from source_registry import RAW, API, UA
+CONTEXT = RAW + 'intelect-feed/current-events.json'
+CONTENT_API = API + '/contents/current-events.json?ref=intelect-feed'
+BRANCH_API = API + '/branches/intelect-feed'
+HEALTH_URL = RAW + 'intelect-feed/source-health.json'
 MAX_BYTES = 2_500_000
 MAX_EVENTS = 1500
 MAX_STALE_DAYS = 7
@@ -192,7 +196,7 @@ def fetch_document(url, *, json_data=False, calendar_data=False, allow=None):
     if not robots_allowed(url):
         raise ValueError("robots policy prohibits this organizer endpoint")
     accept = "text/calendar" if calendar_data else "application/json" if json_data else "text/html"
-    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Accept": accept})
+    req = Request(url, headers={"User-Agent": UA, "Accept": accept})
     with build_opener(NoRedirect()).open(req, timeout=16) as resp:
         b = resp.read(MAX_DOCUMENT_BYTES + 1)
         if len(b) > MAX_DOCUMENT_BYTES:
@@ -253,7 +257,7 @@ def _robots(netloc):
 
 def robots_allowed(url):
     rp = _robots(urlsplit(url).netloc)
-    return rp is None or rp.can_fetch("IntelectBCN-Radar/1.0", url)
+    return rp is None or rp.can_fetch(UA, url)
 
 
 def stable_id(sid, url, day, hh, title):
@@ -506,7 +510,7 @@ def validate_health(blob):
 
 
 def previous_response(url, max_bytes):
-    req = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0", "Cache-Control": "no-cache"})
+    req = Request(url, headers={"User-Agent": UA, "Cache-Control": "no-cache"})
     with build_opener(NoRedirect()).open(req, timeout=12) as res:
         return res.read(max_bytes + 1)
 

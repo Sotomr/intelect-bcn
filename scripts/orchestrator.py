@@ -50,7 +50,7 @@ LINK_LIMIT = 400             # link checks per run; the rest wait for the next r
 HISTORY = 28                 # runs of per-source counts kept (≈ a week at 4 runs/day)
 DAILY_DAYS = 90
 ALERT_AFTER_FAILURES = 3     # consecutive failed runs before a source is reported
-UA = "IntelectBCN-Radar/1.0 (public event listings)"
+UA = "VivereEtCogitareBCN-Radar/1.0 (public event listings)"
 
 _local = threading.local()
 

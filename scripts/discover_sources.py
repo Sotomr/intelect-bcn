@@ -41,7 +41,7 @@ except ImportError:
     import source_registry as registry
 
 VERSION = 1
-RAW = "https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/"
+RAW = registry.RAW
 REMOTE = RAW + "intelect-feed/discovery.json"
 SEEDS = {
     "agent": RAW + "intelect-editorial/discovery-sources.json",
@@ -212,7 +212,7 @@ def final_url(url, hops=3):
         if not feed.robots_allowed(url):
             raise PermissionError("robots policy prohibits this page")
         try:
-            req = Request(url, method="HEAD", headers={"User-Agent": "IntelectBCN-Radar/1.0"})
+            req = Request(url, method="HEAD", headers={"User-Agent": feed.UA})
             with opener.open(req, timeout=12):
                 return url
         except HTTPError as err:

@@ -27,7 +27,7 @@ except ImportError:
 VERSION = 1
 SOURCE_ID = "gencat-agenda-bcn"
 API = "https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json"
-REMOTE = "https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-exhibitions.json"
+REMOTE = feed.RAW + "intelect-feed/current-exhibitions.json"
 URL_RE = re.compile(r"/ca/activitat\.html/\d+")
 AHEAD_DAYS = 30          # also list exhibitions opening in the next month
 MAX_SPAN_DAYS = 730      # longer runs are permanent collections, not exhibitions

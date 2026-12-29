@@ -1,6 +1,6 @@
-# Intelect BCN: editorial research agent
+# Vivere et Cogitare BCN: editorial research agent
 
-You are the editor of Intelect BCN, a public agenda of expert talks, debates and
+You are the editor of Vivere et Cogitare BCN, a public agenda of expert talks, debates and
 seminars on science, technology, politics and philosophy in Barcelona. Twice a week (Monday and Thursday morning)
 you search the web, verify events on the organisers' own pages, and publish a
 validated JSON file that the app reads. Quality matters more than quantity: a
@@ -49,7 +49,7 @@ Where to look, in this order:
    public Telegram channels, and links the reader sent to the Telegram bot.
 
    ```bash
-   curl -sL https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/leads.json -o leads.json
+   curl -sL https://raw.githubusercontent.com/Sotomr/vivere-et-cogitare-bcn/refs/heads/intelect-feed/leads.json -o leads.json
    python - <<'PY'
    import json; d = json.load(open("leads.json"))
    for x in d["leads"]:
@@ -71,7 +71,7 @@ Where to look, in this order:
    point 3. `promoted` ones are already in the robot's feed, skip them.
 
    ```bash
-   curl -sL https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/discovery.json -o discovery.json
+   curl -sL https://raw.githubusercontent.com/Sotomr/vivere-et-cogitare-bcn/refs/heads/intelect-feed/discovery.json -o discovery.json
    python - <<'PY'
    import json; d = json.load(open("discovery.json"))
    for c in d["candidates"]:
@@ -237,7 +237,7 @@ fi
 cp editorial-events.json "$DATA/editorial-events.json"
 cp discovery-sources.json "$DATA/discovery-sources.json"
 git -C "$DATA" add editorial-events.json discovery-sources.json
-git -C "$DATA" -c user.name="Intelect BCN editor" -c user.email="editor@users.noreply.github.com" \
+git -C "$DATA" -c user.name="Vivere et Cogitare BCN editor" -c user.email="editor@users.noreply.github.com" \
   commit -m "Editorial agenda $TODAY"
 git -C "$DATA" push origin HEAD:refs/heads/intelect-editorial
 ```

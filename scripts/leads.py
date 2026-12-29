@@ -35,13 +35,13 @@ except ImportError:
 
 VERSION = 1
 SOURCES = Path(__file__).resolve().parents[1] / "data/leads_sources.json"
-REMOTE = "https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/leads.json"
+REMOTE = feed.RAW + "intelect-feed/leads.json"
 KEEP_DAYS = 21            # announcements older than this are no longer leads
 SUBMISSION_DAYS = 30      # what the reader sends stays until the agent has had several runs
 MAX_PER_SOURCE = 15
 MAX_LEADS = 400
 MAX_BYTES = 3_000_000
-UA = "IntelectBCN-Radar/1.0 (+https://sotomr.github.io/intelect-bcn/)"
+UA = feed.UA + " (+https://sotomr.github.io/vivere-et-cogitare-bcn/)"
 KINDS = {"rss", "telegram", "submission"}
 FILE_KEYS = {"schema_version", "generated_at", "sources", "leads"}
 LEAD_KEYS = {"id", "kind", "source_id", "organizer", "title", "url", "published", "text"}

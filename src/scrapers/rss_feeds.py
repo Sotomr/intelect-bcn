@@ -35,7 +35,7 @@ class RssFeed:
 # User-Agent «navegador» per reduir 403 en alguns mitjans; Accept explícit per Atom/RSS.
 _HTTP_HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (compatible; intelect-bcn/1.0; +https://github.com/Sotomr/intelect-bcn) "
+        "Mozilla/5.0 (compatible; vivere-et-cogitare-bcn/1.0; +https://github.com/Sotomr/vivere-et-cogitare-bcn) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
     ),
     "Accept": (

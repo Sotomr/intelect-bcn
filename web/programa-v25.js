@@ -1,4 +1,4 @@
-/* Intelect BCN, programa setmanal (v25) */
+/* Vivere et Cogitare BCN, programa setmanal (v25) */
 (() => {
   'use strict';
   const baseEvents = Array.isArray(window.INTELECT?.events) ? window.INTELECT.events.slice() : [];
@@ -9,6 +9,15 @@
   const LANG_KEY = 'intelect-lang';
   const RANGE_KEY = 'intelect-programme-days';
   const TZ = 'Europe/Madrid';
+  // The data lives in this site's own GitHub repository: on <owner>.github.io/<repo>/
+  // read both from the address, so renaming the repository never breaks the app.
+  const REPO = (() => {
+    const owner = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : '';
+    const name = location.pathname.split('/').filter(Boolean)[0] || '';
+    return owner && /^[A-Za-z0-9._-]+$/.test(name) ? `${owner}/${name}` : 'Sotomr/vivere-et-cogitare-bcn';
+  })();
+  const RAW = `https://raw.githubusercontent.com/${REPO}/refs/heads/`;
+  const API = `https://api.github.com/repos/${REPO}/contents/`;
 
   /* ── Texts ── */
   const T = {
@@ -55,7 +64,7 @@
       kinds: { lectura: 'Club de lectura', cineforo: 'Cinefòrum', dialogo: 'Debat', laboratorio: 'Laboratori', charla: 'Xerrada', proyeccion: 'Projecció', taller: 'Taller', congreso: 'Congrés' },
       topics: { 'Literatura': 'Literatura', 'Política e historia': 'Política i història', 'Filosofía': 'Filosofia', 'Cine y medios': 'Cinema i mitjans', 'IA y datos': 'IA i dades', 'Ingeniería': 'Enginyeria', 'Empresa y producto': 'Empresa i producte', 'Ciencia': 'Ciència', 'Ciudad y arquitectura': 'Ciutat i arquitectura', 'Arte y fotografía': 'Art i fotografia', 'Economía': 'Economia', 'Ciencia y sociedad': 'Ciència i societat', 'Arte y sociedad': 'Art i societat', 'Economía e historia': 'Economia i història', 'Música y sonido': 'Música i so', 'Política y economía': 'Política i economia', 'Ideas y cultura': 'Idees i cultura' },
       langs: [[/castellano/gi, 'castellà'], [/catal[aá]n/gi, 'català'], [/ingl[eé]s/gi, 'anglès'], [/subt[ií]tulos en/gi, 'subtítols en'], [/franc[eé]s/gi, 'francès']],
-      title: 'Intelect BCN, programa de la setmana',
+      title: 'Vivere et Cogitare BCN, programa de la setmana',
     },
     en: {
       skip: 'Skip to programme', views: 'Views', more: 'Other sections', filters: 'Filters',
@@ -99,7 +108,7 @@
       kinds: { lectura: 'Book club', cineforo: 'Film forum', dialogo: 'Debate', laboratorio: 'Lab', charla: 'Talk', proyeccion: 'Screening', taller: 'Workshop', congreso: 'Conference' },
       topics: { 'Literatura': 'Literature', 'Política e historia': 'Politics and history', 'Filosofía': 'Philosophy', 'Cine y medios': 'Film and media', 'IA y datos': 'AI and data', 'Ingeniería': 'Engineering', 'Empresa y producto': 'Business and product', 'Ciencia': 'Science', 'Ciudad y arquitectura': 'City and architecture', 'Arte y fotografía': 'Art and photography', 'Economía': 'Economics', 'Ciencia y sociedad': 'Science and society', 'Arte y sociedad': 'Art and society', 'Economía e historia': 'Economics and history', 'Música y sonido': 'Music and sound', 'Política y economía': 'Politics and economics', 'Ideas y cultura': 'Ideas and culture' },
       langs: [[/castellano/gi, 'Spanish'], [/catal[aá]n/gi, 'Catalan'], [/ingl[eé]s/gi, 'English'], [/subt[ií]tulos en/gi, 'subtitles in'], [/franc[eé]s/gi, 'French']],
-      title: 'Intelect BCN, this week’s programme',
+      title: 'Vivere et Cogitare BCN, this week’s programme',
     },
   };
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -337,8 +346,8 @@
       <ul class="rows">${list.map(x => expoRow(x, when(x))).join('')}</ul></section>`).join('')
       + `<p class="expo-note">${t().expoNote}</p>`;
   }
-  const EXPO_FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-exhibitions.json';
-  const EXPO_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-exhibitions.json?ref=intelect-feed';
+  const EXPO_FEED = RAW + 'intelect-feed/current-exhibitions.json';
+  const EXPO_API = API + 'current-exhibitions.json?ref=intelect-feed';
   const EXPO_KEY = 'intelect-public-exhibitions-v1', EXPO_MAX_AGE = 9 * 864e5;
   function validExpos(data) {
     const stamp = Date.parse(data?.checked_at);
@@ -397,8 +406,8 @@
         <ul class="rows">${l.map(p => recoItem(p, big)).join('')}</ul></section>`).join('')
       + `<p class="expo-note">${t().recoNote} <button type="button" class="reco-all" data-view="lista">${t().recoSeeAll} →</button></p>`;
   }
-  const RECO_FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/recommendations.json';
-  const RECO_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/recommendations.json?ref=intelect-feed';
+  const RECO_FEED = RAW + 'intelect-feed/recommendations.json';
+  const RECO_API = API + 'recommendations.json?ref=intelect-feed';
   const RECO_KEY = 'intelect-public-recommendations-v1', RECO_MAX_AGE = 4 * 864e5;
   function validReco(data) {
     const stamp = Date.parse(data?.generated_at);
@@ -656,8 +665,8 @@
   addEventListener('intelect-feed', () => { load(); render(); });
 
   /* ── Automatic feed: organiser listings checked twice a day by GitHub Actions ── */
-  const FEED = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/current-events.json';
-  const FEED_API = 'https://api.github.com/repos/Sotomr/intelect-bcn/contents/current-events.json?ref=intelect-feed';
+  const FEED = RAW + 'intelect-feed/current-events.json';
+  const FEED_API = API + 'current-events.json?ref=intelect-feed';
   const FEED_MAX_AGE = 72 * 3600e3, FEED_MAX_BYTES = 2600000;
   // Where a source's events happen when the listing gives no venue or only a room.
   const SOURCE_PLACE = { ateneu: 'ateneu', cccb: 'cccb', 'tertulia-atomica': 'cccb', 'can-carol': 'carol', 'cafes-ub': 'altair',
@@ -716,7 +725,7 @@
     return key;
   }
   /* ── Editorial file: researched on the web twice a week by a scheduled agent ── */
-  const EDITORIAL = 'https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-editorial/editorial-events.json';
+  const EDITORIAL = RAW + 'intelect-editorial/editorial-events.json';
   const EDITORIAL_MAX_AGE = 9 * 864e5;
   const KINDS = new Set(Object.keys(T.ca.kinds));
   // A programme URL can describe several occurrences on the same day. Keep

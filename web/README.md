@@ -1,6 +1,6 @@
-# Intelect BCN web (v25)
+# Vivere et Cogitare BCN web (v25)
 
-Front end of the Intelect BCN agenda: Catalan by default with an English switch.
+Front end of the Vivere et Cogitare BCN agenda: Catalan by default with an English switch.
 Views: Per a tu (picks from the reader's profile), a programme of today plus the
 next 6 days (or 30), a three-month calendar, a 30-day map, Ciència (science
 events plus the centres worth following), Grups (groups from the local scene with

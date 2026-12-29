@@ -99,7 +99,7 @@ def absolute(base, value, same_host=True):
 
 
 def read(url, *, json_data=False, calendar_data=False):
-    request = Request(url, headers={"User-Agent": "IntelectBCN-Radar/1.0 (public event listings)",
+    request = Request(url, headers={"User-Agent": "VivereEtCogitareBCN-Radar/1.0 (public event listings)",
                                    "Accept": "text/calendar" if calendar_data else "application/json" if json_data else "text/html"})
     with urlopen(request, timeout=TIMEOUT) as response:
         if not absolute(url, response.url):

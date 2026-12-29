@@ -193,5 +193,5 @@ def test_robots_most_specific_rule_wins():
     rp = RobotFileParser()
     rp.parse(["User-agent: *", "Allow: /", "Disallow: /api/"])
     rp = f.longest_match(rp)
-    assert not rp.can_fetch("IntelectBCN-Radar/1.0", "https://itnig.net/api/events/calendar/")
-    assert rp.can_fetch("IntelectBCN-Radar/1.0", "https://itnig.net/events/abc/")
+    assert not rp.can_fetch("VivereEtCogitareBCN-Radar/1.0", "https://itnig.net/api/events/calendar/")
+    assert rp.can_fetch("VivereEtCogitareBCN-Radar/1.0", "https://itnig.net/events/abc/")

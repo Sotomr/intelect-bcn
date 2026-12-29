@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (compatible; intelect-bcn/1.0; +https://github.com/) "
+        "Mozilla/5.0 (compatible; vivere-et-cogitare-bcn/1.0; +https://github.com/) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     ),
     "Accept-Language": "ca-ES,ca;q=0.9,es;q=0.8,en;q=0.7",

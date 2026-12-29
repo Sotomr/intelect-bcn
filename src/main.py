@@ -25,7 +25,7 @@ logger = logging.getLogger("intelect_bcn")
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Intelect BCN")
+    parser = argparse.ArgumentParser(description="Vivere et Cogitare BCN")
     parser.add_argument(
         "--mode",
         choices=["ingest", "digest", "full"],

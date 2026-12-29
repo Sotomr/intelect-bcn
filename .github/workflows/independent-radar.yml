@@ -1,4 +1,4 @@
-name: Intelect BCN · Public event feed
+name: Vivere et Cogitare BCN · Public event feed
 
 on:
   workflow_dispatch:
@@ -78,7 +78,7 @@ concurrency:
 
 jobs:
   collect:
-    if: github.repository == 'Sotomr/intelect-bcn'
+    if: github.repository_owner == 'Sotomr'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
@@ -102,7 +102,7 @@ jobs:
           mkdir -p /tmp/feed
           if ! timeout 6m python scripts/discover_sources.py --output /tmp/feed/discovery.json; then
             echo "Discovery failed; keeping the published file"
-            curl -fsSL https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-feed/discovery.json \
+            curl -fsSL https://raw.githubusercontent.com/${{ github.repository }}/refs/heads/intelect-feed/discovery.json \
                  -o /tmp/feed/discovery.json && python scripts/discover_sources.py --validate /tmp/feed/discovery.json \
               || printf '{"schema_version": 1, "generated_at": "%s", "sources": [], "candidates": []}\n' \
                         "$(date -u +%Y-%m-%dT%H:%M:%S+00:00)" > /tmp/feed/discovery.json
@@ -159,7 +159,7 @@ jobs:
           retention-days: 7
 
   publish:
-    if: github.repository == 'Sotomr/intelect-bcn' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
+    if: github.repository_owner == 'Sotomr' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
     runs-on: ubuntu-latest
     timeout-minutes: 4
     needs: collect
@@ -227,13 +227,13 @@ jobs:
           fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'Update the validated public Intelect BCN feed'
+              commit -m 'Update the validated public Vivere et Cogitare BCN feed'
           git push origin "HEAD:refs/heads/$branch"
 
   alert:
     # Opens (or updates) one issue when a source keeps failing or silently empties,
     # and closes it once every source is back. No secrets beyond the job token.
-    if: github.repository == 'Sotomr/intelect-bcn' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    if: github.repository_owner == 'Sotomr' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 3
     needs: [collect, publish]
@@ -251,7 +251,7 @@ jobs:
         run: |
           set -euo pipefail
           report=/tmp/health/health-report.md
-          title="Intelect feed: fonts a revisar"
+          title="Vivere et Cogitare: fonts a revisar"
           gh label create feed-health --color D93F0B --description "Automatic source monitoring" --force >/dev/null
           issue=$(gh issue list --label feed-health --state open --json number --jq '.[0].number // empty')
           if grep -q '^### ⚠️' "$report"; then

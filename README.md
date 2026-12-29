@@ -1,4 +1,4 @@
-# intelect-bcn
+# vivere-et-cogitare-bcn
 
 Bot en Python que recull esdeveniments amb densitat intel·lectual a Barcelona (conferències, debats, geopolítica, cultura), en genera un **digest setmanal** en català (**agrupat per temes**, resum curt, enllaç oficial i **font** de cada línia) i l’envia per **Telegram** (fonts → filtre de soroll → deduplicació → digest HTML → `sendMessage`).
 

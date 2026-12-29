@@ -218,7 +218,7 @@ def build_digest_html(
     _apply_areas(events)
 
     lines: list[str] = [
-        "<b>Intelect BCN</b> — selecció setmanal",
+        "<b>Vivere et Cogitare BCN</b> — selecció setmanal",
         f"<i>{_fmt_day(today.isoformat())}–{_fmt_day(end.isoformat())}</i>",
         "",
     ]

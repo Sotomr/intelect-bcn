@@ -27,7 +27,7 @@ except ImportError:
     from source_registry import PROFILE, fold
 
 VERSION = 1
-EDITORIAL = "https://raw.githubusercontent.com/Sotomr/intelect-bcn/refs/heads/intelect-editorial/editorial-events.json"
+EDITORIAL = feed.RAW + "intelect-editorial/editorial-events.json"
 WINDOW_DAYS = 45
 SOON_DAYS = 7
 MAX_PICKS = 40

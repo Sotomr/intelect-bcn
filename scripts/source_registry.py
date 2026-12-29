@@ -3,11 +3,18 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
 
+# The GitHub repository. In Actions it is always the current one, so renaming the
+# repository never breaks the data URLs; elsewhere the default below.
+REPO = os.environ.get("GITHUB_REPOSITORY") or "Sotomr/vivere-et-cogitare-bcn"
+RAW = f"https://raw.githubusercontent.com/{REPO}/refs/heads/"
+API = f"https://api.github.com/repos/{REPO}"
+UA = "VivereEtCogitareBCN-Radar/1.0"
 REGISTRY = Path(__file__).resolve().parents[1] / "data/sources.json"
 PROFILE = Path(__file__).resolve().parents[1] / "data/profile.json"
 ADAPTERS = {"tribe_api", "ics", "jsonld", "jsonld_detail", "json_api", "filmoteca", "zumzeig", "mooby"}

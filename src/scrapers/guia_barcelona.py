@@ -27,7 +27,7 @@ DEFAULT_GUIA_CSV = (
 )
 
 _HEADERS = {
-    "User-Agent": "intelect-bcn/1.0 (+https://github.com/Sotomr/intelect-bcn)",
+    "User-Agent": "vivere-et-cogitare-bcn/1.0 (+https://github.com/Sotomr/vivere-et-cogitare-bcn)",
     "Accept": "text/csv,*/*",
 }
 

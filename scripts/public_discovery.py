@@ -22,7 +22,7 @@ from urllib.robotparser import RobotFileParser
 from bs4 import BeautifulSoup
 
 
-UA = "IntelectBCN-Radar/1.0"
+UA = "VivereEtCogitareBCN-Radar/1.0"
 DEFAULT = Path(__file__).resolve().parents[1] / "data/public_discovery_sources.json"
 LIMIT = 2_500_000
 TIMEOUT = 12
