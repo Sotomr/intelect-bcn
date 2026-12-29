@@ -4,6 +4,22 @@ Barcino, fons scientiae; iuventus, fons curiositatis. Vivat Barcino et vivat sap
 
 Web-App que recull esdeveniments amb densitat intel·lectual a la millor ciutat del món (conferències, debats, geopolítica, cultura), en genera un **digest setmanal** en català (**agrupat per temes**, resum curt, enllaç oficial i **font** de cada línia). 
 
+## Instal·la l'app al mòbil
+
+L'app és a **https://vivere-et-cogitare-bcn.singlepiano64.chatgpt.site** (cal iniciar sessió amb el compte de ChatGPT).
+
+**iPhone (Safari)**
+1. Obre l'enllaç amb Safari i inicia sessió.
+2. Toca el botó **Compartir** (el quadrat amb la fletxa cap amunt).
+3. Tria **Afegeix a la pantalla d'inici** i toca **Afegeix**.
+
+**Android (Chrome)**
+1. Obre l'enllaç amb Chrome i inicia sessió.
+2. Toca el menú **⋮** (a dalt a la dreta).
+3. Tria **Instal·la l'aplicació** o **Afegeix a la pantalla d'inici**.
+
+Apareix com una app més, amb la icona de Vivere BCN, i s'obre a pantalla completa. Les dades s'actualitzen soles quatre cops al dia.
+
 ## Objectiu vs cobertura actual
 
 | Objectiu | Estat |
@@ -44,8 +60,6 @@ cp .env.example .env   # només variables locals (no es puja al repo)
 python src/main.py
 ```
 
-El **chat id** no va al codi: el poses al `.env` o als secrets de GitHub. Per obtenir-lo **només des de Telegram**: obre [@userinfobot](https://t.me/userinfobot) i copia el número que et mostra (xat privat amb tu). Abans envia `/start` al teu bot. Opcional: `scripts/get_chat_id.py` si prefereixes que surti el id en terminal després d’escriure al bot.
-
 Prova sense enviar res:
 
 ```bash
@@ -64,8 +78,6 @@ El workflow fa commit de:
 - `data/seen_event_keys.json` — registre de sessions **ja vistes** (per calcular **novetats** de veritat: només apareixen actes nous respecte a execucions anteriors, encara que canviï la setmana del calendari)
 
 Pots executar-lo manualment (`workflow_dispatch`) o canviar el `cron` a diari si vols avisos més sovint.
-
-Configura els secrets `TELEGRAM_BOT_TOKEN` i `TELEGRAM_CHAT_ID`.
 
 ## Tests
 
