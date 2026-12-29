@@ -70,3 +70,4 @@ Configura els secrets `TELEGRAM_BOT_TOKEN` i `TELEGRAM_CHAT_ID`.
 ```bash
 pytest tests/
 ```
+

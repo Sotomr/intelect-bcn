@@ -3,7 +3,7 @@
 Obté el TELEGRAM_CHAT_ID escrivint al teu bot (no cal userinfobot ni el navegador).
 
 Ús:
-  cd /Users/ferransoto/intelect-bcn
+  cd <carpeta del repositori>
   export TELEGRAM_BOT_TOKEN="el_token_de_BotFather"
   python3 scripts/get_chat_id.py
 

@@ -32,3 +32,4 @@ def test_to_dict_does_not_persist_placeholder():
         url="https://example.org/e",
     )
     assert e.to_dict()["institution"] == ""
+
