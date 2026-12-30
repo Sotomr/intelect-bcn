@@ -48,7 +48,7 @@
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `Del ${a} ${T.ca.monthOf(ma)} de ${ya} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : ma === mb ? `Del ${a} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : `Del ${a} ${T.ca.monthOf(ma)} al ${b} ${T.ca.monthOf(mb)} de ${yb}`,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
       h1: { lista: ['Tot el programa', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
-      fromToday: 'Tot el programa',
+      weekThis: 'Aquesta setmana', weekNext: 'Setmana vinent', weekGo: 'Setmana següent', weekBack: 'Setmana anterior',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
       until: t => `fins a les ${t}`, tbc: 'Hora per confirmar',
@@ -91,7 +91,7 @@
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `${ma} ${a}, ${ya} to ${mb} ${b}, ${yb}` : ma === mb ? `${mb} ${a} to ${b}, ${yb}` : `${ma} ${a} to ${mb} ${b}, ${yb}`,
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
       h1: { lista: ['Everything on', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
-      fromToday: 'Everything',
+      weekThis: 'This week', weekNext: 'Next week', weekGo: 'Next week', weekBack: 'Previous week',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
       until: t => `until ${t}`, tbc: 'Time to be confirmed',
@@ -209,7 +209,7 @@
 
   // Programa runs to the last day with data; the strip still jumps to one of the next seven days.
   const WEEK_DAYS = 7;
-  const state = { view: 'perati', day: 'all', group: 'todos' };
+  const state = { view: 'perati', day: 'all', group: 'todos', week: 0 };
   let ALL = [];
   let EXPOS = [];
   let RECO = [];
@@ -229,7 +229,9 @@
       ALL.push(e);
     }
   };
-  const listDays = () => [...Array(WEEK_DAYS)].map((_, i) => addDays(TODAY, i));
+  const weekStart = () => addDays(TODAY, WEEK_DAYS * state.week);
+  const listDays = () => [...Array(WEEK_DAYS)].map((_, i) => addDays(weekStart(), i));
+  const maxWeek = () => { let w = 0; while (addDays(TODAY, WEEK_DAYS * (w + 1)) <= lastList()) w++; return w; };
   const lastList = () => (ALL.length ? ALL[ALL.length - 1].date : TODAY);
   const byGroup = e => state.group === 'todos' || groupOf(e.topic, e.title) === state.group;
   const visible = () => ALL.filter(e => e.date <= lastList())
@@ -259,14 +261,19 @@
 
   /* ── Programme range, day strip and topics ── */
   function renderControls() {
-    const inWeek = ALL.filter(e => e.date <= addDays(TODAY, WEEK_DAYS - 1)).filter(byGroup);
-    const total = ALL.filter(byGroup).length;
-    let html = `<button type="button" class="day all" data-day="all" aria-pressed="${state.day === 'all'}"><small>${t().fromToday}</small><strong>${t().all}</strong><span>${total}</span></button>`;
-    html += listDays().map(d => {
+    state.week = Math.min(state.week, maxWeek());
+    const days = listDays(), first = days[0], last = days[WEEK_DAYS - 1];
+    const inWeek = ALL.filter(e => e.date >= first && e.date <= last).filter(byGroup);
+    const label = state.week === 0 ? t().weekThis : state.week === 1 ? t().weekNext
+      : (month(first) === month(last) ? `${dayNum(first)}–${dayNum(last)} ${month(last)}` : `${dayNum(first)} ${month(first)} – ${dayNum(last)} ${month(last)}`);
+    let html = state.week > 0 ? `<button type="button" class="day nav" data-week="-1" aria-label="${t().weekBack}"><small>&nbsp;</small><strong>←</strong><span>&nbsp;</span></button>` : '';
+    html += `<button type="button" class="day all" data-day="all" aria-pressed="${state.day === 'all'}"><small>${cap(label)}</small><strong>${t().all}</strong><span>${inWeek.length}</span></button>`;
+    html += days.map(d => {
       const n = inWeek.filter(e => e.date === d).length;
       const label = d === TODAY ? t().todayShort : t().days[wdIndex(d)];
       return `<button type="button" class="day" data-day="${d}" aria-pressed="${state.day === d}" ${n ? '' : 'disabled'} aria-label="${t().daysLong[wdIndex(d)]} ${dayNum(d)}, ${t().count(n)}"><small>${cap(label)}</small><strong>${dayNum(d)}</strong><span>${n}</span></button>`;
     }).join('');
+    if (state.week < maxWeek()) html += `<button type="button" class="day nav" data-week="1" aria-label="${t().weekGo}"><small>${t().weekGo}</small><strong>→</strong><span>&nbsp;</span></button>`;
     $('#days').innerHTML = html;
     $('#days').setAttribute('aria-label', t().filters);
     $('.week-nav').hidden = state.view === 'calendari';
@@ -296,7 +303,7 @@
   function grouped(list) {
     const by = new Map();
     list.forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
-    return [...by].map(([d, l]) => `<section class="daygroup" aria-label="${t().daysLong[wdIndex(d)]} ${dayNum(d)}">
+    return [...by].map(([d, l]) => `<section class="daygroup" data-date="${d}" aria-label="${t().daysLong[wdIndex(d)]} ${dayNum(d)}">
       <header><h2>${dayTitle(d)}<span>${t().dayHead(dayNum(d), month(d))}</span></h2><p>${t().count(l.length)}</p>${expoMarks(d)}</header>
       <ul class="rows">${l.map(row).join('')}</ul>
     </section>`).join('');
@@ -530,6 +537,15 @@
     const n = ALL.filter(e => saved.has(e.id)).length;
     const c = $('#saved-count'); c.textContent = n; c.hidden = !n;
   }
+  // The list always runs to the last day; the week strip only moves the reader to a week.
+  function scrollToWeek() {
+    if (state.week === 0) { window.scrollTo({ top: $('.mast').offsetTop + $('.mast').offsetHeight - $('.top').offsetHeight, behavior: 'smooth' }); return; }
+    const start = weekStart();
+    const sec = [...document.querySelectorAll('#programa .daygroup[data-date]')].find(x => x.dataset.date >= start);
+    if (!sec) return;
+    const stick = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--stick')) || 190;
+    window.scrollTo({ top: sec.getBoundingClientRect().top + window.scrollY - stick + 8, behavior: 'smooth' });
+  }
   function stickyOffset() {
     const top = $('.top').offsetHeight, ctr = $('.controls');
     const root = document.documentElement.style;
@@ -569,6 +585,12 @@
       if (state.view !== 'perati') window.scrollTo({ top: $('.mast').offsetTop + $('.mast').offsetHeight - $('.top').offsetHeight, behavior: 'smooth' });
       return;
     }
+    if (el.dataset.week) {
+      state.week = Math.max(0, Math.min(maxWeek(), state.week + Number(el.dataset.week)));
+      state.day = 'all';
+      render(); scrollToWeek(); return;
+    }
+    if (el.dataset.day === 'all' && state.view === 'lista') { state.day = 'all'; render(); scrollToWeek(); return; }
     if (el.dataset.day) { state.day = el.dataset.day; render(); return; }
     if (el.dataset.cal) {
       calDay = el.dataset.cal; calPicked = true; renderCal();
