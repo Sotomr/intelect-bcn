@@ -22,7 +22,7 @@ python scripts/editorial_feed.py --tidy editorial-events.json --today "$TODAY"
 ```
 
 `--tidy` drops events that already happened and resets the window to today plus
-120 days (the app shows a seven-day programme, a 30-day map and a three-month
+120 days (the app shows a programme up to the last known day and a three-month
 calendar).
 
 ## 2. Re-check what is coming up this week

@@ -7,7 +7,6 @@
   let places = { ...basePlaces };
   const SAVE_KEY = 'intelect-saved-v10';
   const LANG_KEY = 'intelect-lang';
-  const RANGE_KEY = 'intelect-programme-days';
   const TZ = 'Europe/Madrid';
   // The data lives in this site's own GitHub repository: on <owner>.github.io/<repo>/
   // read both from the address, so renaming the repository never breaks the app.
@@ -48,8 +47,8 @@
       monthOf: m => (/^[aeiou]/.test(m) ? 'd’' : 'de ') + m,
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `Del ${a} ${T.ca.monthOf(ma)} de ${ya} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : ma === mb ? `Del ${a} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : `Del ${a} ${T.ca.monthOf(ma)} al ${b} ${T.ca.monthOf(mb)} de ${yb}`,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
-      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mes: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
-      fromToday: 'Set dies', rangeLabel: 'Abast del programa', weekChoice: '7 dies', monthChoice: '30 dies',
+      h1: { lista: ['Tot el programa', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
+      fromToday: 'Tot el programa',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
       until: t => `fins a les ${t}`, tbc: 'Hora per confirmar',
@@ -91,8 +90,8 @@
       months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `${ma} ${a}, ${ya} to ${mb} ${b}, ${yb}` : ma === mb ? `${mb} ${a} to ${b}, ${yb}` : `${ma} ${a} to ${mb} ${b}, ${yb}`,
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
-      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mes: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
-      fromToday: 'Seven days', rangeLabel: 'Programme date range', weekChoice: '7 days', monthChoice: '30 days',
+      h1: { lista: ['Everything on', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
+      fromToday: 'Everything',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
       until: t => `until ${t}`, tbc: 'Time to be confirmed',
@@ -208,10 +207,9 @@
   try { saved = new Set(JSON.parse(localStorage.getItem(SAVE_KEY) || '[]')); } catch { saved = new Set(); }
   const persist = () => { try { localStorage.setItem(SAVE_KEY, JSON.stringify([...saved])); } catch {} };
 
-  const WEEK_DAYS = 7, MONTH_DAYS = 30;
-  let programmeDays = WEEK_DAYS;
-  try { if (localStorage.getItem(RANGE_KEY) === String(MONTH_DAYS)) programmeDays = MONTH_DAYS; } catch {}
-  const state = { view: 'perati', day: 'all', group: 'todos', programmeDays };
+  // Programa runs to the last day with data; the strip still jumps to one of the next seven days.
+  const WEEK_DAYS = 7;
+  const state = { view: 'perati', day: 'all', group: 'todos' };
   let ALL = [];
   let EXPOS = [];
   let RECO = [];
@@ -232,7 +230,7 @@
     }
   };
   const listDays = () => [...Array(WEEK_DAYS)].map((_, i) => addDays(TODAY, i));
-  const lastList = () => addDays(TODAY, state.programmeDays - 1);
+  const lastList = () => (ALL.length ? ALL[ALL.length - 1].date : TODAY);
   const byGroup = e => state.group === 'todos' || groupOf(e.topic, e.title) === state.group;
   const visible = () => ALL.filter(e => e.date <= lastList())
     .filter(e => state.day === 'all' || e.date === state.day)
@@ -255,33 +253,20 @@
     $('#week-range').textContent = ['guardados', 'expos', 'perati', 'grups'].includes(state.view) ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
     $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : state.view === 'perati' ? t().recoCount(RECO.length)
       : state.view === 'grups' ? '' : t().count(n);
-    const headline = state.view === 'lista' && state.programmeDays === MONTH_DAYS ? 'mes' : state.view;
+    const headline = state.view;
     $('#titular').innerHTML = t().h1[headline].map(l => `<span>${l}</span>`).join('');
   }
 
   /* ── Programme range, day strip and topics ── */
-  const rangeControls = document.createElement('div');
-  rangeControls.className = 'topics';
-  rangeControls.setAttribute('role', 'group');
-  // Reuse the app's existing filter-button appearance without changing the map controls.
-  rangeControls.style.marginBottom = '10px';
-  rangeControls.innerHTML = `<button type="button" data-programme-days="${WEEK_DAYS}"></button><button type="button" data-programme-days="${MONTH_DAYS}"></button>`;
-  rangeControls.querySelectorAll('button').forEach(button => { button.style.minHeight = '44px'; });
-  $('.week-nav').prepend(rangeControls);
   function renderControls() {
-    rangeControls.setAttribute('aria-label', t().rangeLabel);
-    rangeControls.querySelectorAll('button').forEach(button => {
-      button.textContent = Number(button.dataset.programmeDays) === WEEK_DAYS ? t().weekChoice : t().monthChoice;
-      button.setAttribute('aria-pressed', Number(button.dataset.programmeDays) === state.programmeDays);
-    });
     const inWeek = ALL.filter(e => e.date <= addDays(TODAY, WEEK_DAYS - 1)).filter(byGroup);
-    let html = `<button type="button" class="day all" data-day="all" aria-pressed="${state.day === 'all'}"><small>${t().fromToday}</small><strong>${t().all}</strong><span>${inWeek.length}</span></button>`;
+    const total = ALL.filter(byGroup).length;
+    let html = `<button type="button" class="day all" data-day="all" aria-pressed="${state.day === 'all'}"><small>${t().fromToday}</small><strong>${t().all}</strong><span>${total}</span></button>`;
     html += listDays().map(d => {
       const n = inWeek.filter(e => e.date === d).length;
       const label = d === TODAY ? t().todayShort : t().days[wdIndex(d)];
       return `<button type="button" class="day" data-day="${d}" aria-pressed="${state.day === d}" ${n ? '' : 'disabled'} aria-label="${t().daysLong[wdIndex(d)]} ${dayNum(d)}, ${t().count(n)}"><small>${cap(label)}</small><strong>${dayNum(d)}</strong><span>${n}</span></button>`;
     }).join('');
-    $('#days').hidden = state.programmeDays !== WEEK_DAYS;
     $('#days').innerHTML = html;
     $('#days').setAttribute('aria-label', t().filters);
     $('.week-nav').hidden = state.view === 'calendari';
@@ -583,14 +568,6 @@
       render();
       if (state.view !== 'perati') window.scrollTo({ top: $('.mast').offsetTop + $('.mast').offsetHeight - $('.top').offsetHeight, behavior: 'smooth' });
       return;
-    }
-    if (el.dataset.programmeDays) {
-      const days = Number(el.dataset.programmeDays);
-      if (days !== WEEK_DAYS && days !== MONTH_DAYS) return;
-      state.programmeDays = days;
-      state.day = 'all';
-      try { localStorage.setItem(RANGE_KEY, String(days)); } catch {}
-      render(); return;
     }
     if (el.dataset.day) { state.day = el.dataset.day; render(); return; }
     if (el.dataset.cal) {
