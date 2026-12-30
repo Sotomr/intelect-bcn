@@ -369,8 +369,16 @@
     const key = linkKey(p.url);
     return ALL.find(e => e.date === p.date && (linkKey(e.extra?.auto?.sourceUrl || e.url) === key || norm(e.title) === norm(p.title)));
   }
+  // Picks carry no topic of their own: use the matching programme event, else the pick's reasons.
+  function recoGroup(p, e) {
+    if (e) return groupOf(e.topic, e.title);
+    const why = p.reasons.map(r => r.ca).join(' ').toLowerCase();
+    if (/tecnolog|\bia\b|intel·ligència artificial|dades/.test(why)) return 'tech';
+    return groupOf(why, p.title);
+  }
   function recoItem(p, big) {
     const e = recoEvent(p), on = e && saved.has(e.id);
+    const g = recoGroup(p, e);
     const title = e ? `<button type="button" class="title" data-open="${esc(e.id)}">${esc(clean(p.title))}</button>`
       : `<a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(clean(p.title))}</a>`;
     const when = p.date === TODAY ? (p.time ? `${t().today} · ${p.time}` : t().today)
@@ -386,7 +394,8 @@
         <p class="who">${esc(clean(p.organizer))}${p.sessions > 1 ? ` <span class="reco-more">${t().recoSessions(p.sessions - 1)}</span>` : ''}</p>
         ${why ? `<ul class="reco-why">${why}</ul>` : ''}
       </div>
-      ${e ? `<button type="button" class="save" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(p.title)}">${BOOK}</button>` : '<span></span>'}
+      <div class="side"><span class="tag tag-${g}">${esc(t().tags[g])}</span>
+      ${e ? `<button type="button" class="save" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(p.title)}">${BOOK}</button>` : ''}</div>
     </li>`;
   }
   function renderReco() {
