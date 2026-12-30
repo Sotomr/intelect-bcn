@@ -92,6 +92,12 @@ h1 .red{color:var(--red)}
 .where{margin:7px 0 0;font-size:15px;font-weight:600;line-height:1.35}
 .who{margin:2px 0 0;font-size:15px;color:var(--ink-2);line-height:1.35}
 .what{margin:6px 0 0;font-size:13px;color:var(--ink-3)}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.tag{--c:var(--ink-3);display:inline-block;transform:skewX(-14deg);background:var(--c);color:#fff;padding:4px 10px 3px;font:700 11px/1.2 var(--font);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;border-radius:2px}
+.tag-ideas{--c:#2b55b8}
+.tag-ciencia{--c:#16805a}
+.tag-tech{--c:#6a3fc4}
+.tag-cultura{--c:#b7791f}
 .save{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--hair);border-radius:50%;background:none}
 .save svg{width:17px;height:17px;stroke-width:1.8}
 .save:hover{border-color:var(--ink)}
@@ -162,7 +168,8 @@ h1 .red{color:var(--red)}
   .row{grid-template-columns:60px 1fr auto;padding:14px 0 15px}
   .row time{font-size:24px}
   .save{width:36px;height:36px}
-  .what{display:none}
+  .what{font-size:12px;margin-top:4px}
+  .tag{font-size:9.5px;padding:3px 7px 2px}
   #ficha{max-height:92vh;margin:auto 0 0;width:100%;border-radius:12px 12px 0 0;box-shadow:none;border-width:1px 0 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

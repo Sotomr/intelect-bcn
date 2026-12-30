@@ -50,6 +50,7 @@
       h1: { lista: ['Tot el programa', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
       weekThis: 'Aquesta setmana', weekNext: 'Setmana vinent', weekGo: 'Setmana següent', weekBack: 'Setmana anterior',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
+      tags: { ideas: 'Idees', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Cultura' },
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
       until: t => `fins a les ${t}`, tbc: 'Hora per confirmar',
       dayHead: (d, m) => `${d} ${m}`,
@@ -93,6 +94,7 @@
       h1: { lista: ['Everything on', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
       weekThis: 'This week', weekNext: 'Next week', weekGo: 'Next week', weekBack: 'Previous week',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
+      tags: { ideas: 'Ideas', ciencia: 'Science', tech: 'Tech', cultura: 'Culture' },
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
       until: t => `until ${t}`, tbc: 'Time to be confirmed',
       dayHead: (d, m) => `${m} ${d}`,
@@ -285,7 +287,10 @@
   function row(e) {
     const p = placeOf(e.place);
     const where = clean([p.name, p.area].filter(Boolean).join(', '));
-    const what = [kindLabel(e.kind), topicLabel(e.topic)].filter(Boolean).join(', ');
+    // Every event gets its area tag from its topic, so new feed events are tagged with no extra work.
+    const g = groupOf(e.topic, e.title), tag = t().tags[g];
+    const topic = topicLabel(e.topic);
+    const what = [kindLabel(e.kind), topic && topic.toLowerCase() !== tag.toLowerCase() ? topic : ''].filter(Boolean).join(' · ');
     const on = saved.has(e.id);
     return `<li class="row" data-id="${esc(e.id)}">
       <time datetime="${e.date}T${e.start || '00:00'}">${e.start || `<small>${t().tbc}</small>`}${e.start && e.end ? `<small>${t().until(e.end)}</small>` : ''}</time>
@@ -296,7 +301,8 @@
         ${e.more?.length ? `<p class="more-times">${esc(t().sessions(e.more.length))}${e.more.some(Boolean) ? ': ' + esc(e.more.filter(Boolean).join(', ')) : ''}</p>` : ''}
         ${what ? `<p class="what">${esc(what)}</p>` : ''}
       </div>
-      <button type="button" class="save" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(e.title)}">${BOOK}</button>
+      <div class="side"><span class="tag tag-${g}">${esc(tag)}</span>
+      <button type="button" class="save" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(e.title)}">${BOOK}</button></div>
     </li>`;
   }
   const dayTitle = d => d === TODAY ? t().today : t().daysLong[wdIndex(d)];
