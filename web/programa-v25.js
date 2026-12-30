@@ -62,7 +62,7 @@
       kinds: { lectura: 'Club de lectura', cineforo: 'Cinefòrum', dialogo: 'Debat', laboratorio: 'Laboratori', charla: 'Xerrada', proyeccion: 'Projecció', taller: 'Taller', congreso: 'Congrés' },
       topics: { 'Literatura': 'Literatura', 'Política e historia': 'Política i història', 'Filosofía': 'Filosofia', 'Cine y medios': 'Cinema i mitjans', 'IA y datos': 'IA i dades', 'Ingeniería': 'Enginyeria', 'Empresa y producto': 'Empresa i producte', 'Ciencia': 'Ciència', 'Ciudad y arquitectura': 'Ciutat i arquitectura', 'Arte y fotografía': 'Art i fotografia', 'Economía': 'Economia', 'Ciencia y sociedad': 'Ciència i societat', 'Arte y sociedad': 'Art i societat', 'Economía e historia': 'Economia i història', 'Música y sonido': 'Música i so', 'Política y economía': 'Política i economia', 'Ideas y cultura': 'Idees i cultura' },
       langs: [[/castellano/gi, 'castellà'], [/catal[aá]n/gi, 'català'], [/ingl[eé]s/gi, 'anglès'], [/subt[ií]tulos en/gi, 'subtítols en'], [/franc[eé]s/gi, 'francès']],
-      title: 'Vivere et Cogitare BCN, programa de la setmana',
+      title: 'Vivere et Cogitare, programa de la setmana',
     },
     en: {
       skip: 'Skip to programme', views: 'Views', more: 'Other sections', filters: 'Filters',
@@ -105,7 +105,7 @@
       kinds: { lectura: 'Book club', cineforo: 'Film forum', dialogo: 'Debate', laboratorio: 'Lab', charla: 'Talk', proyeccion: 'Screening', taller: 'Workshop', congreso: 'Conference' },
       topics: { 'Literatura': 'Literature', 'Política e historia': 'Politics and history', 'Filosofía': 'Philosophy', 'Cine y medios': 'Film and media', 'IA y datos': 'AI and data', 'Ingeniería': 'Engineering', 'Empresa y producto': 'Business and product', 'Ciencia': 'Science', 'Ciudad y arquitectura': 'City and architecture', 'Arte y fotografía': 'Art and photography', 'Economía': 'Economics', 'Ciencia y sociedad': 'Science and society', 'Arte y sociedad': 'Art and society', 'Economía e historia': 'Economics and history', 'Música y sonido': 'Music and sound', 'Política y economía': 'Politics and economics', 'Ideas y cultura': 'Ideas and culture' },
       langs: [[/castellano/gi, 'Spanish'], [/catal[aá]n/gi, 'Catalan'], [/ingl[eé]s/gi, 'English'], [/subt[ií]tulos en/gi, 'subtitles in'], [/franc[eé]s/gi, 'French']],
-      title: 'Vivere et Cogitare BCN, this week’s programme',
+      title: 'Vivere et Cogitare, this week’s programme',
     },
   };
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);

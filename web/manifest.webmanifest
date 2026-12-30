@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Vivere et Cogitare BCN",
-  "short_name": "Vivere BCN",
+  "name": "Vivere et Cogitare",
+  "short_name": "Vivere et Cogitare",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
