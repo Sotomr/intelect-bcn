@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:26:36.213276+00:00",
+ "generated_at": "2026-12-30T01:53:22.481434+00:00",
  "timezone": "Europe/Madrid",
  "window": {
-  "start": "2026-12-29",
-  "end": "2027-02-12"
+  "start": "2026-12-30",
+  "end": "2027-02-13"
  },
  "picks": [
   {
@@ -35,29 +35,6 @@
    "id": "b033561d0f63a2ebb8f3"
   },
   {
-   "title": "Economia i Geopolítica. Europa davant el nou món",
-   "organizer": "Ateneu Barcelonès",
-   "date": "2027-01-11",
-   "time": "18:30",
-   "venue": "Auditori Oriol Bohigas",
-   "url": "https://ateneubcn.cat/activitats/economia-i-geopolitica-europa-davant-el-nou-mon/",
-   "summary": "",
-   "score": 9.0,
-   "reasons": [
-    {
-     "ca": "Economia",
-     "en": "Economics"
-    },
-    {
-     "ca": "Geopolítica",
-     "en": "Geopolitics"
-    }
-   ],
-   "sessions": 1,
-   "highlight": true,
-   "id": "55e7ab8f0b599eb4e333"
-  },
-  {
    "title": "Transformaciones eco-sociales y cohesión territorial",
    "organizer": "Palau Macaya, Marta Lozano Molano, África Rodríguez García i Federica Ravera Cerda",
    "date": "2027-01-12",
@@ -85,52 +62,6 @@
    "id": "73efac0e1630a5257301"
   },
   {
-   "title": "What Gaia DR4 tell us about black holes and star clusters",
-   "organizer": "ICCUB",
-   "date": "2027-01-11",
-   "time": "12:00",
-   "venue": "Facultat de Física UB, Pere Pascual 540 Room, 5th floor",
-   "url": "https://icc.ub.edu/event/what-gaia-dr4-tell-us-about-black-holes-and-star-clusters",
-   "summary": "",
-   "score": 8.0,
-   "reasons": [
-    {
-     "ca": "Quàntica i física",
-     "en": "Quantum and physics"
-    },
-    {
-     "ca": "Centre de recerca",
-     "en": "Research centre"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "8d2be275cd3219b0a7f9"
-  },
-  {
-   "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
-   "organizer": "ICCUB",
-   "date": "2027-01-13",
-   "time": "14:00",
-   "venue": "Facultat de Física UB, Pere Pascual 540 Room, 5th floor",
-   "url": "https://icc.ub.edu/event/lives-and-afterlives-massive-stars-black-holes-in-era-gwtc-6-and-gaia-dr4",
-   "summary": "",
-   "score": 8.0,
-   "reasons": [
-    {
-     "ca": "Quàntica i física",
-     "en": "Quantum and physics"
-    },
-    {
-     "ca": "Centre de recerca",
-     "en": "Research centre"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "fb073afff7ce38d76625"
-  },
-  {
    "title": "Esben Friis-Jensen on VC vs. Bootstrapping, Selling, and Starting a Third Time",
    "organizer": "AI Campus Barcelona, Vincent Jong i Esben Friis-Jensen",
    "date": "2027-01-13",
@@ -154,8 +85,77 @@
     }
    ],
    "sessions": 1,
-   "highlight": false,
+   "highlight": true,
    "id": "bae44e88f74a52585586"
+  },
+  {
+   "title": "What Gaia DR4 tell us about black holes and star clusters",
+   "organizer": "ICCUB",
+   "date": "2027-01-11",
+   "time": "12:00",
+   "venue": "Facultat de Física UB, Pere Pascual 540 Room, 5th floor",
+   "url": "https://icc.ub.edu/event/what-gaia-dr4-tell-us-about-black-holes-and-star-clusters",
+   "summary": "",
+   "score": 8.0,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "8d2be275cd3219b0a7f9"
+  },
+  {
+   "title": "Economia i Geopolítica. Europa davant el nou món",
+   "organizer": "Ateneu Barcelonès",
+   "date": "2027-01-11",
+   "time": "18:30",
+   "venue": "Auditori Oriol Bohigas",
+   "url": "https://ateneubcn.cat/activitats/economia-i-geopolitica-europa-davant-el-nou-mon/",
+   "summary": "",
+   "score": 9.0,
+   "reasons": [
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Geopolítica",
+     "en": "Geopolitics"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "55e7ab8f0b599eb4e333"
+  },
+  {
+   "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
+   "organizer": "ICCUB",
+   "date": "2027-01-13",
+   "time": "14:00",
+   "venue": "Facultat de Física UB, Pere Pascual 540 Room, 5th floor",
+   "url": "https://icc.ub.edu/event/lives-and-afterlives-massive-stars-black-holes-in-era-gwtc-6-and-gaia-dr4",
+   "summary": "",
+   "score": 8.0,
+   "reasons": [
+    {
+     "ca": "Quàntica i física",
+     "en": "Quantum and physics"
+    },
+    {
+     "ca": "Centre de recerca",
+     "en": "Research centre"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "fb073afff7ce38d76625"
   },
   {
    "title": "Building Discovery Engines for Multi-Messenger Astrophysics",
