@@ -23,7 +23,7 @@
   const T = {
     ca: {
       skip: 'Salta al programa', views: 'Vistes', more: 'Altres seccions', filters: 'Filtres',
-      navList: 'Programa', navMap: 'Mapa', navSaved: 'Desats', navExpo: 'Exposicions', navForYou: 'Per a tu',
+      navList: 'Programa', navSaved: 'Desats', navExpo: 'Exposicions', navForYou: 'Per a tu',
       navCal: 'Calendari', navScience: 'Ciència', navGroups: 'Grups',
       recoTop: 'No t’ho perdis', recoMore: 'També per a tu', recoCount: n => `${n} ${n === 1 ? 'recomanació' : 'recomanacions'}`,
       recoSessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`, recoEmpty: 'Encara no hi ha recomanacions. Mira el programa complet.',
@@ -48,15 +48,14 @@
       monthOf: m => (/^[aeiou]/.test(m) ? 'd’' : 'de ') + m,
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `Del ${a} ${T.ca.monthOf(ma)} de ${ya} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : ma === mb ? `Del ${a} al ${b} ${T.ca.monthOf(mb)} de ${yb}` : `Del ${a} ${T.ca.monthOf(ma)} al ${b} ${T.ca.monthOf(mb)} de ${yb}`,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
-      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mapa: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
+      h1: { lista: ['Aquesta setmana', 'a <span class="red">Barcelona</span>'], mes: ['Aquest mes', 'a <span class="red">Barcelona</span>'], guardados: ['Els teus', '<span class="red">plans</span>'], expos: ['Exposicions', 'a <span class="red">Barcelona</span>'], perati: ['Triat', 'per a <span class="red">tu</span>'], calendari: ['Tres mesos', 'a <span class="red">Barcelona</span>'], ciencia: ['Ciència', 'a <span class="red">Barcelona</span>'], grups: ['Grups', 'per <span class="red">seguir</span>'] },
       fromToday: 'Set dies', rangeLabel: 'Abast del programa', weekChoice: '7 dies', monthChoice: '30 dies',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       groups: { todos: 'Tot', ideas: 'Idees i política', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Llibres, cinema i art' },
       until: t => `fins a les ${t}`, tbc: 'Hora per confirmar',
       dayHead: (d, m) => `${d} ${m}`,
       empty: 'No hi ha activitats amb aquests filtres.', reset: 'Mostra-ho tot',
-      emptySaved: 'Encara no has desat cap activitat.', emptyMap: 'No hi ha activitats al mapa.',
-      noMap: 'El mapa no està disponible.',
+      emptySaved: 'Encara no has desat cap activitat.',
       save: 'Desa', saved: 'Desat', unsave: 'Treu de desats', close: 'Tanca',
       when: (wd, d, m, s, e) => `${cap(wd)} ${d} ${T.ca.monthOf(m)}${s ? (e ? `, de ${s} a ${e}` : `, a les ${s}`) : ''}`,
       place: 'Lloc', format: 'Format', language: 'Idioma', price: 'Entrada', note: 'Nota',
@@ -68,7 +67,7 @@
     },
     en: {
       skip: 'Skip to programme', views: 'Views', more: 'Other sections', filters: 'Filters',
-      navList: 'Programme', navMap: 'Map', navSaved: 'Saved', navExpo: 'Exhibitions', navForYou: 'For you',
+      navList: 'Programme', navSaved: 'Saved', navExpo: 'Exhibitions', navForYou: 'For you',
       navCal: 'Calendar', navScience: 'Science', navGroups: 'Groups',
       recoTop: 'Don’t miss', recoMore: 'Also for you', recoCount: n => `${n} ${n === 1 ? 'pick' : 'picks'}`,
       recoSessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`, recoEmpty: 'No recommendations yet. See the full programme.',
@@ -92,15 +91,14 @@
       months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
       range: (a, b, ma, mb, ya, yb) => ya !== yb ? `${ma} ${a}, ${ya} to ${mb} ${b}, ${yb}` : ma === mb ? `${mb} ${a} to ${b}, ${yb}` : `${ma} ${a} to ${mb} ${b}, ${yb}`,
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
-      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mapa: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
+      h1: { lista: ['This week', 'in <span class="red">Barcelona</span>'], mes: ['This month', 'in <span class="red">Barcelona</span>'], guardados: ['Your', '<span class="red">plans</span>'], expos: ['Exhibitions', 'in <span class="red">Barcelona</span>'], perati: ['Picked', 'for <span class="red">you</span>'], calendari: ['Three months', 'in <span class="red">Barcelona</span>'], ciencia: ['Science', 'in <span class="red">Barcelona</span>'], grups: ['Groups', 'to <span class="red">follow</span>'] },
       fromToday: 'Seven days', rangeLabel: 'Programme date range', weekChoice: '7 days', monthChoice: '30 days',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       groups: { todos: 'All', ideas: 'Ideas and politics', ciencia: 'Science', tech: 'Technology', cultura: 'Books, film and art' },
       until: t => `until ${t}`, tbc: 'Time to be confirmed',
       dayHead: (d, m) => `${m} ${d}`,
       empty: 'No events match these filters.', reset: 'Show everything',
-      emptySaved: 'You haven’t saved anything yet.', emptyMap: 'No events on the map.',
-      noMap: 'The map is not available.',
+      emptySaved: 'You haven’t saved anything yet.',
       save: 'Save', saved: 'Saved', unsave: 'Remove from saved', close: 'Close',
       when: (wd, d, m, s, e) => `${wd}, ${m} ${d}${s ? (e ? `, ${s} to ${e}` : ` at ${s}`) : ''}`,
       place: 'Venue', format: 'Format', language: 'Language', price: 'Admission', note: 'Note',
@@ -235,12 +233,10 @@
   };
   const listDays = () => [...Array(WEEK_DAYS)].map((_, i) => addDays(TODAY, i));
   const lastList = () => addDays(TODAY, state.programmeDays - 1);
-  const lastMap = () => addDays(TODAY, MONTH_DAYS - 1);
   const byGroup = e => state.group === 'todos' || groupOf(e.topic, e.title) === state.group;
   const visible = () => ALL.filter(e => e.date <= lastList())
     .filter(e => state.day === 'all' || e.date === state.day)
     .filter(byGroup);
-  const mapVisible = () => ALL.filter(e => e.date <= lastMap()).filter(byGroup);
 
   /* ── Static texts ── */
   function applyStatic() {
@@ -253,13 +249,13 @@
 
   /* ── Masthead ── */
   function renderMast() {
-    const last = state.view === 'mapa' ? lastMap() : ['calendari', 'ciencia', 'grups'].includes(state.view) ? lastCal() : lastList();
+    const last = ['calendari', 'ciencia', 'grups'].includes(state.view) ? lastCal() : lastList();
     const n = state.view === 'guardados' ? ALL.filter(e => saved.has(e.id)).length
       : state.view === 'ciencia' ? sciEvents().length : ALL.filter(e => e.date <= last).length;
     $('#week-range').textContent = ['guardados', 'expos', 'perati', 'grups'].includes(state.view) ? '' : t().range(dayNum(TODAY), dayNum(last), month(TODAY), month(last), year(TODAY), year(last));
     $('#week-total').textContent = state.view === 'expos' ? t().expoCount(EXPOS.length) : state.view === 'perati' ? t().recoCount(RECO.length)
       : state.view === 'grups' ? '' : t().count(n);
-    const headline = state.view === 'lista' && state.programmeDays === MONTH_DAYS ? 'mapa' : state.view;
+    const headline = state.view === 'lista' && state.programmeDays === MONTH_DAYS ? 'mes' : state.view;
     $('#titular').innerHTML = t().h1[headline].map(l => `<span>${l}</span>`).join('');
   }
 
@@ -288,7 +284,7 @@
     $('#days').hidden = state.programmeDays !== WEEK_DAYS;
     $('#days').innerHTML = html;
     $('#days').setAttribute('aria-label', t().filters);
-    $('.week-nav').hidden = state.view === 'mapa' || state.view === 'calendari';
+    $('.week-nav').hidden = state.view === 'calendari';
     $('#topics').innerHTML = GROUP_KEYS.map(k => `<button type="button" data-group="${k}" aria-pressed="${state.group === k}">${t().groups[k]}</button>`).join('');
   }
 
@@ -510,44 +506,6 @@
       <ul class="rows">${GROUPS.map(x => dirRow(x, list)).join('')}</ul></section>`;
   }
 
-  /* ── Map ── */
-  let map, layer;
-  function renderMap() {
-    if (!window.L) { $('#map-list').innerHTML = `<p class="who">${t().noMap}</p>`; return; }
-    if (!map) {
-      map = L.map('map', { scrollWheelZoom: false }).setView([41.3925, 2.165], 13);
-      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
-      layer = L.layerGroup().addTo(map);
-    }
-    layer.clearLayers();
-    const list = mapVisible();
-    const at = new Map();
-    list.forEach(e => {
-      const p = placeOf(e.place);
-      if (!Number.isFinite(p.lat) || !Number.isFinite(p.lng)) return;
-      const k = p.lat + ',' + p.lng;
-      if (!at.has(k)) at.set(k, { p, items: [] });
-      at.get(k).items.push(e);
-    });
-    const pts = [];
-    at.forEach(({ p, items }) => {
-      const icon = L.divIcon({ className: '', html: `<div class="pin">${items.length}</div>`, iconSize: [30, 30], iconAnchor: [15, 15] });
-      L.marker([p.lat, p.lng], { icon, title: p.name }).addTo(layer).on('click', () => focusPlace(items.map(i => i.id)));
-      pts.push([p.lat, p.lng]);
-    });
-    if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 15 });
-    setTimeout(() => map.invalidateSize(), 0);
-    const by = new Map();
-    list.forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
-    $('#map-list').innerHTML = list.length
-      ? [...by].map(([d, l]) => `<h3>${dayTitle(d)} ${dayNum(d)}</h3><ul class="rows">${l.map(row).join('')}</ul>`).join('')
-      : `<div class="empty"><p>${t().emptyMap}</p></div>`;
-  }
-  function focusPlace(ids) {
-    document.querySelectorAll('.map-list .row').forEach(r => r.classList.toggle('active', ids.includes(r.dataset.id)));
-    document.querySelector(`.map-list .row[data-id="${CSS.escape(ids[0])}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }
-
   /* ── Detail ── */
   let openId = null;
   function openFicha(id) {
@@ -598,10 +556,10 @@
     renderMast();
     renderControls();
     const v = state.view;
-    const own = { mapa: renderMap, expos: renderExpos, perati: renderReco, calendari: renderCal, ciencia: renderScience, grups: renderGroups };
-    $('.controls').hidden = !['lista', 'mapa', 'calendari'].includes(v);
+    const own = { expos: renderExpos, perati: renderReco, calendari: renderCal, ciencia: renderScience, grups: renderGroups };
+    $('.controls').hidden = !['lista', 'calendari'].includes(v);
     $('#programa').hidden = !!own[v];
-    ['mapa', 'expos', 'perati', 'calendari', 'ciencia', 'grups'].forEach(id => { $('#' + id).hidden = id !== v; });
+    ['expos', 'perati', 'calendari', 'ciencia', 'grups'].forEach(id => { $('#' + id).hidden = id !== v; });
     document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === v));
     (own[v] || renderList)();
     updateSavedCount();
@@ -861,7 +819,7 @@
   }
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-  if (/^#(mapa|guardados|expos|programa|calendari|ciencia|grups)$/.test(location.hash)) state.view = location.hash === '#programa' ? 'lista' : location.hash.slice(1);
+  if (/^#(mapa|guardados|expos|programa|calendari|ciencia|grups)$/.test(location.hash)) state.view = ['#programa', '#mapa'].includes(location.hash) ? 'lista' : location.hash.slice(1);
   function showEditions() {
     D.events = baseEvents.slice();
     places = { ...basePlaces };

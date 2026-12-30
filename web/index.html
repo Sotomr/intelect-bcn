@@ -14,7 +14,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
-<link rel="stylesheet" href="leaflet.css">
 <link rel="stylesheet" href="programa-v25.css">
 </head>
 <body>
@@ -26,7 +25,6 @@
     <button type="button" data-view="perati" aria-pressed="true" data-t="navForYou"></button>
     <button type="button" data-view="lista" aria-pressed="false" data-t="navList"></button>
     <button type="button" data-view="calendari" aria-pressed="false" data-t="navCal"></button>
-    <button type="button" data-view="mapa" aria-pressed="false" data-t="navMap"></button>
     <button type="button" data-view="ciencia" aria-pressed="false" data-t="navScience"></button>
     <button type="button" data-view="grups" aria-pressed="false" data-t="navGroups"></button>
     <button type="button" data-view="expos" aria-pressed="false" data-t="navExpo"></button>
@@ -64,10 +62,6 @@
 
   <section id="grups" class="programa grups" aria-live="polite" hidden></section>
 
-  <section id="mapa" class="mapa" hidden>
-    <div id="map"></div>
-    <div class="map-list" id="map-list"></div>
-  </section>
 
   <footer class="foot"><p data-t="footer"></p><p id="feed-note" hidden></p></footer>
 </main>
@@ -76,7 +70,6 @@
   <div class="ficha-inner" id="ficha-body"></div>
 </dialog>
 
-<script src="leaflet.js"></script>
 <script src="places.js"></script>
 <script src="data-v7.js"></script>
 <script src="programa-v25.js" defer></script>

@@ -1,4 +1,4 @@
-"""Write web/places.js: the public venue table the web uses to put events on the map.
+"""Write web/places.js: the public venue table the web uses for venue names and addresses.
 
 Sources: `known_venues` in data/editorial_watchlist.json plus the venues of the
 robot's own sources below (geocoded once with OpenStreetMap Nominatim). Run it
