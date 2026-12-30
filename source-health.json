@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T01:51:06.721010+00:00",
+ "updated_at": "2026-12-30T14:29:32.286797+00:00",
  "sources": {
   "ateneu": {
    "organizer": "Ateneu Barcelonès",
    "status": "partial",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 12,
    "retained": 2,
    "counts": [
@@ -20,19 +20,21 @@
     12,
     12,
     12,
+    12,
     12
    ],
    "note": "",
-   "seconds": 3.9
+   "seconds": 3.7
   },
   "begudes-official": {
    "organizer": "Begudes amb Classe",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -50,12 +52,13 @@
   },
   "ateneu-enciclopedic": {
    "organizer": "Ateneu Enciclopèdic Popular",
-   "status": "scope_miss",
-   "consecutive_failures": 0,
+   "status": "unavailable",
+   "consecutive_failures": 1,
    "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -68,17 +71,18 @@
     0,
     0
    ],
-   "note": "",
-   "seconds": 2.2
+   "note": "Restricted: robots policy unavailable (no page fetched)",
+   "seconds": 33.6
   },
   "cafes-ub": {
    "organizer": "Cafès Científics UB",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -98,7 +102,7 @@
    "organizer": "CCCB · Tertulia Atómica",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 5,
    "retained": 0,
    "counts": [
@@ -112,16 +116,17 @@
     5,
     5,
     5,
+    5,
     5
    ],
    "note": "",
-   "seconds": 1.8
+   "seconds": 2.1
   },
   "biap": {
    "organizer": "BIAP",
    "status": "partial",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
@@ -135,16 +140,17 @@
     0,
     1,
     1,
+    1,
     1
    ],
    "note": "",
-   "seconds": 2.4
+   "seconds": 3.0
   },
   "can-carol": {
    "organizer": "Can Carol",
-   "status": "unavailable",
-   "consecutive_failures": 1,
-   "last_ok_at": "2026-12-29T22:24:28.204584+00:00",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -158,19 +164,21 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "note": "Restricted: robots policy unavailable (no page fetched)",
-   "seconds": 32.6
+   "note": "2 detail pages attempted",
+   "seconds": 7.3
   },
   "icrea": {
    "organizer": "ICREA",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
+    1,
     1,
     1,
     1,
@@ -184,15 +192,15 @@
     1
    ],
    "note": "0 missing detail schedules",
-   "seconds": 8.0
+   "seconds": 7.7
   },
   "crm": {
    "organizer": "Centre de Recerca Matemàtica",
-   "status": "unavailable",
-   "consecutive_failures": 2,
-   "last_ok_at": "2026-12-29T18:53:04.199495+00:00",
-   "last_count": 0,
-   "retained": 7,
+   "status": "ok",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
+   "last_count": 7,
+   "retained": 0,
    "counts": [
     7,
     7,
@@ -204,19 +212,21 @@
     7,
     7,
     0,
-    0
+    0,
+    7
    ],
-   "note": "Restricted: robots policy unavailable (no page fetched)",
-   "seconds": 33.6
+   "note": "0 failed detail fetches",
+   "seconds": 14.4
   },
   "villa-urania": {
    "organizer": "Vil·la Urània",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 11,
    "retained": 0,
    "counts": [
+    11,
     11,
     11,
     11,
@@ -236,8 +246,8 @@
    "organizer": "CCCB",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
-   "last_count": 39,
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
+   "last_count": 38,
    "retained": 0,
    "counts": [
     21,
@@ -250,16 +260,17 @@
     38,
     38,
     38,
-    39
+    39,
+    38
    ],
    "note": "34 activity pages attempted",
-   "seconds": 52.6
+   "seconds": 60.7
   },
   "iccub": {
    "organizer": "ICCUB",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 7,
    "retained": 0,
    "counts": [
@@ -273,16 +284,17 @@
     7,
     7,
     7,
+    7,
     7
    ],
    "note": "0 failed detail fetches",
-   "seconds": 9.0
+   "seconds": 10.6
   },
   "gencat-agenda-bcn": {
    "organizer": "Agenda Cultural de Catalunya (Generalitat)",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -296,16 +308,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 2.1
+   "seconds": 2.7
   },
   "casa-asia": {
    "organizer": "Casa Àsia",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -319,16 +332,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 1.8
+   "seconds": 1.5
   },
   "museu-ciencies": {
    "organizer": "Museu de Ciències Naturals de Barcelona",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 4,
    "retained": 0,
    "counts": [
@@ -342,16 +356,17 @@
     4,
     4,
     4,
+    4,
     4
    ],
    "note": "0 entries without allowed link",
-   "seconds": 4.4
+   "seconds": 4.3
   },
   "upc": {
    "organizer": "Universitat Politècnica de Catalunya",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -365,16 +380,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 3.3
+   "seconds": 2.7
   },
   "club-tocqueville": {
    "organizer": "Club Tocqueville",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 2,
    "retained": 0,
    "counts": [
@@ -388,16 +404,17 @@
     2,
     2,
     2,
+    2,
     2
    ],
    "note": "",
-   "seconds": 6.2
+   "seconds": 6.0
   },
   "logos-ub": {
    "organizer": "LOGOS · Filosofia analítica (UB)",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -411,16 +428,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 4.4
+   "seconds": 4.3
   },
   "aster": {
    "organizer": "Agrupació Astronòmica de Barcelona (ASTER)",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 3,
    "retained": 0,
    "counts": [
@@ -432,21 +450,23 @@
     3,
     3,
     0,
+    3,
     3,
     3,
     3
    ],
    "note": "",
-   "seconds": 2.1
+   "seconds": 2.5
   },
   "ai-builders-bcn": {
    "organizer": "AI Builders Barcelona",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 3,
    "retained": 0,
    "counts": [
+    3,
     3,
     3,
     3,
@@ -466,7 +486,7 @@
    "organizer": "Claude Community Barcelona",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -480,16 +500,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "ai-safety-bcn": {
    "organizer": "AI Safety Barcelona",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -503,19 +524,21 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "ai-tinkerers-bcn": {
    "organizer": "AI Tinkerers Barcelona",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
+    1,
     1,
     1,
     1,
@@ -529,16 +552,17 @@
     1
    ],
    "note": "",
-   "seconds": 0.8
+   "seconds": 0.5
   },
   "gdg-barcelona": {
    "organizer": "Google Developer Group Barcelona",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -552,13 +576,13 @@
     0
    ],
    "note": "0/4 detail pages failed",
-   "seconds": 7.9
+   "seconds": 7.4
   },
   "barcelonajs-reactjs": {
    "organizer": "BarcelonaJS / ReactJS Barcelona",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -572,19 +596,21 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "hermes-agent-bcn": {
    "organizer": "Hermes Agent Barcelona",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
+    1,
     1,
     1,
     1,
@@ -604,7 +630,7 @@
    "organizer": "Devworld Conference (AI Leaders in Tech)",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 2,
    "retained": 0,
    "counts": [
@@ -618,16 +644,17 @@
     2,
     2,
     2,
+    2,
     2
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "ai-summit-bcn": {
    "organizer": "AI Summit Barcelona / AI Week",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -641,16 +668,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "mat-upc": {
    "organizer": "Departament de Matemàtiques UPC",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -664,15 +692,16 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 6.0
+   "seconds": 9.7
   },
   "filmoteca": {
    "organizer": "Filmoteca de Catalunya",
    "status": "unavailable",
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_ok_at": "2026-12-29T22:24:28.204584+00:00",
    "last_count": 0,
    "retained": 23,
@@ -687,16 +716,17 @@
     23,
     23,
     23,
+    0,
     0
    ],
    "note": "BudgetExceeded: source time budget exceeded",
-   "seconds": 121.5
+   "seconds": 120.4
   },
   "zumzeig": {
    "organizer": "Zumzeig Cinecooperativa",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 2,
    "retained": 0,
    "counts": [
@@ -710,16 +740,17 @@
     0,
     2,
     2,
+    2,
     2
    ],
    "note": "",
-   "seconds": 2.0
+   "seconds": 2.4
   },
   "mooby-balmes": {
    "organizer": "Mooby Balmes",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 2,
    "retained": 0,
    "counts": [
@@ -733,16 +764,17 @@
     2,
     2,
     2,
+    2,
     2
    ],
    "note": "",
-   "seconds": 1.7
+   "seconds": 5.2
   },
   "ifae-talks": {
    "organizer": "IFAE · Seminaris i col·loquis",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -756,16 +788,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 1.0
+   "seconds": 1.1
   },
   "ifae-workshops": {
    "organizer": "IFAE · Workshops",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
@@ -779,19 +812,21 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   "esade-eworks": {
    "organizer": "Esade eWorks",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
+    1,
     1,
     1,
     1,
@@ -805,16 +840,17 @@
     1
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "fibvisiona": {
    "organizer": "FIBVisiona (UPC)",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 1,
    "retained": 0,
    "counts": [
+    1,
     1,
     1,
     1,
@@ -834,10 +870,35 @@
    "organizer": "Google DeepMind (Barcelona)",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "0 entries without allowed link",
+   "seconds": 0.1
+  },
+  "openai-codex-bcn": {
+   "organizer": "OpenAI Codex Community (Barcelona)",
+   "status": "scope_miss",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
+   "last_count": 0,
+   "retained": 0,
+   "counts": [
+    0,
     0,
     0,
     0,
@@ -853,37 +914,15 @@
    "note": "0 entries without allowed link",
    "seconds": 0.5
   },
-  "openai-codex-bcn": {
-   "organizer": "OpenAI Codex Community (Barcelona)",
-   "status": "scope_miss",
-   "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
-   "last_count": 0,
-   "retained": 0,
-   "counts": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "note": "0 entries without allowed link",
-   "seconds": 0.2
-  },
   "ai-collective-bcn": {
    "organizer": "The AI Collective (Barcelona)",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -903,10 +942,11 @@
    "organizer": "HackBarna",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -926,10 +966,11 @@
    "organizer": "AI Socratic Barcelona",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
+    0,
     0,
     0,
     0,
@@ -943,13 +984,13 @@
     0
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "i2cat": {
    "organizer": "i2CAT",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -963,16 +1004,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 2.9
+   "seconds": 1.4
   },
   "scfis": {
    "organizer": "Societat Catalana de Física",
    "status": "scope_miss",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 0,
    "retained": 0,
    "counts": [
@@ -986,16 +1028,17 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "note": "",
-   "seconds": 3.2
+   "seconds": 2.8
   },
   "deep-dive-lectures": {
    "organizer": "Deep Dive Lectures",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 5,
    "retained": 0,
    "counts": [
@@ -1009,16 +1052,17 @@
     5,
     5,
     5,
+    5,
     5
    ],
    "note": "0 entries without allowed link",
-   "seconds": 0.3
+   "seconds": 0.0
   },
   "itnig": {
    "organizer": "Itnig",
    "status": "ok",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-30T01:51:06.721010+00:00",
+   "last_ok_at": "2026-12-30T14:29:32.286797+00:00",
    "last_count": 2,
    "retained": 0,
    "counts": [
@@ -1032,10 +1076,11 @@
     2,
     2,
     2,
+    2,
     2
    ],
    "note": "0/21 detail pages failed",
-   "seconds": 10.8
+   "seconds": 13.3
   }
  },
  "links": {
@@ -1119,10 +1164,6 @@
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
   },
-  "https://ateneubcn.cat/activitats/cinema-i-poesia-tertulia-etica-i-poesia/": {
-   "status": "ok",
-   "checked_at": "2026-12-29T15:11:25.159520+00:00"
-  },
   "https://ateneubcn.cat/activitats/com-neix-un-llibre-el-proces-editorial-per-dins-dones-a-la-palestra-dinar-tertulia/": {
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
@@ -1151,17 +1192,9 @@
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
   },
-  "https://ateneubcn.cat/activitats/la-divina-comedia-linfern-seminari-dutopies-i-distopies/": {
-   "status": "ok",
-   "checked_at": "2026-12-29T15:11:25.159520+00:00"
-  },
   "https://ateneubcn.cat/activitats/la-jugada-club-de-lectura-de-textos-teatrals/": {
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
-  },
-  "https://ateneubcn.cat/activitats/les-garses-tertulia-teatre-classic/": {
-   "status": "ok",
-   "checked_at": "2026-12-29T15:11:25.159520+00:00"
   },
   "https://ateneubcn.cat/activitats/les-nits-blanques-club-de-lectura-jove-nits-de-pagines/": {
    "status": "ok",
@@ -1282,10 +1315,6 @@
   "https://luma.com/deadly-diseases": {
    "status": "ok",
    "checked_at": "2026-12-29T22:24:28.204584+00:00"
-  },
-  "https://luma.com/deepdive-hot-or-not-es": {
-   "status": "ok",
-   "checked_at": "2026-12-29T15:11:25.159520+00:00"
   },
   "https://luma.com/murder-night": {
    "status": "ok",
@@ -1463,10 +1492,6 @@
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
   },
-  "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/": {
-   "status": "ok",
-   "checked_at": "2026-12-29T15:11:25.159520+00:00"
-  },
   "https://www.filmoteca.cat/web/ca/film/akira": {
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
@@ -1575,25 +1600,45 @@
    "status": "ok",
    "checked_at": "2026-12-29T18:53:04.199495+00:00"
   },
+  "https://ateneubcn.cat/activitats/cinema-i-poesia-tertulia-etica-i-poesia/": {
+   "status": "ok",
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
+  },
+  "https://ateneubcn.cat/activitats/la-divina-comedia-linfern-seminari-dutopies-i-distopies/": {
+   "status": "ok",
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
+  },
+  "https://ateneubcn.cat/activitats/les-garses-tertulia-teatre-classic/": {
+   "status": "ok",
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
+  },
   "https://biap.ub.edu/calendar/biap-collaborative-research-event-the-expert-on-the-stand-between-science-and-judicial-decision-making/": {
    "status": "unknown",
-   "checked_at": "2026-12-30T01:51:06.721010+00:00"
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
   },
   "https://biap.ub.edu/calendar/biap-cooperation-workshop-with-vita-salute-san-raffaele-university-and-the-university-of-munster/": {
    "status": "unknown",
-   "checked_at": "2026-12-30T01:51:06.721010+00:00"
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
   },
   "https://biap.ub.edu/calendar/biap-philosophy-evidence-final-conference/": {
    "status": "unknown",
-   "checked_at": "2026-12-30T01:51:06.721010+00:00"
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
   },
   "https://biap.ub.edu/calendar/bw13-artefacts/": {
    "status": "unknown",
-   "checked_at": "2026-12-30T01:51:06.721010+00:00"
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
   },
   "https://indico.ifae.es/event/2660/": {
    "status": "unknown",
-   "checked_at": "2026-12-30T01:51:06.721010+00:00"
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
+  },
+  "https://luma.com/deepdive-hot-or-not-es": {
+   "status": "ok",
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
+  },
+  "https://www.crm.cat/introduction-to-double-affine-hecke-algebras-and-applications/": {
+   "status": "ok",
+   "checked_at": "2026-12-30T14:29:32.286797+00:00"
   }
  },
  "daily": [
@@ -1624,9 +1669,9 @@
   {
    "date": "2026-12-30",
    "sources_total": 45,
-   "sources_ok": 42,
+   "sources_ok": 43,
    "sources_with_events": 23,
-   "events": 138,
+   "events": 137,
    "dead_links_removed": 0
   }
  ]
