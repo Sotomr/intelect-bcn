@@ -1,74 +1,8 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Madrid",
-  "generated_at": "2026-12-28T07:45:09.367Z",
+  "generated_at": "2026-12-31T07:23:33.274Z",
   "events": [
-    {
-      "id": "ai-engineers-317751307",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "end_time": "22:00",
-      "title": "AI Engineers Barcelona · trobada de builders",
-      "organizer": "AI Engineers Barcelona",
-      "kind": "laboratorio",
-      "topic": "IA y datos",
-      "venue": {
-        "name": "Alice Secret Garden",
-        "address": "Carrer de Pau Claris, 90",
-        "area": "Dreta de l'Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "RSVP; preu i consumició no especificats.",
-      "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
-      "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317751307/?eventOrigin=group_upcoming_events",
-      "language": "",
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "socrates-2026-12-29-es",
-      "date": "2026-12-29",
-      "time": "19:30",
-      "end_time": "21:00",
-      "title": "Sócrates Café · conversa filosòfica en castellà",
-      "organizer": "Socrates Café Barcelona",
-      "kind": "dialogo",
-      "topic": "Filosofía",
-      "venue": {
-        "name": "Cafè de l'Òpera",
-        "address": "La Rambla, 74",
-        "area": "El Gòtic",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Cal RSVP; consumició de pagament, sense preu de tiquet anunciat.",
-      "summary": "Els participants proposen i voten el tema, i en parlen amb el mètode socràtic. Màxim 25 persones; inscripcions fins a les 19:20. Places no confirmades.",
-      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/vprxwtyjcqbmc/",
-      "language": "Castellano",
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "socrates-2026-12-30-en",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "end_time": "21:00",
-      "title": "Socrates Café · conversa filosòfica en anglès",
-      "organizer": "Socrates Café Barcelona",
-      "kind": "dialogo",
-      "topic": "Filosofía",
-      "venue": {
-        "name": "The Central House Barcelona Gracia",
-        "address": "Carrer de Còrsega, 302",
-        "area": "Esquerra de l'Eixample",
-        "lat": null,
-        "lng": null
-      },
-      "price": "Cal RSVP; preu de tiquet no anunciat.",
-      "summary": "Conversa en anglès amb tema escollit pels participants. No cal formació acadèmica de filosofia. Inscripcions del 28/12 a les 19:30 fins al 30/12 a les 19:30; places no confirmades.",
-      "url": "https://www.meetup.com/es-es/socrates-cafe-barcelona/events/cnhhztyjcqbnc/",
-      "language": "English",
-      "verified_on": "2026-12-28"
-    },
     {
       "id": "ai-engineers-317544006",
       "date": "2027-01-04",
@@ -89,7 +23,51 @@
       "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
       "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317544006/?eventOrigin=group_upcoming_events",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "aster-2027-01-07-hora-sideral",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "end_time": "",
+      "title": "Passejant pel cel: l’hora sideral",
+      "organizer": "Aster, Agrupació Astronòmica de Barcelona",
+      "kind": "taller",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Seu d’Aster",
+        "address": "Avinguda del Tibidabo, 15",
+        "area": "Sant Gervasi",
+        "lat": 41.4116,
+        "lng": 2.13584
+      },
+      "price": "Cal confirmar l’accés de no socis i el preu amb Aster.",
+      "summary": "Com es calcula l’hora sideral i com ajuda a trobar un objecte al cel? Pere Closas reprèn el tema del taller anterior i posa a debat propostes d’observació. També es pot seguir en línia.",
+      "url": "https://aster.cat/event/passejant-pel-cel/",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "ubse-2027-01-08-floods",
+      "date": "2027-01-08",
+      "time": "11:00",
+      "end_time": "",
+      "title": "Firms Under Water: Floods, Adaptation and Performance",
+      "organizer": "UB School of Economics",
+      "kind": "charla",
+      "topic": "Economía",
+      "venue": {
+        "name": "Facultat d’Economia i Empresa UB · Sala de Recepcions",
+        "address": "Avinguda Diagonal, 690",
+        "area": "Les Corts",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Seminari de selecció. Cal confirmar l’accés de públic extern amb la UB.",
+      "summary": "Com reaccionen les empreses a una inundació? Roberta Muri, de la Universitat de Bolonya, presenta la seva recerca sobre adaptació i rendiment empresarial.",
+      "url": "https://www.ub.edu/school-economics/activity/firms-under-water-floods-adaptation-and-performance/",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "iguana-2027-01-08",
@@ -107,11 +85,33 @@
         "lat": null,
         "lng": null
       },
-      "price": "Gratuït amb inscripció; des del 28/12 a les 10 h.",
-      "summary": "Trobada mensual d’un grup veïnal aficionat al cinema d’autor per veure una pel·lícula en companyia. Títol de la pel·lícula encara no anunciat.",
+      "price": "Gratuït amb inscripció prèvia. Aforament limitat.",
+      "summary": "El Col·lectiu Iguana proposa veure cinema d’autor en grup a la sala polivalent de la tercera planta. La fitxa no especifica la pel·lícula.",
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72355",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "ubse-2027-01-11-slavery",
+      "date": "2027-01-11",
+      "time": "12:15",
+      "end_time": "",
+      "title": "The Long-Run Macroeconomic Consequences of Slavery",
+      "organizer": "UB School of Economics",
+      "kind": "charla",
+      "topic": "Economía",
+      "venue": {
+        "name": "Facultat d’Economia i Empresa UB · aula 2302",
+        "address": "Avinguda Diagonal, 696",
+        "area": "Les Corts",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Seminari de selecció. Cal confirmar l’accés de públic extern amb la UB.",
+      "summary": "Seminari de Tristany Armangué-Jubert (UAB i Barcelona School of Economics) sobre les conseqüències macroeconòmiques de l’esclavitud a llarg termini.",
+      "url": "https://www.ub.edu/school-economics/activity/the-long-run-macroeconomic-consequences-of-slavery/",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "macaya-2027-01-11-utopies",
@@ -129,11 +129,11 @@
         "lat": null,
         "lng": null
       },
-      "price": "Gratuït amb reserva",
-      "summary": "El filòsof Peter Neumann conversa amb Josep Ramoneda sobre si les utopies del passat ens poden ajudar a imaginar futurs possibles. El centre encara no ha obert les reserves.",
+      "price": "Entrada gratuïta amb aforament limitat. Consulta la reserva al web.",
+      "summary": "El filòsof Peter Neumann conversa amb Josep Ramoneda sobre si les utopies del passat ens poden ajudar a imaginar futurs possibles.",
       "url": "https://palaumacaya.fundacionlacaixa.org/ca/p/i-dema-que-",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "ai-engineers-317191068",
@@ -155,7 +155,51 @@
       "summary": "Trobada de desenvolupadors, investigadors i fundadors tècnics per compartir projectes i problemes reals d’IA, agents, RAG i avaluació. Porta el portàtil i un projecte; no és una conferència amb ponent anunciat.",
       "url": "https://www.meetup.com/es-es/ai-engineers-barcelona/events/317191068/?eventOrigin=group_upcoming_events",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "ubse-2027-01-12-causality",
+      "date": "2027-01-12",
+      "time": "12:15",
+      "end_time": "",
+      "title": "Persuasion under Subjective Causal Models",
+      "organizer": "UB School of Economics",
+      "kind": "charla",
+      "topic": "Economía",
+      "venue": {
+        "name": "Facultat d’Economia i Empresa UB · aula 2302",
+        "address": "Avinguda Diagonal, 696",
+        "area": "Les Corts",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Seminari de selecció. Cal confirmar l’accés de públic extern amb la UB.",
+      "summary": "Com canvia la capacitat de persuadir quan cadascú interpreta d’una manera diferent què causa què? Presentació de Marta Mojoli, de la Universitat de Zuric.",
+      "url": "https://www.ub.edu/school-economics/activity/persuasion-under-subjective-causal-models/",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "cec-2027-01-12-barometre",
+      "date": "2027-01-12",
+      "time": "18:00",
+      "end_time": "19:00",
+      "title": "Baròmetre d’economia circular de l’empresa catalana",
+      "organizer": "Col·legi d’Economistes de Catalunya",
+      "kind": "dialogo",
+      "topic": "Economía",
+      "venue": {
+        "name": "Auditori del Col·legi d’Economistes de Catalunya",
+        "address": "Plaça de Gal·la Placídia, 32",
+        "area": "Barcelona",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Inscripció al web del Col·legi; preu no indicat.",
+      "summary": "Quines pràctiques circulars han adoptat les empreses catalanes? Presentació de les dades de 2026 i taula rodona amb Pimec, Foment i el TecnoCampus. Torn de preguntes a les 18.50 h.",
+      "url": "https://coleconomistes.cat/ca/formacio/barometre-deconomia-circular-de-lempresa-catalana-edicio-2026-presencial-2027/detail",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "escola-pensament-2027-01-12-ribas",
@@ -177,7 +221,7 @@
       "summary": "L’astrofísic Ignasi Ribas (ICE-CSIC, IEEC) aborda la relació entre la nostra vida i les lleis de l’univers, en un cicle de debat dinamitzat per Marina Garcés i Albert Lladó.",
       "url": "https://ajuntament.barcelona.cat/biblioteques/ca/bibvilapicina/activitats/xerrada-la-conspiracio-dels-astres-ignasi-ribas-99400787902",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "nits-pagines-2027-01-12",
@@ -199,7 +243,7 @@
       "summary": "Club de lectura de 18 a 30 anys impulsat per estudiants universitàries. Aquesta sessió debat Les nits blanques de Dostoievski; consulta el procediment d’inscripció al web del grup.",
       "url": "https://ateneubcn.cat/activitats/les-nits-blanques-club-de-lectura-jove-nits-de-pagines/",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "macaya-2027-01-12-cohesio",
@@ -221,7 +265,29 @@
       "summary": "Debat sobre els pactes entre el camp i la ciutat, la sostenibilitat dels recursos i la innovació social. Modera Ricard Espelt (UOC). El centre anuncia format presencial i streaming.",
       "url": "https://palaumacaya.fundacionlacaixa.org/es/p/transformaciones-eco-sociales-y-cohesion-territorial",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "ubics-2027-01-13-xarxes",
+      "date": "2027-01-13",
+      "time": "09:30",
+      "end_time": "",
+      "title": "UBICS Day: xarxes complexes, del cervell al futbol",
+      "organizer": "Institut de Sistemes Complexos de la Universitat de Barcelona",
+      "kind": "congreso",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Universitat de Barcelona · Edifici Històric, Aula Magna",
+        "address": "Gran Via de les Corts Catalanes, 585",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Jornada de l’institut. Accés extern i preu per confirmar.",
+      "summary": "Registre a les 9 h i benvinguda a les 9.30 h. Karolina Finc parla de xarxes al cervell i a la sala de concerts a les 10 h. Pòsters de joves investigadors a les 13 h i futbol com a xarxa complexa a les 15.40 h.",
+      "url": "https://ubics.ub.edu/ubics-day-2026-postponed-to-january-13th-2027/",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "vilaurania-radioastronomia-20270113",
@@ -240,10 +306,10 @@
         "lng": 2.149816841793133
       },
       "price": "Gratuït · inscripció prèvia",
-      "summary": "Manuel Fernández López (ICE-CSIC) explica què es pot observar amb radiotelescopis. Inscripcions des del 30 de desembre a les 10 h.",
+      "summary": "Manuel Fernández López (ICE-CSIC) explica com s’utilitzen els radiotelescopis per estudiar la formació d’estrelles. Sala d’actes 945 Barcelona, planta −1.",
       "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72368/mirant-el-cel-xerrada-radioastronomia-que-onda",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "eamp-2027-01-13",
@@ -287,7 +353,7 @@
       "summary": "Conversa amb el cofundador de Cobalt, Userflow i Summerbase sobre capital risc, autofinançament i venda d’empreses. Portes 18:30, conversa 19 h i preguntes 19:30.",
       "url": "https://www.aicampus.barcelona/es/program/esben-friis-jensen-on-vc-vs-bootstrapping-selling-and-starting-a-third-time-2027-01-13",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "biblioteques-99400792964-2027-01-14",
@@ -308,7 +374,8 @@
         "area": "Sants",
         "lat": null,
         "lng": null
-      }
+      },
+      "verified_on": "2026-12-31"
     },
     {
       "id": "lleialtat-2027-01-14-epidemiologia",
@@ -320,7 +387,7 @@
       "kind": "charla",
       "topic": "Ciencia",
       "venue": {
-        "name": "La Lleialtat Santsenca",
+        "name": "Lleialtat Santsenca · Olzinelles, 31",
         "address": "Carrer d’Olzinelles, 31",
         "area": "Sants",
         "lat": null,
@@ -330,7 +397,73 @@
       "summary": "Una xerrada sobre com es poden modelitzar els fenòmens epidemiològics. El cicle deixa espai per fer preguntes i conversar.",
       "url": "https://lleialtat.cat/entrades/",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "patillimona-2027-01-14-punt-de-no-retorn",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "end_time": "21:00",
+      "title": "Punt de no retorn: joves, extrema dreta i antifeixisme",
+      "organizer": "Centre Cívic Pati Llimona",
+      "kind": "cineforo",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Centre Cívic Pati Llimona · Sala M. A. Capmany",
+        "address": "Carrer del Regomir, 3",
+        "area": "Barri Gòtic",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció prèvia. Aforament limitat.",
+      "summary": "Projecció de dos documentals sobre els joves europeus i l’extrema dreta. Debat sobre les formes d’organització política amb el director, Raül Gallego Abellán, i protagonistes de l’OJS.",
+      "url": "https://patillimona.net/14-01-18-30-h_-punt-de-no-retorn-joves-extrema-dreta-i-antifeixisme/",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "aub-2027-01-16-parlament",
+      "date": "2027-01-16",
+      "time": "10:00",
+      "end_time": "13:00",
+      "title": "Democràcia i país: Pau Casals, parlamentarisme i pau",
+      "organizer": "Amics per a la UNESCO de Barcelona i Col·lectiu Maspons i Anglasell",
+      "kind": "charla",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Amics per a la UNESCO de Barcelona",
+        "address": "Carrer de Mallorca, 207, principal",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "15 € per jornada (10 € per als socis d’AUB). Cal inscripció.",
+      "summary": "Per què Pau Casals va defensar a l’ONU que Catalunya havia tingut el primer Parlament del món? Sessió amb Rogerio Tostes, Tomàs de Montagut i la Fundació Pau Casals.",
+      "url": "https://aubcn.cat/events/iii-cicle-democracia-i-pais/",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "patillimona-2027-01-16-solarigrafia",
+      "date": "2027-01-16",
+      "time": "10:15",
+      "end_time": "13:45",
+      "title": "Solarigrafia: astrofotografia amb càmera estenopeica",
+      "organizer": "Centre Cívic Pati Llimona i Experimental Photo Festival",
+      "kind": "taller",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Centre Cívic Pati Llimona · Sala Polivalent",
+        "address": "Carrer del Regomir, 3",
+        "area": "Barri Gòtic",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció nominal a partir del 2 de gener. Places limitades.",
+      "summary": "Amb Jordi Bofill Cunillera construiràs una càmera sense lent per registrar el recorregut del Sol amb una exposició molt llarga. Te l’emportes a casa. No cal experiència ni portar material.",
+      "url": "https://patillimona.net/astrofotografia-amb-camera-estenopeica/",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "sortidor-vermut-2027-01-16",
@@ -348,11 +481,11 @@
         "lat": null,
         "lng": null
       },
-      "price": "Gratuït; inscripció prèvia i aforament limitat.",
-      "summary": "Una persona convidada planteja un tema i obre una conversa amb el públic al voltant d’un vermut. El tema concret i la persona convidada encara no s’han publicat.",
-      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/debat-vermut-d-opinio_99400741332.html",
+      "price": "Gratuït amb inscripció a partir del 7 de gener.",
+      "summary": "La primera trobada de l’any convida l’associació Més que Cures. Després de la seva intervenció s’obre la conversa amb el públic al voltant d’un vermut.",
+      "url": "https://ajuntament.barcelona.cat/ccivics/elsortidor/p/71494/vermut-dopini-",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "biblioteques-99400792967-2027-01-18",
@@ -373,7 +506,8 @@
         "area": "Sant Gervasi",
         "lat": null,
         "lng": null
-      }
+      },
+      "verified_on": "2026-12-31"
     },
     {
       "id": "picasso-pavello-2027-01-19",
@@ -395,7 +529,7 @@
       "summary": "Visita guiada que situa Picasso en el context de l’arquitectura del Pavelló. El museu comunicarà el punt de trobada el dia abans; no és una conferència a les sales del Picasso.",
       "url": "https://museupicassobcn.cat/actualitat/activitat/recorrer-la-ciutat",
       "language": "Català",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "biblioteques-99400792971-2027-01-19",
@@ -416,7 +550,30 @@
         "area": "Horta-Guinardó",
         "lat": null,
         "lng": null
-      }
+      },
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "patillimona-2027-01-19-ruido",
+      "date": "2027-01-19",
+      "time": "18:30",
+      "end_time": "20:30",
+      "title": "Pati de Cine: masterclass «Ruido»",
+      "organizer": "Centre Cívic Pati Llimona",
+      "kind": "taller",
+      "topic": "Cine y medios",
+      "venue": {
+        "name": "Centre Cívic Pati Llimona · Sala Polivalent",
+        "address": "Carrer del Regomir, 3",
+        "area": "Barri Gòtic",
+        "lat": null,
+        "lng": null
+      },
+      "price": "9,91 € amb inscripció prèvia.",
+      "summary": "La cineasta Carmen Silva proposa una anàlisi en grup de «Ruido», d’Ingride Santos Pinyol. És una classe sobre el film, no s’hi anuncia una projecció íntegra.",
+      "url": "https://patillimona.net/15-12-18-30-h-pati-de-cine-masterclass-ruido/",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "lleialtat-2027-01-19-capitalisme",
@@ -428,7 +585,7 @@
       "kind": "charla",
       "topic": "Economía",
       "venue": {
-        "name": "La Lleialtat Santsenca",
+        "name": "Lleialtat Santsenca · Olzinelles, 31",
         "address": "Carrer d’Olzinelles, 31",
         "area": "Sants",
         "lat": null,
@@ -438,7 +595,29 @@
       "summary": "El Seminari d’Economia Crítica Taifa presenta els fonaments del capitalisme i els connecta amb fenòmens econòmics quotidians.",
       "url": "https://lleialtat.cat/pensament2026/",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "cec-2027-01-20-comerc-urba",
+      "date": "2027-01-20",
+      "time": "10:00",
+      "end_time": "13:45",
+      "title": "El futur del comerç urbà: propostes per a una nova política sobre comerç i ciutat",
+      "organizer": "Col·legi d’Economistes de Catalunya",
+      "kind": "dialogo",
+      "topic": "Economía",
+      "venue": {
+        "name": "Auditori del Col·legi d’Economistes de Catalunya",
+        "address": "Plaça de Gal·la Placídia, 32",
+        "area": "Barcelona",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Inscripció al web del Col·legi; preu no indicat.",
+      "summary": "Dades de l’Observatori del Comerç Minorista i una xerrada de Vicent Molins sobre com el turisme transforma les botigues dels barris. Debat amb els assistents a les 13.15 h. També en línia.",
+      "url": "https://coleconomistes.cat/ca/formacio/jornada-el-futur-del-comerc-urba-propostes-per-una-nova-politica-sobre-comerc-i-ciutat-2027/detail",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "cgt-emma-goldman-2027-01-20",
@@ -460,7 +639,7 @@
       "summary": "Espai mensual per llegir i discutir textos sobre anarquisme, anarcosindicalisme i feminisme. Primera trobada sobre Emma Goldman; no calen coneixements previs.",
       "url": "https://www.cgtbarcelona.org/club-de-lectura-emma-goldman/",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "collaboratorium-2027-01-21-chemotaxis",
@@ -482,7 +661,7 @@
       "summary": "Seminari d’Imperial College London sobre els límits físics de la detecció química cel·lular i com la forma i la dinàmica de les cèl·lules permeten orientar-se. El cicle té conversa informal després.",
       "url": "https://barcelonacollaboratorium.com/seminars/mechanical-intelligence-chemotaxis-how-morphodynamics-supports-accurate-sensing",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "la-barraca-72391-2027-01-21",
@@ -504,7 +683,7 @@
         "lat": null,
         "lng": null
       },
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "aicampus-2027-01-21-holded",
@@ -526,7 +705,7 @@
       "summary": "El tech lead de Holded explica com els equips no tècnics creen codi amb IA, problemes amb PRs i permisos, i com gestionen les revisions i tests abans de publicar. Portes 18 h; preguntes 19:10.",
       "url": "https://www.aicampus.barcelona/es/program/cuando-todos-pueden-programar-democratizar-el-codigo-sin-morir-en-el-intento-2027-01-21",
       "language": "Castellano",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "racab-2027-01-21-hidrogen",
@@ -548,7 +727,7 @@
       "summary": "L’acadèmic Jordi Llorca (UPC) analitza on, com i quan té sentit l’hidrogen en la transició energètica.",
       "url": "https://www.racab.cat/dijous-21-de-gener-treball-de-torn-dels-meteorits-i-lorigen-de-la-vida-a-la-quimica-industrial/",
       "language": "català",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "can-gili-2027-01-21-cienciaficcio",
@@ -570,7 +749,29 @@
       "summary": "Aguas Rodríguez i Judith Sánchez condueixen un debat sobre com els descobriments científics alimenten la ficció i com aquesta imagina futurs possibles.",
       "url": "https://guia.barcelona.cat/detall/debat-quanta-ciencia-s-amaga-darrera-de-la-ciencia-ficcio_99400793909.html",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "educacio-2027-01-21-pregunta",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "Aprendre comença amb una pregunta",
+      "organizer": "En clau d’educació · Ajuntament de Barcelona i Biblioteques de Barcelona",
+      "kind": "dialogo",
+      "topic": "Filosofía",
+      "venue": {
+        "name": "Biblioteca Gabriel García Márquez · Sala d’Actes",
+        "address": "Plaça de Carmen Balcells Segalà, 1",
+        "area": "Sant Martí",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Inscripció prèvia al web del cicle.",
+      "summary": "Maite Larrauri i Joan-Carles Mèlich parlen de com ensenyar a detectar fal·làcies i a posar a prova els arguments davant de la desinformació. Modera Marta Ballesta.",
+      "url": "https://ajuntament.barcelona.cat/educacio/ca/vii-cicle-de-debats-en-clau-deducacio/vii-cicle-de-debats-en-clau-deducacio-1a",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "guinardo-telescopi-20270121",
@@ -591,7 +792,30 @@
       "price": "Gratuït · inscripció prèvia",
       "summary": "Observació guiada amb Jaume Mas; les inscripcions s’obren quinze dies abans i les places són limitades.",
       "url": "https://guia.barcelona.cat/ca/detall/sessio-dobservacio-amb-telescopi-per-a-adults_99400791783.html",
-      "language": ""
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "cec-2027-01-26-financament",
+      "date": "2027-01-26",
+      "time": "09:30",
+      "end_time": "11:00",
+      "title": "Quant costa sentir-nos segurs? Com ho financem?",
+      "organizer": "Col·legi d’Economistes de Catalunya",
+      "kind": "dialogo",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Auditori del Col·legi d’Economistes de Catalunya",
+        "address": "Plaça de Gal·la Placídia, 32",
+        "area": "Barcelona",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Inscripció al web del Col·legi; preu no indicat.",
+      "summary": "Quines despeses s’inclouen en els pressupostos de seguretat i com es financen? Dues sessions d’economia pública amb Ángel de la Fuente, Mar Meneses i altres ponents, seguides de col·loqui.",
+      "url": "https://coleconomistes.cat/ca/formacio/quant-costa-sentir-nos-segurs-com-ho-financem-una-peca-fonamental-de-lestat-del-benestar-2027/detail",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "icrea-xai-20270126",
@@ -613,7 +837,7 @@
       "summary": "Col·loqui sobre aplicacions de la IA explicable a la física de materials i les limitacions dels mètodes d’explicació. Accés no especificat.",
       "url": "https://www.icrea.cat/the-122nd-icrea-colloquium-xai-in-the-physical-sciences-and-the-quest-for-rigor/",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "americat-2027-01-26-jutjar",
@@ -633,9 +857,9 @@
       },
       "price": "Entrada lliure, aforament limitat",
       "summary": "Debat amb Claudia Paz y Paz (exfiscal general de Guatemala, CEJIL), David Morales, Juan Carlos Arce i María Claudia Pulido (CIDH) sobre justícia i rendició de comptes a Centreamèrica.",
-      "url": "https://www.americat.barcelona/ca/jutjar-com-trencar-els-cicles-dimpunitat-a-centreamerica",
+      "url": "https://americat.barcelona/ca/jutjar-com-trencar-els-cicles-dimpunitat-a-centreamerica",
       "language": "",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "poblenou-quantica-20270126",
@@ -656,7 +880,8 @@
       "price": "Gratuït · aforament limitat",
       "summary": "La física Gemma de les Coves aborda què implica la teoria quàntica per comprendre la realitat.",
       "url": "https://guia.barcelona.cat/ca/detall/xxi-cicle-de-filosofia-que-es-real-aproximacions-a-la-realitat-segons-la-fisica-quantica_99400792973.html",
-      "language": ""
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "properess-2027-01-26-transicio-ecosocial",
@@ -678,7 +903,7 @@
       "summary": "Jordi Garcia Jané introdueix el debat sobre la viabilitat de la transició ecosocial, a la Sala Margarita Salas. Es pot reservar només aquesta sessió. Lectura prèvia: capítols 2 i 3.",
       "url": "https://properess.cat/noticies/organitzem-el-primer-seminari-de-la-comunalitat/",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "guinardo-99400772310-2027-01-26",
@@ -699,7 +924,30 @@
         "area": "El Guinardó",
         "lat": null,
         "lng": null
-      }
+      },
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "aicampus-2027-01-27-ai-for-humans",
+      "date": "2027-01-27",
+      "time": "18:00",
+      "end_time": "21:00",
+      "title": "AI for humans, not humans for AI.",
+      "organizer": "AI Campus Barcelona i Vonage",
+      "kind": "laboratorio",
+      "topic": "IA y datos",
+      "venue": {
+        "name": "AI Campus Barcelona",
+        "address": "Carrer de Jesús, 3",
+        "area": "Vila de Gràcia",
+        "lat": 41.3988475,
+        "lng": 2.1572894
+      },
+      "price": "Gratuït. Cal sol·licitar plaça; la petició no garanteix l’admissió.",
+      "summary": "Tres entitats exposen problemes d’aïllament i accessibilitat. Els equips tenen menys de dues hores per construir un prototip amb IA i contrastar-lo amb mentors. No cal saber programar.",
+      "url": "https://www.aicampus.barcelona/es/program/ai-for-humans-not-humans-for-ai-2027-01-27",
+      "language": "English",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "icip-2027-01-28-idees-seguretat",
@@ -721,7 +969,51 @@
       "summary": "Presentació del número 66 d’IDEES amb una taula rodona sobre la seguretat europea amb Mariano Aguirre, Dúnia Camps-Febrer i Rafael Grasa.",
       "url": "https://www.icip.cat/ca/event/presentacio-del-numero-66-de-la-revista-idees/",
       "language": "català",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "lleialtat-2027-01-28-seyrig",
+      "date": "2027-01-28",
+      "time": "19:00",
+      "end_time": "",
+      "title": "Cinema Violeta: «Sois belle et tais-toi !» i col·loqui",
+      "organizer": "La Lleialtat Santsenca",
+      "kind": "cineforo",
+      "topic": "Cine y medios",
+      "venue": {
+        "name": "Lleialtat Santsenca · Olzinelles, 31",
+        "address": "Carrer d’Olzinelles, 31",
+        "area": "Sants",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït, accés lliure.",
+      "summary": "Delphine Seyrig entrevista 24 actrius sobre el sexisme a la indústria del cinema. Després del documental, de 115 minuts, hi ha un col·loqui obert amb el públic.",
+      "url": "https://lleialtat.cat/pensament2026/",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "guinardo-99400791677-2027-01-28",
+      "date": "2027-01-28",
+      "time": "19:15",
+      "end_time": "",
+      "title": "Certeses i incerteses quàntiques",
+      "organizer": "Centre Cívic Guinardó",
+      "kind": "charla",
+      "topic": "Ciencia",
+      "venue": {
+        "name": "Centre Cívic Guinardó",
+        "address": "Ronda del Guinardó, 113–133",
+        "area": "El Guinardó",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Gratuït amb inscripció prèvia. S’obre el 13 de gener.",
+      "summary": "Què podem saber alhora de la posició i del moment d’una partícula? Eduard Massó (IFAE) explica el principi d’incertesa de Heisenberg i per què la descripció clàssica es queda curta.",
+      "url": "https://guia.barcelona.cat/ca/detall/xerrada-certeses-i-incerteses-quantiques_99400791677.html",
+      "language": "",
+      "verified_on": "2026-12-31"
     },
     {
       "id": "guinardo-jazz-fisica-2027-01-29",
@@ -742,7 +1034,8 @@
         "area": "El Guinardó",
         "lat": 41.41607687588995,
         "lng": 2.1733610333293782
-      }
+      },
+      "verified_on": "2026-12-31"
     },
     {
       "id": "americat-2027-01-29-guzman",
@@ -764,7 +1057,7 @@
       "summary": "Projecció de «Nostalgia de la luz» (2010), rodada entre els telescopis d’Atacama, i conversa amb Carolina Astudillo, Pere Alberó i Andrea Guzmán, moderada per Marta Nin.",
       "url": "https://www.americat.barcelona/ca/la-llum-que-roman--homenatge-a-patricio-guzman",
       "language": "",
-      "verified_on": "2026-12-27"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "eamp-2027-02-03",
@@ -786,7 +1079,7 @@
       "summary": "Debat de lectura amb elecció col·lectiva dels llibres i moderació rotativa. Llibre de febrer pendent d’anunci.",
       "url": "https://casalbarrieamp.org/agenda/club-de-lectura/",
       "language": "",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-31"
     },
     {
       "id": "orlandai-2027-02-03-ia-desordres",
@@ -808,7 +1101,95 @@
       "summary": "Dos catedràtics de la UOC, d’economia i dret laboral, debaten la transformació social i professional provocada per la IA, amb moderació d’Elsa Corominas.",
       "url": "https://ajuntament.barcelona.cat/centrescivics/es/detall/xerrada-els-nous-desordres-i-amenaces-que-planteja-la-ia_99400770411.html",
       "language": "",
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "cec-2027-02-08-ue-xina",
+      "date": "2027-02-08",
+      "time": "18:00",
+      "end_time": "19:30",
+      "title": "És competitiva la relació comercial de la UE amb la Xina?",
+      "organizer": "Col·legi d’Economistes de Catalunya",
+      "kind": "dialogo",
+      "topic": "Economía",
+      "venue": {
+        "name": "Auditori del Col·legi d’Economistes de Catalunya",
+        "address": "Plaça de Gal·la Placídia, 32",
+        "area": "Barcelona",
+        "lat": null,
+        "lng": null
+      },
+      "price": "Inscripció al web del Col·legi; preu no indicat.",
+      "summary": "La investigadora Xialing Feng contrasta la perspectiva econòmica amb l’experiència d’ACCIÓ, AMEC i la cadena de subministrament de Noel. Format presencial i en línia.",
+      "url": "https://coleconomistes.cat/ca/formacio/es-competitiva-la-relacio-comercial-de-la-ue-amb-la-xina/detail",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "macaya-2027-02-08-llengues",
+      "date": "2027-02-08",
+      "time": "18:30",
+      "end_time": "20:00",
+      "title": "De què parlem quan parlem de llengües?",
+      "organizer": "Palau Macaya i Escola Europea d’Humanitats",
+      "kind": "charla",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Palau Macaya",
+        "address": "Passeig de Sant Joan, 108",
+        "area": "Eixample",
+        "lat": 41.39985,
+        "lng": 2.1694
+      },
+      "price": "Entrada gratuïta amb aforament limitat. Consulta la reserva al web.",
+      "summary": "Vicenç Villatoro i el moderador Josep Ramoneda proposen mirar les llengües com a relacions de poder. Què fa que unes ocupin el centre i d’altres quedin a la perifèria?",
+      "url": "https://palaumacaya.fundacionlacaixa.org/ca/p/de-que-parlem-quan-parlem-de-llengues-",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "iguana-2027-02-12",
+      "date": "2027-02-12",
+      "time": "18:00",
+      "end_time": "",
+      "title": "Cinefòrum del Col·lectiu Iguana",
+      "organizer": "Col·lectiu Iguana · Vil·la Urània",
+      "kind": "cineforo",
+      "topic": "Cine y medios",
+      "venue": {
+        "name": "Centre Cívic Vil·la Urània",
+        "address": "Carrer de Saragossa, 29",
+        "area": "El Putxet i el Farró",
+        "lat": 41.4014491,
+        "lng": 2.1498168
+      },
+      "price": "Gratuït amb inscripció a partir del 29 de gener a les 10 h.",
+      "summary": "Sessió de febrer del grup veïnal de cinema d’autor. Projecció compartida a la sala polivalent de la tercera planta. La fitxa no especifica la pel·lícula.",
+      "url": "https://ajuntament.barcelona.cat/ccivics/vil.laurania/p/72355",
+      "language": "",
+      "verified_on": "2026-12-31"
+    },
+    {
+      "id": "aub-2027-02-13-pactisme",
+      "date": "2027-02-13",
+      "time": "10:00",
+      "end_time": "13:00",
+      "title": "Què té a veure la Masia de Can Barça amb el pactisme?",
+      "organizer": "Amics per a la UNESCO de Barcelona i Col·lectiu Maspons i Anglasell",
+      "kind": "charla",
+      "topic": "Política y economía",
+      "venue": {
+        "name": "Amics per a la UNESCO de Barcelona",
+        "address": "Carrer de Mallorca, 207, principal",
+        "area": "Eixample",
+        "lat": null,
+        "lng": null
+      },
+      "price": "15 € per jornada (10 € per als socis d’AUB). Cal inscripció.",
+      "summary": "Segona jornada del cicle Democràcia i País. Josep Serrano i un representant del FC Barcelona posen a debat el cas de la Masia com a exemple de la tradició pactista catalana.",
+      "url": "https://aubcn.cat/events/iii-cicle-democracia-i-pais/",
+      "language": "",
+      "verified_on": "2026-12-31"
     }
   ]
 }
