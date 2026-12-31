@@ -22,106 +22,66 @@
   const T = {
     ca: {
       skip: 'Salta al programa', views: 'Vistes', filters: 'Filtres',
-      navList: 'Programa', navSaved: 'Desats', navExpo: 'Exposicions', navForYou: 'Per a tu',
+      navList: 'Programa', navSaved: 'Desats', navExpo: 'Exposicions',
       navCal: 'Calendari', navScience: 'Ciència', navGroups: 'Grups',
-      recoTop: 'No t’ho perdis', recoCount: n => `${n} ${n === 1 ? 'recomanació' : 'recomanacions'}`,
-      recoSessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`, recoEmpty: 'Encara no hi ha recomanacions. Mira el programa complet.',
-      recoNote: 'Triat automàticament cada dia segons el teu perfil: IA, matemàtiques, física, tecnologia, negoci, geopolítica i filosofia, amb prioritat per als centres de recerca i l’escena jove local.',
-      recoSeeAll: 'Tot el programa',
       expoClosing: 'Tanquen aviat', expoOpen: 'Obertes ara', expoSoon: 'Properament',
-      expoUntil: (d, m) => `Fins al ${d} ${T.ca.monthOf(m)}`, expoFrom: (d, m) => `Des del ${d} ${T.ca.monthOf(m)}`,
-      expoOpens: 'Inaugura', expoLast: 'Últim dia', expoCount: n => `${n} ${n === 1 ? 'exposició' : 'exposicions'}`,
-      expoEmpty: 'No s’ha pogut carregar la llista d’exposicions.', expoNote: 'Exposicions dels principals museus i centres d’art, segons l’Agenda Cultural de la Generalitat.',
-      calNote: 'Els dies marcats tenen activitats. El número subratllat vol dir que n’hi ha alguna triada per a tu. Toca un dia per veure’l.',
-      calPick: 'Triat per a tu', calNone: 'Aquest dia no hi ha cap activitat.',
-      sciPlaces: 'On seguir la ciència',
-      sciNote: 'Activitats de centres de recerca i divulgació dels pròxims tres mesos. Les fonts es revisen cada dia.',
-      grpHead: 'Escena local',
-      nextOne: 'Pròxima activitat', noNext: 'Sense data anunciada', sessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`,
-      footer: "Comprova sempre l’horari, l’aforament i la inscripció a la web de l’organitzador.",
+      expoOpens: 'Inaugura', expoLast: 'Últim dia',
+      expoEmpty: 'No s’ha pogut carregar la llista d’exposicions.',
       days: ['dl.', 'dt.', 'dc.', 'dj.', 'dv.', 'ds.', 'dg.'],
       daysLong: ['dilluns', 'dimarts', 'dimecres', 'dijous', 'divendres', 'dissabte', 'diumenge'],
       months: ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre'],
       monthOf: m => (/^[aeiou]/.test(m) ? 'd’' : 'de ') + m,
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
-      loading: 'Carregant el programa…', going: 'Hi vull anar', toCalendar: 'Afegeix al calendari', copyLink: 'Copia l’enllaç', copied: 'Enllaç copiat', copyFail: 'No s’ha pogut copiar', noDesc: 'L’organitzador encara no ha publicat cap resum. A la seva web hi ha els detalls i la inscripció.', whenLabel: 'Quan', orgLabel: 'Organitza',
-      span: (a, b, m) => `${a}–${b} ${m}`, spanMonths: (a, m, b, n) => `${a} ${m} – ${b} ${n}`, grpCount: n => `${n} grups`,
-      navMore: 'Més', weekPrevShort: 'Anterior', weekNextShort: 'Següent', tomorrow: 'Demà', allTopics: 'Tots els temes', nothing: 'Cap activitat', until: h => `fins ${h}`, details: 'Detalls',
-      intro: {
-        perati: 'La tria automàtica d’activitats segons els teus interessos, dia per dia.',
-        lista: 'Totes les activitats, dia per dia. Toca un dia per anar-hi o baixa per la llista.',
-        calendari: 'Els pròxims tres mesos. Toca un dia per veure què hi ha.',
-        ciencia: 'Física, matemàtiques, astronomia i IA, i els centres que val la pena seguir.',
-        grups: 'Cercles de l’escena local que val la pena seguir, amb la seva pròxima activitat.',
-        expos: 'Què es pot veure ara als museus i centres d’art, i què tanca aviat.',
-        guardados: 'Les activitats que has desat. Es guarden en aquest dispositiu.',
-      },
-      weekThis: 'Aquesta setmana', weekNext: 'Setmana vinent', weekGo: 'Setmana següent', weekBack: 'Setmana anterior',
-      checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
+      loading: 'Carregant el programa…', whenLabel: 'Quan', orgLabel: 'Organitza',
+      navMore: 'Més', tomorrow: 'Demà',
+      weekGo: 'Setmana següent', weekBack: 'Setmana anterior',
+      checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, today: 'Avui', todayShort: 'avui',
       tags: { ideas: 'Idees', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Cultura' },
       tbc: 'Hora per confirmar',
       dayHead: (d, m) => `${d} ${m}`,
       empty: 'No hi ha activitats amb aquests filtres.', reset: 'Mostra-ho tot',
-      emptySaved: 'Encara no has desat res. Toca «Desa» en una activitat i la trobaràs aquí.',
-      save: 'Desa', saved: 'Desat', unsave: 'Treu de desats',
+      save: 'Desa', unsave: 'Treu de desats',
       when: (wd, d, m, s, e) => `${cap(wd)} ${d} ${T.ca.monthOf(m)}${s ? (e ? `, de ${s} a ${e}` : `, a les ${s}`) : ''}`,
-      place: 'Lloc', format: 'Format', language: 'Idioma', price: 'Entrada', note: 'Nota',
-      web: 'Web de l’organitzador', route: 'Com arribar-hi',
+      place: 'Lloc', language: 'Idioma', price: 'Entrada', note: 'Nota',
       kinds: { lectura: 'Club de lectura', cineforo: 'Cinefòrum', dialogo: 'Debat', laboratorio: 'Laboratori', charla: 'Xerrada', proyeccion: 'Projecció', taller: 'Taller', congreso: 'Congrés' },
       topics: { 'Literatura': 'Literatura', 'Política e historia': 'Política i història', 'Filosofía': 'Filosofia', 'Cine y medios': 'Cinema i mitjans', 'IA y datos': 'IA i dades', 'Ingeniería': 'Enginyeria', 'Empresa y producto': 'Empresa i producte', 'Ciencia': 'Ciència', 'Ciudad y arquitectura': 'Ciutat i arquitectura', 'Arte y fotografía': 'Art i fotografia', 'Economía': 'Economia', 'Ciencia y sociedad': 'Ciència i societat', 'Arte y sociedad': 'Art i societat', 'Economía e historia': 'Economia i història', 'Música y sonido': 'Música i so', 'Política y economía': 'Política i economia', 'Ideas y cultura': 'Idees i cultura' },
       langs: [[/castellano/gi, 'castellà'], [/catal[aá]n/gi, 'català'], [/ingl[eé]s/gi, 'anglès'], [/subt[ií]tulos en/gi, 'subtítols en'], [/franc[eé]s/gi, 'francès']],
       title: 'Vivere et Cogitare, programa de la setmana',
+      days7: 'Dies', navForYou: 'Recomanat', suggested: 'Recomanat', recoEmpty: 'Encara no hi ha recomanacions.', learnHint: 'Desa el que t’agradi i la tria s’hi anirà assemblant.',
+      learnt: n => n === 1 ? 'Après d’1 activitat desada.' : `Après de ${n} activitats desades.`, like: x => `Com «${x}»`, notForMe: 'No m’interessa',
+      sciPlaces: 'llocs<br>a seguir', grpHead: 'grups<br>locals', emptySaved: 'Aquí hi trobaràs el que desis.', offline: 'No s’ha pogut carregar el programa.',
+      web: 'Web', route: 'Com arribar-hi', toCalendar: 'Al calendari',
     },
     en: {
       skip: 'Skip to programme', views: 'Views', filters: 'Filters',
-      navList: 'Programme', navSaved: 'Saved', navExpo: 'Exhibitions', navForYou: 'For you',
+      navList: 'Programme', navSaved: 'Saved', navExpo: 'Exhibitions',
       navCal: 'Calendar', navScience: 'Science', navGroups: 'Groups',
-      recoTop: 'Don’t miss', recoCount: n => `${n} ${n === 1 ? 'pick' : 'picks'}`,
-      recoSessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`, recoEmpty: 'No recommendations yet. See the full programme.',
-      recoNote: 'Picked automatically every day from your profile: AI, maths, physics, technology, business, geopolitics and philosophy, with priority for research centres and the local young scene.',
-      recoSeeAll: 'Full programme',
       expoClosing: 'Closing soon', expoOpen: 'On now', expoSoon: 'Opening soon',
-      expoUntil: (d, m) => `Until ${m} ${d}`, expoFrom: (d, m) => `From ${m} ${d}`,
-      expoOpens: 'Opens', expoLast: 'Last day', expoCount: n => `${n} ${n === 1 ? 'exhibition' : 'exhibitions'}`,
-      expoEmpty: 'The exhibitions list could not be loaded.', expoNote: 'Exhibitions at the main museums and art centres, from the Generalitat’s cultural agenda.',
-      calNote: 'Marked days have events. An underlined number means one of them was picked for you. Tap a day to see it.',
-      calPick: 'Picked for you', calNone: 'Nothing on this day.',
-      sciPlaces: 'Where to follow science',
-      sciNote: 'Events at research and outreach centres over the next three months. Sources are checked every day.',
-      grpHead: 'Local scene',
-      nextOne: 'Next event', noNext: 'No date announced', sessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`,
-      footer: 'Always check times, capacity and registration on the organiser’s website.',
+      expoOpens: 'Opens', expoLast: 'Last day',
+      expoEmpty: 'The exhibitions list could not be loaded.',
       days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
       daysLong: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
       months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
-      loading: 'Loading the programme…', going: 'I want to go', toCalendar: 'Add to calendar', copyLink: 'Copy link', copied: 'Link copied', copyFail: 'Could not copy', noDesc: 'The organiser has not published a summary yet. Details and registration are on their website.', whenLabel: 'When', orgLabel: 'Organiser',
-      span: (a, b, m) => `${m} ${a}–${b}`, spanMonths: (a, m, b, n) => `${m} ${a} – ${n} ${b}`, grpCount: n => `${n} groups`,
-      navMore: 'More', weekPrevShort: 'Previous', weekNextShort: 'Next', tomorrow: 'Tomorrow', allTopics: 'All topics', nothing: 'No events', until: h => `to ${h}`, details: 'Details',
-      intro: {
-        perati: 'Events picked automatically for your interests, day by day.',
-        lista: 'Every event, day by day. Tap a day to jump to it, or scroll down the list.',
-        calendari: 'The next three months. Tap a day to see what is on.',
-        ciencia: 'Physics, maths, astronomy and AI, and the centres worth following.',
-        grups: 'Local circles worth following, each with its next event.',
-        expos: 'What is on at museums and art centres, and what closes soon.',
-        guardados: 'The events you saved. They are kept on this device.',
-      },
-      weekThis: 'This week', weekNext: 'Next week', weekGo: 'Next week', weekBack: 'Previous week',
-      checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
+      loading: 'Loading the programme…', whenLabel: 'When', orgLabel: 'Organiser',
+      navMore: 'More', tomorrow: 'Tomorrow',
+      weekGo: 'Next week', weekBack: 'Previous week',
+      checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, today: 'Today', todayShort: 'today',
       tags: { ideas: 'Ideas', ciencia: 'Science', tech: 'Tech', cultura: 'Culture' },
       tbc: 'Time to be confirmed',
       dayHead: (d, m) => `${m} ${d}`,
       empty: 'No events match these filters.', reset: 'Show everything',
-      emptySaved: 'Nothing saved yet. Tap “Save” on an event and you will find it here.',
-      save: 'Save', saved: 'Saved', unsave: 'Remove from saved',
+      save: 'Save', unsave: 'Remove from saved',
       when: (wd, d, m, s, e) => `${wd}, ${m} ${d}${s ? (e ? `, ${s} to ${e}` : ` at ${s}`) : ''}`,
-      place: 'Venue', format: 'Format', language: 'Language', price: 'Admission', note: 'Note',
-      web: 'Organiser’s website', route: 'Directions',
+      place: 'Venue', language: 'Language', price: 'Admission', note: 'Note',
       kinds: { lectura: 'Book club', cineforo: 'Film forum', dialogo: 'Debate', laboratorio: 'Lab', charla: 'Talk', proyeccion: 'Screening', taller: 'Workshop', congreso: 'Conference' },
       topics: { 'Literatura': 'Literature', 'Política e historia': 'Politics and history', 'Filosofía': 'Philosophy', 'Cine y medios': 'Film and media', 'IA y datos': 'AI and data', 'Ingeniería': 'Engineering', 'Empresa y producto': 'Business and product', 'Ciencia': 'Science', 'Ciudad y arquitectura': 'City and architecture', 'Arte y fotografía': 'Art and photography', 'Economía': 'Economics', 'Ciencia y sociedad': 'Science and society', 'Arte y sociedad': 'Art and society', 'Economía e historia': 'Economics and history', 'Música y sonido': 'Music and sound', 'Política y economía': 'Politics and economics', 'Ideas y cultura': 'Ideas and culture' },
       langs: [[/castellano/gi, 'Spanish'], [/catal[aá]n/gi, 'Catalan'], [/ingl[eé]s/gi, 'English'], [/subt[ií]tulos en/gi, 'subtitles in'], [/franc[eé]s/gi, 'French']],
       title: 'Vivere et Cogitare, this week’s programme',
+      days7: 'Days', navForYou: 'For you', suggested: 'For you', recoEmpty: 'No recommendations yet.', learnHint: 'Save what you like and the selection will follow.',
+      learnt: n => n === 1 ? 'Learnt from 1 saved event.' : `Learnt from ${n} saved events.`, like: x => `Like “${x}”`, notForMe: 'Not for me',
+      sciPlaces: 'places<br>to follow', grpHead: 'local<br>groups', emptySaved: 'What you save will be here.', offline: 'The programme could not be loaded.',
+      web: 'Website', route: 'Directions', toCalendar: 'Add to calendar',
     },
   };
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -137,6 +97,11 @@
   /* Data comes with interpuncts and dashes as separators; show them as plain commas.
      A middle dot between letters is the Catalan l·l (col·loqui, Vil·la), not a separator. */
   const clean = s => String(s ?? '').replace(/\s+·\s+|\s+·|·\s+/g, ', ').replace(/\s+[—–]\s+/g, ', ').replace(/\s+\/\s+/g, ', ').replace(/,\s*,/g, ',').trim();
+  // The app speaks Catalan or English. Titles stay as published, but a description, price or
+  // note written in Spanish is left out. A plain word count: no translation, no cost.
+  const ES = /(?<!\p{L})(?:los|las|con|y|para|por|del|una|es|se|su|el|en|qué|cómo|más|también|desde|hasta|sin|gratuit[oa]|gratis|previ[ao]|libre|consultar)(?!\p{L})|ci[oó]n(?!\p{L})|ñ/giu;
+  const CA = /(?<!\p{L})(?:els|les|amb|i|per|dels|què|és|més|també|aquest|aquesta|des|fins|sense|una|del|es|el|en|gratuït|prèvia|lliure)(?!\p{L})|ció(?!\p{L})|(?<!\p{L})[ldsn]['’]|ç|l·l/giu;
+  const own = s => { const x = clean(s), es = (x.match(ES) || []).length; return es && es > (x.match(CA) || []).length ? '' : x; };
   const langText = s => { let out = clean(s); t().langs.forEach(([re, v]) => { out = out.replace(re, v); }); return cap(out); };
 
   const ymd = new Intl.DateTimeFormat('sv-SE', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -225,7 +190,7 @@
 
   // Lists run to the last day with data; the strip shows the seven days around the reader.
   const WEEK_DAYS = 7;
-  const state = { view: 'perati', group: 'todos', week: 0 };
+  const state = { view: 'lista', group: 'todos', week: 0 };
   let ready = false; // the first load of the public feeds has finished
   let ALL = [];
   let EXPOS = [];
@@ -259,153 +224,92 @@
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   }
 
-  /* ── Masthead and strips ── */
-  // The strip of light shows what the current view is made of: the seven days of a
-  // week, the months of the calendar, or the groups of exhibitions.
-  const DATED = ['lista', 'perati', 'guardados', 'ciencia'];
-  const FILTERED = ['lista', 'perati', 'guardados', 'calendari'];
-  const light = window.Cortina({
-    stage: $('#stage'), stick: $('#stick'), header: $('.top'), intro: $('#intro'), chips: $('#topics'),
-    onPick(key) {
-      if (state.view === 'calendari') { pickMonth(key); return; }
-      const sec = sections().find(s => s.dataset.at === String(key));
-      if (sec) { setOpen(sec.dataset.at); light.goTo(sec === sections()[0] ? null : sec); }
-    },
-    onSwipe(step) { if (DATED.includes(state.view)) goWeek(step); },
-    // The reader's position in the page opens the matching strip and turns the week.
-    onScroll(y) {
-      if (state.view === 'calendari') return;
-      let at = null;
-      for (const s of sections()) { if (s.offsetTop <= y || !at) at = s; else break; }
-      if (at) setOpen(at.dataset.at);
-    },
-  });
+  /* ── Views ── */
+  const DATED = ['lista', 'guardados', 'ciencia'];       // one still per day, with the day bar
+  const FILTERED = ['lista', 'guardados', 'calendari'];
   const viewEl = () => $('#' + ({ lista: 'programa', guardados: 'programa' }[state.view] || state.view));
-  let secs = [];
-  const sections = () => secs;
-  let openKey = null;
+  let secs = [], here = null;
   const weekOf = d => Math.floor((toDate(d) - toDate(TODAY)) / 864e5 / WEEK_DAYS);
-  function setOpen(key) {
-    if (key === openKey) return;
-    openKey = key;
-    if (DATED.includes(state.view) && isDay(key) && weekOf(key) !== state.week) { state.week = weekOf(key); renderStrips(); return; }
-    light.open(key);
-  }
-  const spanOf = w => {
-    const first = addDays(TODAY, WEEK_DAYS * w), last = addDays(first, WEEK_DAYS - 1);
-    return month(first) === month(last) ? t().span(dayNum(first), dayNum(last), month(last)) : t().spanMonths(dayNum(first), short(month(first)), dayNum(last), short(month(last)));
-  };
-  const weekName = w => w === 0 ? t().weekThis : w === 1 ? t().weekNext : '';
   const short = m => m.slice(0, 3);
-  function renderStrips() {
-    const v = state.view;
-    $('#week').hidden = !DATED.includes(v);
-    if (DATED.includes(v)) {
-      const n = d => counts.get(d) || 0;
-      light.set(listDays().map((d, i) => ({
-        key: d, small: d === TODAY ? t().today : innerWidth < 720 ? t().days[wdIndex(d)].replace('.', '') : cap(t().daysLong[wdIndex(d)]), big: String(dayNum(d)),
-        title: cap(d === TODAY ? t().today : t().daysLong[wdIndex(d)]), note: v === 'perati' ? t().recoCount(n(d)) : t().count(n(d)),
-        label: `${t().daysLong[wdIndex(d)]} ${t().dayHead(dayNum(d), month(d))}, ${t().count(n(d))}`, on: n(d) > 0, n: n(d), none: t().nothing, at: state.week * WEEK_DAYS + i,
-      })), openKey, ready && !secs.length);
-      $('#week-label').innerHTML = weekName(state.week) ? `<b>${weekName(state.week)}</b> <span>${spanOf(state.week)}</span>` : `<b>${spanOf(state.week)}</b>`;
-      $('#week-today').hidden = state.week === 0;
-      const dated = secs.filter(s => isDay(s.dataset.at));
-      const before = state.week > 0, after = dated.some(s => weekOf(s.dataset.at) > state.week);
-      $('#week-prev').disabled = !before; $('#week-next').disabled = !after;
-      $('#week-prev').setAttribute('aria-label', t().weekBack); $('#week-next').setAttribute('aria-label', t().weekGo);
-      return;
+  const dayNo = d => Math.round(toDate(d) / 864e5);
+
+  /* The day bar: seven days and two arrows. It stays put; only the marked day changes. */
+  function renderBar() {
+    const dated = DATED.includes(state.view);
+    $('#days').hidden = !dated; $('#topics').hidden = !FILTERED.includes(state.view);
+    $('#bar').hidden = $('#days').hidden && $('#topics').hidden;
+    document.body.classList.toggle('has-days', dated);
+    if (dated) {
+      const has = new Set(secs.map(s => s.dataset.at)), days = listDays(), last = secs.length ? weekOf(secs[secs.length - 1].dataset.at) : 0;
+      const arrow = (step, off, label) => `<button type="button" class="arrow" data-week="${step}" aria-label="${label}" ${off ? 'disabled' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${step < 0 ? 'M14.5 5l-7 7 7 7' : 'M9.5 5l7 7-7 7'}"/></svg></button>`;
+      const html = arrow(-1, state.week === 0, t().weekBack) + days.map(d => `<button type="button" class="day" data-day="${d}" ${has.has(d) ? '' : 'disabled'} ${d === here ? 'aria-current="date"' : ''} aria-label="${t().daysLong[wdIndex(d)]} ${t().dayHead(dayNum(d), month(d))}"><i>${d === TODAY ? t().todayShort : t().days[wdIndex(d)].replace('.', '')}</i><b>${dayNum(d)}</b></button>`).join('') + arrow(1, state.week >= last, t().weekGo);
+      if ($('#days').painted !== html) { $('#days').innerHTML = html; $('#days').painted = html; }
     }
-    if (v === 'calendari') {
-      light.set(calMonths().map((m, i) => {
-        const c = calVisible().filter(e => e.date.startsWith(m)).length;
-        return { key: m, small: String(year(m + '-01')), big: cap(short(month(m + '-01'))), title: cap(month(m + '-01')), note: t().count(c), label: `${month(m + '-01')} ${year(m + '-01')}, ${t().count(c)}`, on: c > 0, n: c / 12, none: t().nothing, at: i * 2 };
-      }), calDay ? calDay.slice(0, 7) : null, true);
-    } else if (v === 'expos') {
-      const b = expoBlocks();
-      light.set(b.length ? b.map(([head, list], i) => ({ key: String(i), small: head, big: String(list.length), title: head, note: t().expoCount(list.length), label: `${head}, ${t().expoCount(list.length)}`, on: true, n: 5, at: i * 2 + 1 }))
-        : [{ key: '0', small: '', big: t().navExpo, title: '', note: '', label: t().navExpo, on: true, at: 1 }], openKey ?? '0', true);
-    } else {
-      light.set([{ key: 'grups', small: '', big: t().navGroups, title: t().grpHead, note: t().grpCount(GROUPS.length), label: t().navGroups, on: true, n: 5, at: 4 }], 'grups', true);
-    }
-  }
-  function renderControls() {
-    $('#topics').hidden = !FILTERED.includes(state.view);
-    $('#bar').hidden = !FILTERED.includes(state.view) && !DATED.includes(state.view);
-    $('#topics').querySelectorAll('.chip').forEach(b => b.remove());
-    $('#topics').insertAdjacentHTML('beforeend', GROUP_KEYS.map(k => `<button type="button" class="chip" data-group="${k}" aria-pressed="${state.group === k}">${k === 'todos' ? t().allTopics : t().tags[k]}</button>`).join(''));
+    $('#topics').innerHTML = GROUP_KEYS.slice(1).map(k => `<button type="button" class="chip ${k}" data-group="${k}" aria-pressed="${state.group === k}">${t().tags[k]}</button>`).join('');
     $('#topics').setAttribute('aria-label', t().filters);
-    $('#topics').style.setProperty('--goo', state.group === 'todos' ? 'var(--ink)' : `var(--${state.group})`);
     $('#titular').textContent = t()[NAV[state.view]];
-    $('#intro-text').textContent = t().intro[state.view];
   }
   const NAV = { perati: 'navForYou', lista: 'navList', calendari: 'navCal', ciencia: 'navScience', grups: 'navGroups', expos: 'navExpo', guardados: 'navSaved' };
+  const barBottom = () => Math.max(0, ($('#days').hidden ? $('.top') : $('#days')).getBoundingClientRect().bottom);
+  function markDay() {
+    if (!DATED.includes(state.view) || !secs.length) return;
+    const y = barBottom() + 90;
+    let at = secs[0];
+    for (const s of secs) { if (s.getBoundingClientRect().top <= y) at = s; else break; }
+    if (scrollY > 40 && scrollY + innerHeight >= document.documentElement.scrollHeight - 2) at = secs[secs.length - 1];
+    if (at.dataset.at === here) return;
+    here = at.dataset.at; state.week = weekOf(here); renderBar();
+  }
+  let ticking = false;
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; markDay(); }); } }, { passive: true });
+  // Jumps are cuts, not long scrolls: the page fades in at the new place.
+  function goTo(el) {
+    const m = $('main');
+    if (el && el !== secs[0]) el.scrollIntoView({ block: 'start', behavior: 'instant' }); else scrollTo({ top: 0, behavior: 'instant' });
+    m.classList.remove('cut'); void m.offsetWidth; m.classList.add('cut');
+    markDay();
+  }
 
-  /* ── Rows ── */
-  // A pick of the day that is not on the programme still opens, saves nothing and links out.
-  const MARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16L12 16l-5.5 4z"/></svg>';
-  let PICK_OF = new Map();
-  const linkPicks = () => { PICK_OF = new Map(); RECO.forEach(p => { const e = recoEvent(p); if (e) PICK_OF.set(e.id, p); }); };
-  const same = (a, b) => { const x = norm(a), y = norm(b); return !y || x.includes(y) || (x.length > 5 && y.includes(x)); };
-  function row(e, big) {
-    const p = placeOf(e.place), pick = e.pick || PICK_OF.get(e.id);
-    const name = clean(e.where || p.name), where = [name, p.area && !norm(name).includes(norm(p.area)) ? p.area : ''].filter(Boolean).join(', ');
-    const org = clean(e.org);
-    // Every event gets its area from its topic, so new feed events are tagged with no extra work.
-    const g = e.pick ? recoGroup(e.pick, null) : groupOf(e.topic, e.title);
-    const on = saved.has(e.id), forYou = state.view === 'perati';
-    const why = forYou && pick ? pick.reasons.map(r => r[lang] || r.ca).join(', ') : '';
-    const more = e.more?.length ? t().sessions(e.more.length) + (e.more.some(Boolean) ? ': ' + e.more.filter(Boolean).join(', ') : '') : pick && forYou && pick.sessions > 1 ? t().recoSessions(pick.sessions - 1) : '';
-    return `<li class="row${big ? ' big' : ''}" data-row="${esc(e.id)}"><div class="hd">
-      <time datetime="${e.date}T${e.start || '00:00'}">${e.start || `<small>${t().tbc}</small>`}${e.start && e.end ? `<small>${t().until(e.end)}</small>` : ''}</time>
-      <div class="tx">${big ? `<p class="top-pick">${t().recoTop}</p>` : ''}<button type="button" class="t" aria-expanded="false">${esc(clean(e.title))}</button>
-        ${where ? `<p class="v">${esc(where)}</p>` : ''}${org && !same(where, org) ? `<p class="o">${esc(org)}</p>` : ''}
-        ${more ? `<p class="o">${esc(more)}</p>` : ''}
-        ${big && pick?.summary ? `<p class="sum">${esc(pick.summary)}</p>` : ''}
-        ${pick && !forYou ? `<p class="mine">${t().calPick}</p>` : ''}${why ? `<p class="o why">${esc(why)}</p>` : ''}</div>
-      <span class="k"><span class="tag ${g}"><i>${esc(t().tags[g])}</i></span></span>
-      ${e.pick ? '<span></span>' : `<button type="button" class="s" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(e.title)}">${MARK}<span>${on ? t().saved : t().save}</span></button>`}
-      <span class="chev" aria-hidden="true"><span>${t().details}</span><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
+  /* ── A day: its still, and what is on ── */
+  const frame = (seed, n, big, small) => `<div class="frame" data-seed="${seed}" data-n="${n}"><canvas aria-hidden="true"></canvas><h2><b>${big}</b> <span>${small}</span></h2></div>`;
+  const dayFrame = (d, n) => frame(dayNo(d), n, dayNum(d), `${esc(cap(d === TODAY ? t().today : d === addDays(TODAY, 1) ? t().tomorrow : t().daysLong[wdIndex(d)]))}<br>${esc(month(d))}`);
+  const size = n => n > 5 ? 'h4' : n > 2 ? 'h3' : n > 1 ? 'h2' : 'h1';
+  const ICON = { save: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16L12 16l-5.5 4z"/></svg>', open: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', no: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>' };
+  const saveBtn = e => { const on = saved.has(e.id); return `<button type="button" class="s" data-save="${esc(e.id)}" data-name="${esc(clean(e.title))}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(clean(e.title))}" title="${t().save}">${ICON.save}</button>`; };
+  const where = e => clean(e.where || placeOf(e.place).name).split(',')[0];
+  const groupFor = e => e.pick ? recoGroup(e.pick, null) : groupOf(e.topic, e.title);
+  const tint = g => `<span class="mk ${g}"><span class="unseen">${esc(t().tags[g])}</span></span>`;
+  function row(e) {
+    return `<li class="row" data-row="${esc(e.id)}"><div class="hd">
+      <time datetime="${e.date}T${e.start || '00:00'}">${e.start || '–'}</time>${tint(groupFor(e))}
+      <div class="tx"><button type="button" class="t" aria-expanded="false">${esc(clean(e.title))}</button><p class="v">${esc(where(e))}${suggested.has(e.id) ? ` <b>${t().suggested}</b>` : ''}</p></div>
+      ${saveBtn(e)}<span class="plus" aria-hidden="true">${ICON.open}</span>
     </div><div class="x"><div></div></div></li>`;
   }
-  // "Avui, dijous 31 de desembre": near days are named, the rest carry the full date.
-  const dayLine = d => {
-    const near = d === TODAY ? t().today : d === addDays(TODAY, 1) ? t().tomorrow : '', full = t().when(t().daysLong[wdIndex(d)], dayNum(d), month(d), '', '');
-    return near ? `${near}, ${lang === 'ca' ? full.charAt(0).toLowerCase() + full.slice(1) : full}` : full;
-  };
-  function grouped(list, big) {
+  function grouped(list) {
     const by = new Map();
     list.forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
-    // A heavy rule and the week's name where one week ends and the next begins.
-    let week = list.length ? weekOf(list[0].date) : 0;
-    const turn = d => { const w = weekOf(d); if (state.view === 'calendari' || w === week) return ''; week = w; return `<p class="turn">${weekName(w) || spanOf(w)}</p>`; };
-    return [...by].map(([d, l]) => `${turn(d)}<section class="sec" data-at="${d}"><h2>${dayLine(d)} <small>${t().count(l.length)}</small></h2>${expoMarks(d)}
-      <ol>${l.map(e => row(e, big && big(e))).join('')}</ol></section>`).join('');
+    return [...by].map(([d, l]) => `<section class="sec ${size(l.length)}" data-at="${d}">${dayFrame(d, l.length)}<div class="on">${`<ol>${l.map(row).join('')}</ol>`}${expoMarks(d)}</div></section>`).join('');
   }
-  const none = (text, extra = '') => `<div class="none"><p>${ready ? text : t().loading}</p>${ready ? extra : ''}</div>`;
+  const none = (text, extra = '') => ready ? `<section class="sec h2 empty">${frame(7, 1, '', '')}<div class="on"><p class="none">${text}</p>${extra}</div></section>` : `<p class="none wait">${t().loading}</p>`;
   const resetBtn = () => state.group === 'todos' ? '' : `<button type="button" class="link" data-reset>${t().reset}</button>`;
 
   /* ── Exhibitions ── */
-  // On the programme, a day shows the exhibitions that open or close on it.
+  // On the programme, a day names the exhibitions that open or close on it.
   function expoMarks(d) {
     if (!['lista', 'calendari'].includes(state.view) || !['todos', 'cultura'].includes(state.group)) return '';
-    const marks = EXPOS.filter(x => (x.start === d && x.start >= TODAY) || x.end === d).slice(0, 4);
-    return marks.length ? `<ul class="marks">${marks.map(x => `<li><b>${x.end === d ? t().expoLast : t().expoOpens}</b> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>, ${esc(x.venue)}</li>`).join('')}</ul>` : '';
-  }
-  function expoBlocks() {
-    const soonEnd = addDays(TODAY, 14), open = EXPOS.filter(x => x.start <= TODAY);
-    const until = x => t().expoUntil(dayNum(x.end), month(x.end));
-    return [
-      [t().expoClosing, open.filter(x => x.end <= soonEnd), until],
-      [t().expoOpen, open.filter(x => x.end > soonEnd), until],
-      [t().expoSoon, EXPOS.filter(x => x.start > TODAY).sort((a, b) => a.start.localeCompare(b.start)), x => t().expoFrom(dayNum(x.start), month(x.start))],
-    ].filter(([, list]) => list.length);
+    const marks = EXPOS.filter(x => (x.start === d && x.start >= TODAY) || x.end === d).slice(0, 3);
+    return marks.length ? `<ul class="marks">${marks.map(x => `<li>${x.end === d ? t().expoLast : t().expoOpens} <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('')}</ul>` : '';
   }
   function renderExpos() {
     if (!EXPOS.length) return none(t().expoEmpty);
-    return expoBlocks().map(([head, list, when], i) => `<section class="sec" data-at="${i}"><h2>${esc(head)} <small>${t().expoCount(list.length)}</small></h2>
-      <ol>${list.map(x => `<li class="row wide"><div class="hd"><time datetime="${x.end}">${esc(when(x))}</time>
-        <div class="tx"><a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><p class="v">${esc(x.venue)}</p></div></div></li>`).join('')}</ol></section>`).join('')
-      + `<p class="note">${t().expoNote}</p>`;
+    const soonEnd = addDays(TODAY, 14), open = EXPOS.filter(x => x.start <= TODAY), day = d => `${dayNum(d)} ${short(month(d))}`;
+    return [
+      [t().expoClosing, open.filter(x => x.end <= soonEnd), x => x.end, 11],
+      [t().expoOpen, open.filter(x => x.end > soonEnd), x => x.end, 23],
+      [t().expoSoon, EXPOS.filter(x => x.start > TODAY).sort((a, b) => a.start.localeCompare(b.start)), x => x.start, 38],
+    ].filter(([, l]) => l.length).map(([head, l, when, seed]) => `<section class="sec ${size(l.length)}">${frame(seed, l.length, l.length, esc(head).replace(' ', '<br>'))}<div class="on"><ol>
+      ${l.map(x => `<li class="row"><div class="hd ext"><time datetime="${when(x)}">${day(when(x))}</time><div class="tx"><a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><p class="v">${esc(x.venue)}</p></div></div></li>`).join('')}</ol></div></section>`).join('');
   }
   const EXPO_FEED = RAW + 'intelect-feed/current-exhibitions.json';
   const EXPO_API = API + 'current-exhibitions.json?ref=intelect-feed';
@@ -443,17 +347,55 @@
     if (/tecnolog|\bia\b|intel·ligència artificial|dades/.test(why)) return 'tech';
     return groupOf(why, p.title);
   }
-  const recoItems = () => RECO.filter(p => p.date >= TODAY).map((p, i) => {
-    const e = recoEvent(p);
-    return e ? { ...e, start: e.start || p.time } : { id: 'pick-' + i, date: p.date, start: p.time, end: '', title: p.title, org: p.organizer, where: p.venue, desc: p.summary, url: p.url, extra: {}, pick: p };
-  }).filter((e, i, all) => all.findIndex(x => x.id === e.id) === i)
-    .filter(e => state.group === 'todos' || (e.pick ? recoGroup(e.pick, null) : groupOf(e.topic, e.title)) === state.group)
-    .sort((a, b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start));
+  /* ── Recommended: the day's server picks, re-ranked on this device by what the reader saves (taste.js) ── */
+  const TASTE_KEY = 'intelect-taste-v1';
+  let taste;
+  try { taste = JSON.parse(localStorage.getItem(TASTE_KEY) || '{}') || {}; } catch { taste = {}; }
+  let suggested = new Set(), PICKS = [];
+  const tasteEvent = e => ({ id: e.id, date: e.date, title: clean(e.title), org: e.org, venue: clean(e.where || placeOf(e.place).name).split(',')[0], topic: e.topic ? topicLabel(e.topic) + ' ' + e.topic : '', kind: e.kind || '', desc: e.desc || e.pick?.summary || PICK_OF.get(e.id)?.summary || '', group: groupFor(e) });
+  function learn(e, k) {
+    if (k === 0) delete taste[e.id];
+    else taste[e.id] = { k, at: Date.now(), title: clean(e.title), f: Taste.features(tasteEvent(e)) };
+    // The latest 300 are plenty to describe a taste.
+    const ids = Object.keys(taste);
+    if (ids.length > 300) ids.sort((a, b) => taste[a].at - taste[b].at).slice(0, ids.length - 300).forEach(id => delete taste[id]);
+    try { localStorage.setItem(TASTE_KEY, JSON.stringify(taste)); } catch {}
+  }
+  // Saves made before this existed count too, while their event is still listed.
+  const catchUp = () => ALL.forEach(e => { if (saved.has(e.id) && !(taste[e.id]?.k === 1)) learn(e, 1); });
+  let PICK_OF = new Map();
+  function candidates() {
+    const best = Math.max(1, ...RECO.map(p => p.score)), last = addDays(TODAY, 60);
+    PICK_OF = new Map();
+    const extra = [];
+    RECO.filter(p => p.date >= TODAY).forEach(p => {
+      const e = recoEvent(p);
+      if (e) { if (!PICK_OF.has(e.id)) PICK_OF.set(e.id, p); }
+      else extra.push({ id: 'pick-' + linkKey(p.url) + p.date, date: p.date, start: p.time, end: '', title: p.title, org: p.organizer, where: p.venue, desc: p.summary, url: p.url, extra: {}, pick: p });
+    });
+    return [...ALL.filter(e => e.date <= last), ...extra].map(e => ({ e, prior: (e.pick || PICK_OF.get(e.id))?.score / best || 0 }));
+  }
+  function rank() {
+    const all = candidates(), by = new Map(all.map(({ e }) => [e.id, e]));
+    catchUp();
+    PICKS = Taste.recommend(all.map(({ e, prior }) => ({ ...tasteEvent(e), prior })), taste).map(r => ({ ...by.get(r.id), like: r.like }))
+      .sort((a, b) => a.date.localeCompare(b.date) || (a.start || '').localeCompare(b.start || ''));
+    suggested = new Set(PICKS.map(e => e.id));
+  }
   function renderReco() {
-    const list = recoItems();
-    if (!list.length) return none(state.group === 'todos' ? t().recoEmpty : t().empty, resetBtn() || `<button type="button" class="link" data-view="lista">${t().recoSeeAll}</button>`);
-    return grouped(list, e => (e.pick || PICK_OF.get(e.id))?.highlight)
-      + `<p class="note">${t().recoNote} <button type="button" class="link" data-view="lista">${t().recoSeeAll}</button></p>`;
+    const liked = Object.values(taste).filter(s => s.k > 0);
+    if (!PICKS.length) return none(t().recoEmpty);
+    const mine = Taste.portrait(liked.length ? liked.map(s => ({ f: s.f, w: s.k })) : PICKS.map(e => ({ f: Taste.features(tasteEvent(e)), w: 1 })), lang);
+    const colour = { ia: 'tech', software: 'tech', startups: 'tech', maths: 'ciencia', physics: 'ciencia', astro: 'ciencia', bio: 'ciencia', earth: 'ciencia', cinema: 'cultura', books: 'cultura', arts: 'cultura' };
+    return `<div class="mine"><p class="taste">${mine.map(m => `<span class="${colour[m.key] || 'ideas'}" style="--w:${m.share.toFixed(2)}">${esc(m.name)}</span>`).join(' ')}</p>
+      <p class="learn">${liked.length ? t().learnt(liked.filter(s => s.k === 1).length) : t().learnHint}</p></div>`
+      + PICKS.map(e => {
+        const p = e.pick || PICK_OF.get(e.id), text = own(e.desc) || own(p?.summary), why = e.like ? t().like(e.like) : (p?.reasons || []).slice(0, 2).map(r => r[lang] || r.ca).join(', ');
+        return `<section class="sec h2 pick">${dayFrame(e.date, 5)}<div class="on"><div class="row" data-row="${esc(e.id)}"><div class="hd">
+          ${tint(groupFor(e))}<div class="tx"><button type="button" class="t" aria-expanded="false">${esc(clean(e.title))}</button>
+          <p class="v">${esc([e.start, where(e)].filter(Boolean).join(', '))}</p>${text ? `<p class="sum">${esc(text)}</p>` : ''}${why ? `<p class="why">${esc(why)}</p>` : ''}</div>
+          ${saveBtn(e)}<button type="button" class="no" data-no="${esc(e.id)}" aria-label="${t().notForMe}: ${esc(clean(e.title))}" title="${t().notForMe}">${ICON.no}</button></div><div class="x"><div></div></div></div></div></section>`;
+      }).join('');
   }
   const RECO_FEED = RAW + 'intelect-feed/recommendations.json';
   const RECO_API = API + 'recommendations.json?ref=intelect-feed';
@@ -465,6 +407,7 @@
     return data.picks.filter(p => p && isDay(p.date) && p.date >= TODAY && str(p.title, 200) && httpsUrl(p.url))
       .map(p => ({ title: str(p.title, 200), organizer: str(p.organizer, 140), venue: str(p.venue, 170), date: p.date,
         time: isTime(p.time), url: httpsUrl(p.url), highlight: p.highlight === true, summary: str(p.summary, 300),
+        score: Number.isFinite(p.score) && p.score > 0 ? p.score : p.highlight ? 9 : 6,
         sessions: Number.isInteger(p.sessions) && p.sessions > 0 ? p.sessions : 1,
         reasons: (Array.isArray(p.reasons) ? p.reasons : []).slice(0, 3).filter(r => r && str(r.ca, 40)).map(r => ({ ca: str(r.ca, 40), en: str(r.en, 40) || str(r.ca, 40) })) }));
   }
@@ -483,10 +426,10 @@
   function renderList() {
     if (state.view === 'guardados') {
       const list = ALL.filter(e => saved.has(e.id)).filter(byGroup);
-      return list.length ? grouped(list) : none(state.group === 'todos' ? t().emptySaved : t().empty, resetBtn() || `<button type="button" class="link" data-view="lista">${t().recoSeeAll}</button>`);
+      return list.length ? grouped(list) : none(state.group === 'todos' ? t().emptySaved : t().empty, resetBtn());
     }
     const list = ALL.filter(byGroup);
-    return list.length ? grouped(list) : none(t().empty, resetBtn());
+    return list.length ? grouped(list) : none(ALL.length ? t().empty : t().offline, resetBtn());
   }
 
   /* ── Calendar: three months ahead, a day's events below the grid ── */
@@ -502,102 +445,75 @@
     }
     return months;
   }
-  function pickMonth(m) {
-    const first = calVisible().find(e => e.date.startsWith(m));
-    if (first) pickDay(first.date);
-    const sec = document.querySelector(`.month[data-month="${m}"]`);
-    if (sec) light.goTo(sec);
-  }
-  function pickDay(d) {
-    calDay = d; calPicked = true;
-    paint(); renderStrips();
-  }
   function renderCal() {
-    const by = new Map(), picks = new Set(RECO.map(p => p.date));
+    const by = new Map();
     calVisible().forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
     // Until the reader picks a day, show the first day that has something on.
     if (!calPicked || !calDay || calDay < TODAY || calDay > lastCal()) calDay = [...by.keys()][0] || TODAY;
     const head = t().days.map(d => `<span aria-hidden="true">${esc(d.replace('.', ''))}</span>`).join('');
-    const grid = calMonths().map(m => {
+    const grid = calMonths().filter(m => [...by.keys()].some(d => d.startsWith(m))).map(m => {
       const first = m + '-01', end = toDate(first); end.setUTCMonth(end.getUTCMonth() + 1); end.setUTCDate(0);
       // In the current month, start at this week's Monday: past weeks are noise.
       const from = m === TODAY.slice(0, 7) && mondayOf(TODAY) > first ? dayNum(mondayOf(TODAY)) : 1;
       const cells = [...Array(from === 1 ? wdIndex(first) : 0)].map(() => '<span></span>');
       for (let i = from; i <= end.getUTCDate(); i++) {
-        const d = m + '-' + String(i).padStart(2, '0'), n = (by.get(d) || []).length, out = d < TODAY || d > lastCal();
-        const label = `${t().daysLong[wdIndex(d)]} ${i}, ${t().count(n)}${picks.has(d) ? ', ' + t().calPick : ''}`;
-        cells.push(`<button type="button" class="cal${n ? ' has h' + (n > 7 ? 3 : n > 3 ? 2 : 1) : ''}${d === TODAY ? ' now' : ''}${picks.has(d) && !out ? ' pick' : ''}" data-cal="${d}" aria-pressed="${d === calDay}" aria-label="${esc(label)}" ${out ? 'disabled' : ''}><b>${i}</b>${n ? `<i>${n}</i>` : ''}</button>`);
+        const d = m + '-' + String(i).padStart(2, '0'), n = (by.get(d) || []).length;
+        cells.push(`<button type="button" class="cal${n ? ' busy' + (n > 7 ? 3 : n > 3 ? 2 : 1) : ''}${d === TODAY ? ' now' : ''}" data-cal="${d}" aria-pressed="${d === calDay}" aria-label="${esc(`${t().daysLong[wdIndex(d)]} ${i}, ${t().count(n)}`)}" ${n ? '' : 'disabled'}>${i}</button>`);
       }
-      return `<section class="month" data-month="${m}"><h2>${esc(cap(month(first)))} ${year(first)}</h2><div class="grid">${head}${cells.join('')}</div></section>`;
+      return `<section class="month"><h2>${esc(cap(month(first)))}</h2><div class="grid">${head}${cells.join('')}</div></section>`;
     }).join('');
-    const day = by.get(calDay) || [];
-    return `<div class="months">${grid}</div><p class="note">${t().calNote}</p>
-      <div class="cal-detail">${day.length ? grouped(day) : `<section class="sec"><h2>${dayLine(calDay)}</h2>${expoMarks(calDay)}<p class="o">${t().calNone}</p></section>`}</div>`;
+    return `<div class="months">${grid}</div><div id="cal-day">${by.get(calDay) ? grouped(by.get(calDay)) : ''}</div>`;
   }
 
   /* ── Science and Groups: live events plus a curated directory ── */
   const nextFor = (re, list) => list.find(e => re.test(norm(e.org + ' ' + placeOf(e.place).name)));
-  function dirRow(item, list) {
+  function dirRow(item, list, brief) {
     const e = nextFor(item.match, list);
-    return `<li class="row dir"${e ? ` data-row="${esc(e.id)}"` : ''}><div class="hd">
-      <time${e ? ` datetime="${e.date}"` : ''}>${e ? esc(t().dayHead(dayNum(e.date), short(month(e.date)))) : '–'}</time>
-      <div class="tx"><a class="t" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.name)}</a>
-        <p class="v">${esc(item[lang] || item.ca)}</p>
-        ${e ? `<p class="next">${t().nextOne}: <button type="button" class="link" data-toggle aria-expanded="false">${esc(clean(e.title))}</button></p>` : `<p class="o">${t().noNext}</p>`}</div>
+    return `<li class="row dir"${e ? ` data-row="${esc(e.id)}"` : ''}><div class="hd ext">
+      <time${e ? ` datetime="${e.date}"` : ''}>${e ? esc(t().dayHead(dayNum(e.date), short(month(e.date)))) : ''}</time>
+      <div class="tx"><a class="t" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.name)}</a>${brief ? '' : `<p class="v">${esc(item[lang] || item.ca)}</p>`}
+        ${e ? `<button type="button" class="link" data-toggle aria-expanded="false">${esc(clean(e.title))}</button>` : ''}</div>
     </div>${e ? '<div class="x"><div></div></div>' : ''}</li>`;
   }
   const sciEvents = () => ALL.filter(e => e.date <= lastCal() && groupOf(e.topic, e.title) === 'ciencia');
   function renderScience() {
     const list = sciEvents();
-    return `${list.length ? grouped(list) : none(t().empty)}<p class="note">${t().sciNote}</p>
-      <section class="sec" id="sci-places"><h2>${t().sciPlaces}</h2><ol>${SCIENCE_PLACES.map(x => dirRow(x, list)).join('')}</ol></section>`;
+    return `${list.length ? grouped(list) : none(t().empty)}<section class="sec h3">${frame(52, 6, SCIENCE_PLACES.length, t().sciPlaces)}<div class="on"><ol>${SCIENCE_PLACES.map(x => dirRow(x, list, true)).join('')}</ol></div></section>`;
   }
   function renderGroups() {
     const list = ALL.filter(e => e.date <= lastCal());
-    return `<section class="sec"><ol>${GROUPS.map(x => dirRow(x, list)).join('')}</ol></section>`;
+    return `<section class="sec h4">${frame(64, 4, GROUPS.length, t().grpHead)}<div class="on"><ol>${GROUPS.map(x => dirRow(x, list)).join('')}</ol></div></section>`;
   }
 
   /* ── Detail: opens inside its own row ── */
   let openRow = null;
-  const eventOf = id => (state.view === 'perati' ? recoItems().find(e => e.id === id) : null) || ALL.find(e => e.id === id);
+  const eventOf = id => PICKS.find(e => e.id === id) || ALL.find(e => e.id === id);
   const mapsUrl = (e, p) => {
     // Keep the room in the detail, out of the street address sent to Maps.
     const name = e.where || p.name || '', destination = name.replace(/ · Aula [A-Z]?\d+(?:[.-]\d+)?[A-Z]?$/i, '');
     return p.addr || destination ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([destination, p.addr, /\bBarcelona$/i.test(p.addr || destination) ? '' : 'Barcelona'].filter(Boolean).join(', ')) : '';
   };
   function detail(e, dir) {
-    const p = placeOf(e.place), pick = e.pick || PICK_OF.get(e.id);
-    const extra = Object.entries(e.extra || {}).filter(([k, v]) => typeof v === 'string' && v && !/label|status/i.test(k)).slice(0, 2).map(([, v]) => clean(v));
-    const auto = e.extra?.auto;
+    const p = placeOf(e.place), auto = e.extra?.auto, maps = mapsUrl(e, p), name = clean(e.where || p.name), pick = e.pick || PICK_OF.get(e.id);
+    const extra = Object.entries(e.extra || {}).filter(([k, v]) => typeof v === 'string' && v && !/label|status/i.test(k)).slice(0, 2).map(([, v]) => own(v)).filter(Boolean);
     if (auto?.doors) extra.unshift(t().doors(auto.doors));
     if (auto?.lastKnown) extra.push(t().lastKnown);
-    const format = [e.kind && kindLabel(e.kind), e.topic && topicLabel(e.topic)].filter(Boolean).join(', ');
-    const name = clean(e.where || p.name);
+    const hours = [e.start && e.end ? `${e.start}–${e.end}` : e.start || t().tbc, ...(e.more || []).filter(Boolean)].join(', ');
     const facts = [
-      [t().whenLabel, t().when(t().daysLong[wdIndex(e.date)], dayNum(e.date), month(e.date), e.start, e.end)],
+      [t().whenLabel, !dir && e.start && hours === e.start ? '' : dir ? `${t().when(t().daysLong[wdIndex(e.date)], dayNum(e.date), month(e.date), '', '')}, ${hours}` : hours],
       [t().place, [name, clean(p.addr), p.area].filter(Boolean).join(', ')],
-      [t().orgLabel, dir ? clean(e.org) : ''], [t().format, format], [t().language, e.lang ? langText(e.lang) : ''], [t().price, clean(e.price)],
+      [t().orgLabel, norm(e.org) === norm(name) ? '' : clean(e.org)], [t().language, e.lang ? langText(e.lang) : ''], [t().price, own(e.price)],
       ...extra.map(v => [t().note, v]),
     ].filter(([, v]) => v);
-    const desc = e.desc || pick?.summary || '', shown = state.view === 'perati' && pick?.highlight && desc === pick.summary;
-    const maps = mapsUrl(e, p);
-    const items = [
-      e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${t().web}</a>` : '',
-      maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener">${t().route}</a>` : '',
-      `<button type="button" data-ics>${t().toCalendar}</button>`,
-      e.url ? `<button type="button" data-copy>${t().copyLink}</button>` : '',
-    ].filter(Boolean);
-    return `${shown ? '' : `<p class="desc">${esc(clean(desc) || t().noDesc)}</p>`}
+    const desc = state.view === 'perati' ? '' : (own(e.desc) || own(pick?.summary));
+    return `${desc ? `<p class="desc">${esc(desc)}</p>` : ''}
       <dl>${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
-      <div class="menu" style="--n:${items.length}"><button type="button" data-menu aria-expanded="false">${t().going}</button><div>${items.join('')}</div></div>`;
-  }
-  function closeMenus() {
-    document.querySelectorAll('.menu.on').forEach(m => { m.classList.remove('on'); m.firstElementChild.setAttribute('aria-expanded', 'false'); });
+      <p class="acts">${e.url ? `<a class="main" href="${esc(e.url)}" target="_blank" rel="noopener" data-went>${t().web}</a>` : ''}${maps ? `<a href="${esc(maps)}" target="_blank" rel="noopener" data-went>${t().route}</a>` : ''}<button type="button" data-ics>${t().toCalendar}</button></p>`;
   }
   function toggleRow(r, force) {
-    const mark = (el, on) => { el.classList.toggle('on', on); el.querySelector('[aria-expanded]')?.setAttribute('aria-expanded', on); };
-    const on = force ?? !r.classList.contains('on');
-    document.querySelectorAll('.row.on').forEach(o => { if (o !== r) mark(o, false); });
+    const mark = (el, on) => { el.classList.toggle('on-row', on); el.querySelector('[aria-expanded]')?.setAttribute('aria-expanded', on); };
+    const on = force ?? !r.classList.contains('on-row');
+    // Opening one keeps the others as they are: nothing above the reader's finger moves.
     const e = on && eventOf(r.dataset.row);
     openRow = e ? { id: r.dataset.row, dir: r.classList.contains('dir') } : null;
     if (e) r.querySelector('.x > div').innerHTML = detail(e, openRow.dir);
@@ -629,69 +545,63 @@
     const n = ALL.filter(e => saved.has(e.id)).length;
     const c = $('#saved-count'); c.textContent = n; c.hidden = !n;
   }
-  let counts = new Map();
   const VIEWS = { lista: renderList, guardados: renderList, perati: renderReco, expos: renderExpos, calendari: renderCal, ciencia: renderScience, grups: renderGroups };
   // Paint the view's list; an unchanged list keeps its open row and its place.
   function paint() {
     const el = viewEl(), html = VIEWS[state.view]();
-    if (el.painted !== html) { el.innerHTML = html; el.painted = html; }
-    secs = [...el.querySelectorAll('.sec[data-at]')];
-    counts = new Map(secs.map(s => [s.dataset.at, s.querySelectorAll('.row').length]));
-    if (openRow) {
-      const r = [...el.querySelectorAll('.row[data-row]')].find(x => x.dataset.row === openRow.id && x.classList.contains('dir') === openRow.dir);
-      if (r && !r.classList.contains('on')) toggleRow(r, true);
+    if (el.painted !== html) {
+      el.innerHTML = html; el.painted = html;
+      if (openRow) {
+        const r = [...el.querySelectorAll('.row[data-row]')].find(x => x.dataset.row === openRow.id && x.classList.contains('dir') === openRow.dir);
+        if (r) toggleRow(r, true);
+      }
+      Cortina.frames(el);
     }
-    light.rows(el);
+    secs = [...el.querySelectorAll('.sec[data-at]')];
   }
   function render() {
     applyStatic();
-    linkPicks();
-    renderControls();
+    rank();
     const el = viewEl();
     document.querySelectorAll('main > .view').forEach(s => { s.hidden = s !== el; if (s.hidden) { s.innerHTML = ''; s.painted = null; } });
     document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
     $('#more').classList.toggle('here', ['ciencia', 'grups', 'expos'].includes(state.view)); $('#more').removeAttribute('aria-pressed');
     paint();
-    if (state.view !== 'calendari' && !secs.some(s => s.dataset.at === openKey)) {
-      const near = secs.find(s => openKey && s.dataset.at >= openKey) || secs[0];
-      openKey = near ? near.dataset.at : null;
-      state.week = openKey && isDay(openKey) ? weekOf(openKey) : 0;
-    } else if (isDay(openKey)) state.week = weekOf(openKey);
-    renderStrips();
-    light.chips();
+    if (!secs.some(s => s.dataset.at === here)) { const s = secs.find(x => here && x.dataset.at >= here) || secs[0]; here = s ? s.dataset.at : null; }
+    state.week = here ? Math.max(0, weekOf(here)) : 0;
+    renderBar();
     updateSavedCount();
     renderChecked();
   }
   function goWeek(step) {
     const week = Math.max(0, state.week + step), start = addDays(TODAY, WEEK_DAYS * week);
-    const dated = secs.filter(s => isDay(s.dataset.at));
-    let sec = dated.find(s => s.dataset.at >= start);
+    let sec = secs.find(s => s.dataset.at >= start);
     if (step < 0) {
       // Skip weeks with nothing on: land on the first day of the closest earlier one.
-      const last = dated.filter(s => weekOf(s.dataset.at) <= week).pop();
-      if (last) sec = dated.find(s => weekOf(s.dataset.at) === weekOf(last.dataset.at));
+      const last = secs.filter(s => weekOf(s.dataset.at) <= week).pop();
+      if (last) sec = secs.find(s => weekOf(s.dataset.at) === weekOf(last.dataset.at));
     }
-    if (sec) { setOpen(sec.dataset.at); light.goTo(sec === secs[0] ? null : sec); }
+    if (sec) goTo(sec);
   }
 
   /* ── Events ── */
-  function setMore(on) { $('.views').classList.toggle('open', on); $('#more').setAttribute('aria-expanded', on); }
-  function toggleSave(id, ev) {
+  function toggleSave(id) {
+    const e = eventOf(id);
     saved.has(id) ? saved.delete(id) : saved.add(id);
     persist();
     const on = saved.has(id);
+    if (e) learn(e, on ? 1 : 0);
     document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach(b => {
       b.setAttribute('aria-pressed', on);
-      b.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^[^:]+/, on ? t().unsave : t().save));
-      b.querySelector('span').textContent = on ? t().saved : t().save;
+      b.setAttribute('aria-label', `${on ? t().unsave : t().save}: ${b.dataset.name}`);
     });
     updateSavedCount();
-    if (on) { const b = ev.target.getBoundingClientRect(); light.wave(ev.clientX || b.left, ev.clientY || b.top); }
-    else if (state.view === 'guardados') render();
+    // The recommended list is re-made on the next visit, not under the reader's finger.
+    if (!on && state.view === 'guardados') render();
   }
+  function setMore(on) { $('.views').classList.toggle('open', on); $('#more').setAttribute('aria-expanded', on); }
   document.addEventListener('click', ev => {
     const el = ev.target.closest('button,a,.hd');
-    if (!ev.target.closest('.menu')) closeMenus();
     if (!ev.target.closest('#more')) setMore(false);
     if (!el) return;
     if (el.dataset.lang) {
@@ -700,55 +610,44 @@
       render(); return;
     }
     if (el.id === 'more') { setMore(!$('.views').classList.contains('open')); return; }
-    if (el.hasAttribute('data-today')) { if (secs[0]) setOpen(secs[0].dataset.at); light.goTo(null); return; }
     if (el.dataset.view) {
+      const again = el.dataset.view === state.view;
       state.view = el.dataset.view;
-      history.replaceState(null, '', state.view === 'perati' ? location.pathname : '#' + (state.view === 'lista' ? 'programa' : state.view));
-      openRow = null; openKey = null;
-      light.goTo(null, true); render(); light.nudge();
-      return;
+      const hash = { lista: '', perati: '#recomanat' }[state.view] ?? '#' + state.view;
+      history.replaceState(null, '', hash || location.pathname);
+      if (!again) { openRow = null; here = null; }
+      render(); goTo(null); return;
     }
     if (el.dataset.week) { goWeek(Number(el.dataset.week)); return; }
+    if (el.dataset.day) { goTo(secs.find(s => s.dataset.at === el.dataset.day)); return; }
     if (el.dataset.cal) {
-      pickDay(el.dataset.cal);
-      light.goTo(document.querySelector('.cal-detail'));
+      calDay = el.dataset.cal; calPicked = true; openRow = null; render();
+      if ($('#cal-day').getBoundingClientRect().top > innerHeight * .6) $('#cal-day').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' });
       return;
     }
     if (el.dataset.group || el.hasAttribute('data-reset')) {
-      state.group = el.dataset.group || 'todos';
-      openRow = null; render(); light.nudge();
+      state.group = el.dataset.group && el.dataset.group !== state.group ? el.dataset.group : 'todos';
+      openRow = null; const deep = scrollY > 0; render();
       // Stay on the same day, or the next one with something on that topic.
-      if (state.view !== 'calendari' && scrollY > 0) { const s = secs.find(x => x.dataset.at === openKey); light.goTo(s === secs[0] ? null : s, true); }
+      if (state.view !== 'calendari') goTo(deep ? secs.find(s => s.dataset.at === here) : null);
       return;
     }
-    if (el.dataset.save) { toggleSave(el.dataset.save, ev); return; }
-    if (el.hasAttribute('data-menu')) {
-      el.parentNode.classList.add('on'); el.setAttribute('aria-expanded', 'true');
-      el.nextElementSibling.firstElementChild?.focus({ preventScroll: true });
+    if (el.dataset.save) { toggleSave(el.dataset.save); return; }
+    if (el.dataset.no) {
+      const e = eventOf(el.dataset.no), sec = el.closest('.sec');
+      if (e) learn(e, -1);
+      sec.classList.add('gone'); setTimeout(() => { const y = scrollY; render(); scrollTo({ top: y, behavior: 'instant' }); }, 260);
       return;
     }
-    if (el.hasAttribute('data-ics')) { const e = openRow && eventOf(openRow.id); if (e) saveIcs(e); return; }
-    if (el.hasAttribute('data-copy')) {
-      const e = openRow && eventOf(openRow.id);
-      Promise.resolve().then(() => navigator.clipboard.writeText(e.url)).then(() => { el.textContent = t().copied; }, () => { el.textContent = t().copyFail; });
-      return;
-    }
-    if (el.tagName === 'A') return;
     const r = el.closest('.row[data-row]');
+    if (el.hasAttribute('data-went')) { const e = r && eventOf(r.dataset.row); if (e && !taste[e.id]) learn(e, .5); return; }
+    if (el.hasAttribute('data-ics')) { const e = r && eventOf(r.dataset.row); if (e) { saveIcs(e); if (!taste[e.id]) learn(e, .5); } return; }
+    if (el.tagName === 'A') return;
     if (r && !el.closest('.x') && !String(getSelection())) toggleRow(r);
   });
   document.addEventListener('keydown', ev => {
-    if (ev.key !== 'Escape') return;
-    if ($('.views').classList.contains('open')) { setMore(false); $('#more').focus(); return; }
-    const m = document.querySelector('.menu.on');
-    if (m) { closeMenus(); m.firstElementChild.focus(); }
-    else { const r = document.querySelector('.row.on'); if (r) { toggleRow(r, false); r.querySelector('[aria-expanded]')?.focus(); } }
+    if (ev.key === 'Escape' && $('.views').classList.contains('open')) { setMore(false); $('#more').focus(); }
   });
-  // The hairline of a row lights up where the pointer is.
-  document.addEventListener('pointermove', ev => {
-    const r = ev.pointerType === 'mouse' && ev.target.closest?.('.row');
-    if (r) r.style.setProperty('--mx', ev.clientX - r.getBoundingClientRect().left + 'px');
-  }, { passive: true });
   addEventListener('intelect-feed', () => { load(); render(); });
 
   /* ── Automatic feed: organiser listings checked twice a day by GitHub Actions ── */
@@ -955,7 +854,9 @@
   }
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-  if (/^#(mapa|guardados|expos|programa|calendari|ciencia|grups)$/.test(location.hash)) state.view = ['#programa', '#mapa'].includes(location.hash) ? 'lista' : location.hash.slice(1);
+  const hash = location.hash.slice(1);
+  if (hash === 'recomanat' || hash === 'perati') state.view = 'perati';
+  else if (Object.hasOwn(VIEWS, hash)) state.view = hash;
   function showEditions() {
     D.events = baseEvents.slice();
     places = { ...basePlaces };
