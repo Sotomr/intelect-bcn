@@ -12,7 +12,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-11"
     },
     {
@@ -24,8 +24,9 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
-      "last_confirmed_future_event": "2026-12-30"
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-04",
+      "access_note": "Direct January 4 English discussion confirmed. Check RSVP per session; a recurring schedule is not confirmation of later dates."
     },
     {
       "organizer": "SaaS Founders Circle",
@@ -35,9 +36,10 @@
         "business"
       ],
       "type": "organizer-calendar",
-      "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2026-12-29"
+      "state": "no-future-verified",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": null,
+      "access_note": "The most recent listed founders session was Dec 29. No next date confirmed; do not extrapolate the series."
     },
     {
       "organizer": "Bookish / Alibri",
@@ -47,9 +49,10 @@
         "reading"
       ],
       "type": "organizer-calendar",
-      "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2026-12-21"
+      "state": "no-future-verified",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": null,
+      "access_note": "The general calendar did not confirm a new Barcelona discussion in scope."
     },
     {
       "organizer": "Societat Catalana de Biologia",
@@ -73,8 +76,8 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2027-01-20"
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-02-03"
     },
     {
       "organizer": "Vil·la Urània",
@@ -85,8 +88,9 @@
       ],
       "type": "municipal-organizer",
       "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2027-01-13"
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-02-12",
+      "access_note": "Use each activity’s dated booking. Jan 8 film group and Jan 13 radio astronomy have registration controls; Feb 12 film signup opens Jan 29 at 10:00. No seat guarantees."
     },
     {
       "organizer": "ICREA",
@@ -97,7 +101,7 @@
       ],
       "type": "institute-calendar",
       "state": "usable",
-      "checked_date": "2026-12-18",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-26"
     },
     {
@@ -121,7 +125,7 @@
       ],
       "type": "institute-calendar",
       "state": "no-future-verified",
-      "checked_date": "2026-12-18",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": null
     },
     {
@@ -151,7 +155,7 @@
     },
     {
       "organizer": "Cafè Continental · Ateneu Barcelonès",
-      "url": "https://ateneubcn.cat/comunitat/tertulies/",
+      "url": "https://ateneubcn.cat/tertulies/cafe-continental/",
       "themes": [
         "young-led",
         "debate",
@@ -159,10 +163,10 @@
         "literature"
       ],
       "type": "organizer-calendar",
-      "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2026-12-21",
-      "access_note": "Cafè Continental currently advertised for ages 18–30; check the current listing and registration."
+      "state": "no-future-verified",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": null,
+      "access_note": "Youth-led discussions for ages 18–30, registration required. The Europe 2050 event was in December. No new exact public session verified."
     },
     {
       "organizer": "Institut d’Economia de Barcelona",
@@ -174,9 +178,9 @@
       ],
       "type": "institute-calendar",
       "state": "usable",
-      "checked_date": "2026-12-18",
-      "last_confirmed_future_event": "2027-01-22",
-      "access_note": "Check public registration; exclude reserved IWIP sessions."
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-27",
+      "access_note": "Jan 26–27 workshop on consumption and retail in cities: no precise start and listener access confirmed. Do not duplicate the separate Jan 20 CEC event."
     },
     {
       "organizer": "Begudes amb Classe",
@@ -189,9 +193,9 @@
       ],
       "type": "organizer-calendar",
       "state": "unavailable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": null,
-      "access_note": "No public future exact date verified; organizer website could not be loaded. Recheck public organizer channels without private-group scraping."
+      "access_note": "No exact future date verified on public organizer channels. No access to private posts; do not infer a repeat date."
     },
     {
       "organizer": "Centre Cívic Guinardó · Xerrades de ciència",
@@ -203,7 +207,7 @@
       ],
       "type": "municipal-organizer",
       "state": "usable",
-      "checked_date": "2026-12-18",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-29",
       "access_note": "Use this year's dated event detail and check signup. The festival microsite may show the preceding edition."
     },
@@ -216,10 +220,10 @@
         "participatory events"
       ],
       "type": "discovery-index",
-      "state": "usable",
-      "checked_date": "2026-12-18",
+      "state": "no-future-verified",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": null,
-      "access_note": "Use only to find organizer channels, not as a bulk event feed. Verify dates, age and membership on the organizer’s own page. Public directory: https://www.crajbcn.cat/cens-entitats-juvenils/."
+      "access_note": "Two January listings were for a degree and online training, not dated in-person talks. Check each local association directly."
     },
     {
       "organizer": "Deba-t.org",
@@ -231,9 +235,9 @@
       ],
       "type": "organizer-channel",
       "state": "no-future-verified",
-      "checked_date": "2026-12-18",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": null,
-      "access_note": "Distinguish open university debates from private member sessions."
+      "access_note": "The December Europe 2050 event is past. No new dated in-person Barcelona discussion confirmed."
     },
     {
       "organizer": "Equipo Europa · Delegació de Catalunya",
@@ -245,9 +249,9 @@
       ],
       "type": "organizer-channel",
       "state": "no-future-verified",
-      "checked_date": "2026-12-18",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": null,
-      "access_note": "Membership activity is not public by default; require a public dated listing."
+      "access_note": "The December Europe 2050 event is past. No new dated in-person Barcelona discussion confirmed."
     },
     {
       "organizer": "Coòpolis · JovESS",
@@ -273,7 +277,7 @@
       ],
       "type": "municipal-organizer",
       "state": "usable",
-      "checked_date": "2026-12-19",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-02-22",
       "access_note": "Use each library’s date and venue. Municipal mirrors can share a numeric event ID; count the same number and date once. Free listings may have limited capacity."
     },
@@ -343,7 +347,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-03-09"
     },
     {
@@ -355,7 +359,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-05-25"
     },
     {
@@ -367,9 +371,10 @@
         "grassroots conversations"
       ],
       "type": "organizer-calendar",
-      "state": "usable",
-      "checked_date": "2026-12-21",
-      "last_confirmed_future_event": "2026-12-23"
+      "state": "no-future-verified",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": null,
+      "access_note": "Public organizer profile confirms bar talks and discussion. No new Barcelona date verified; distinct from Deep Dive Lectures."
     },
     {
       "organizer": "Centre Cívic La Marina · Cinefòrum amb Zumzeig",
@@ -457,7 +462,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-03-10",
       "access_note": "January 13 UAB named lecture; January 27 UB title and room still TBA. Verify exact venue and public access before posting, within geographic scope."
     },
@@ -499,7 +504,7 @@
       ],
       "type": "institute-calendar",
       "state": "usable",
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-02-04",
       "access_note": "Seminars typically Thursdays at 10 with pre-registration. Jan 21 Endres talk confirmed; Feb 4 title confirmed, check registration and exclude TBA slots. Exact visitor room and cost not specified."
     },
@@ -513,7 +518,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-24",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-27",
       "access_note": "Check each distinct event: free request-to-attend is not guaranteed admission. Exclude generic sales, introductory workshops, invitation-only sessions and duplicates of partner calendars."
     },
@@ -570,7 +575,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-12",
       "access_note": "Monthly club age 18–30, free for nonmembers, advance signup; only public date listings."
     },
@@ -584,7 +589,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-03-03",
       "access_note": "Open, free, no signup. Exact dated events take precedence over general first-Wednesday description."
     },
@@ -598,7 +603,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-20",
       "access_note": "First meeting publicly announced with no preregistration or prior knowledge required. Future sessions not yet dated."
     },
@@ -612,22 +617,22 @@
       ],
       "type": "municipal-organizer",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-01-21",
       "access_note": "Free debate on science fiction; registration with venue. Check exact future topic and date."
     },
     {
       "organizer": "El Sortidor · Vermut d’opinió",
-      "url": "https://ajuntament.barcelona.cat/centrescivics/ca/detall/debat-vermut-d-opinio_99400741332.html",
+      "url": "https://ajuntament.barcelona.cat/ccivics/elsortidor/p/71494/vermut-dopini-",
       "themes": [
         "grassroots conversations",
         "participatory debates"
       ],
       "type": "municipal-organizer",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-02-20",
-      "access_note": "Jan 16 and Feb 20 confirmed, free reservation; specific speakers/topics not announced."
+      "access_note": "Jan 16 with Més que Cures, Feb 20 with Sindicat de Barri de Poble-sec, 11:00–13:00. Free, preregistration from Jan 7."
     },
     {
       "organizer": "Museu Picasso · Recórrer la ciutat",
@@ -639,7 +644,7 @@
       ],
       "type": "organizer-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-03-02",
       "access_note": "€5 guided visits; meeting point supplied before each visit. Verify booking and date, not just exhibition dates."
     },
@@ -653,9 +658,9 @@
       ],
       "type": "organizer-calendar",
       "state": "no-future-verified",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": null,
-      "access_note": "Public talks and group research; January AGI fellowship application deadline Dec 30 but cohort times and venue unconfirmed. Keep source-only; no dated fellowship row."
+      "access_note": "No new timed public Barcelona meeting found. Do not turn the fellowship application or its weeks into dated events."
     },
     {
       "organizer": "UPC Statistics and Operations Research Seminar",
@@ -668,7 +673,7 @@
       ],
       "type": "institute-calendar",
       "state": "usable",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-31",
       "last_confirmed_future_event": "2027-02-08",
       "access_note": "Jan 22 and Feb 8 name speakers and campus rooms; topics and external eligibility remain unknown, no event cards."
     },
@@ -685,6 +690,131 @@
       "checked_date": "2026-12-28",
       "last_confirmed_future_event": "2027-02-18",
       "access_note": "Feb 17–18 meeting at Palau Macaya, Feb 18 17:00 algorithmic public-benefits panel. Outside 45-day horizon, booking scope pending. Deduplicate with venue."
+    },
+    {
+      "organizer": "Aster · Agrupació Astronòmica de Barcelona",
+      "url": "https://aster.cat/events/",
+      "themes": [
+        "astronomy",
+        "observing workshops",
+        "amateur research"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-07",
+      "access_note": "Jan 7 sidereal-time workshop in Barcelona with online follow-up. Non-member access not stated. Separate public dates from members’ sessions and trips outside Barcelona."
+    },
+    {
+      "organizer": "UB School of Economics",
+      "url": "https://www.ub.edu/school-economics/activities/",
+      "themes": [
+        "economics",
+        "causal models",
+        "research"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-13",
+      "access_note": "Recruitment seminars at Diagonal 690 and 696; rooms vary. No general public admission confirmed. Keep the access caveat visible."
+    },
+    {
+      "organizer": "Col·legi d’Economistes de Catalunya · Actes",
+      "url": "https://coleconomistes.cat/ca/formacio/Actes",
+      "themes": [
+        "economics",
+        "public policy",
+        "international trade"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-02-08",
+      "access_note": "Review the local room and time per event. Several talks offer both in-person and remote registration. Verify fees separately."
+    },
+    {
+      "organizer": "Institut de Sistemes Complexos de la UB · UBICS",
+      "url": "https://ubics.ub.edu/",
+      "themes": [
+        "complex networks",
+        "mathematics",
+        "early-career research"
+      ],
+      "type": "institute-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-13",
+      "access_note": "The rescheduled UBICS Day has a dated programme with talks and junior posters. Registration at 09:00, welcome at 09:30. External attendance not confirmed."
+    },
+    {
+      "organizer": "Centre Cívic Pati Llimona · Agenda",
+      "url": "https://patillimona.net/category/agenda/",
+      "themes": [
+        "documentary debate",
+        "photography and science",
+        "cinema"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-19",
+      "access_note": "Cross-check the activity and individual registration form, not the URL slug. Jan 14 documentary discussion, Jan 16 solarigraphy, Jan 19 film analysis."
+    },
+    {
+      "organizer": "Amics per a la UNESCO de Barcelona · Democràcia i país",
+      "url": "https://aubcn.cat/events/iii-cicle-democracia-i-pais/",
+      "themes": [
+        "politics",
+        "institutions",
+        "public debate"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-03-13",
+      "access_note": "Three Saturday sessions, 10:00–13:00. Registration for a single session or the series; non-member and member prices differ."
+    },
+    {
+      "organizer": "Consell d’Educació Municipal · En clau d’educació",
+      "url": "https://ajuntament.barcelona.cat/educacio/ca/vii-cicle-de-debats-en-clau-deducacio",
+      "themes": [
+        "philosophy",
+        "critical thinking",
+        "science and society"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-03-04",
+      "access_note": "Venues rotate by session. Jan 21 at García Márquez, Feb 11 at Bonnemaison, Mar 4 at Jaume Fuster. Use the individual registration page."
+    },
+    {
+      "organizer": "Cotxeres-Casinet · Xerrades i pensament",
+      "url": "https://www.cotxeres-casinet.cat/programacions-culturals/xerrades-i-pensament/",
+      "themes": [
+        "cultural criticism",
+        "participatory debates"
+      ],
+      "type": "municipal-organizer",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-01-29",
+      "access_note": "Open face-to-face discussion with advance registration; filter each topic. Jan 29 Sontag is the literature session. Distinct from the CCCB museum."
+    },
+    {
+      "organizer": "Deep Dive Lectures",
+      "url": "https://www.deepdive-lectures.com/",
+      "themes": [
+        "science",
+        "astronomy",
+        "bar talks"
+      ],
+      "type": "organizer-calendar",
+      "state": "usable",
+      "checked_date": "2026-12-31",
+      "last_confirmed_future_event": "2027-02-03",
+      "access_note": "Compare against the automated feed. The site advertises door times, not necessarily lecture starts. Do not use a pending venue or duplicate language variants."
     }
   ]
 }
