@@ -5,8 +5,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#faf8f3",
-  "theme_color": "#faf8f3",
+  "background_color": "#e8edee",
+  "theme_color": "#e8edee",
   "lang": "ca",
   "description": "Programa setmanal de debats, xerrades, clubs de lectura i ciència a Barcelona",
   "icons": [
