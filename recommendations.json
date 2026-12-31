@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T01:42:29.182886+00:00",
+ "generated_at": "2026-12-31T14:46:12.914120+00:00",
  "timezone": "Europe/Madrid",
  "window": {
   "start": "2026-12-31",
@@ -35,31 +35,31 @@
    "id": "b033561d0f63a2ebb8f3"
   },
   {
-   "title": "Transformaciones eco-sociales y cohesión territorial",
-   "organizer": "Palau Macaya, Marta Lozano Molano, África Rodríguez García i Federica Ravera Cerda",
+   "title": "Baròmetre d’economia circular de l’empresa catalana",
+   "organizer": "Col·legi d’Economistes de Catalunya",
    "date": "2027-01-12",
-   "time": "18:30",
-   "venue": "Palau Macaya",
-   "url": "https://palaumacaya.fundacionlacaixa.org/es/p/transformaciones-eco-sociales-y-cohesion-territorial",
-   "summary": "Debat sobre els pactes entre el camp i la ciutat, la sostenibilitat dels recursos i la innovació social. Modera Ricard Espelt (UOC). El centre anuncia format presencial i streaming.",
+   "time": "18:00",
+   "venue": "Auditori del Col·legi d’Economistes de Catalunya",
+   "url": "https://coleconomistes.cat/ca/formacio/barometre-deconomia-circular-de-lempresa-catalana-edicio-2026-presencial-2027/detail",
+   "summary": "Quines pràctiques circulars han adoptat les empreses catalanes? Presentació de les dades de 2026 i taula rodona amb Pimec, Foment i el TecnoCampus. Torn de preguntes a les 18.50 h.",
    "score": 9.5,
    "reasons": [
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
     {
      "ca": "Economia",
      "en": "Economics"
     },
     {
-     "ca": "Política",
-     "en": "Politics"
-    },
-    {
-     "ca": "Nivell acadèmic",
-     "en": "Academic level"
+     "ca": "Debat",
+     "en": "Debate"
     }
    ],
    "sessions": 1,
    "highlight": true,
-   "id": "73efac0e1630a5257301"
+   "id": "b95e98aa3018619bff82"
   },
   {
    "title": "Esben Friis-Jensen on VC vs. Bootstrapping, Selling, and Starting a Third Time",
@@ -135,6 +135,33 @@
    "id": "55e7ab8f0b599eb4e333"
   },
   {
+   "title": "Transformaciones eco-sociales y cohesión territorial",
+   "organizer": "Palau Macaya, Marta Lozano Molano, África Rodríguez García i Federica Ravera Cerda",
+   "date": "2027-01-12",
+   "time": "18:30",
+   "venue": "Palau Macaya",
+   "url": "https://palaumacaya.fundacionlacaixa.org/es/p/transformaciones-eco-sociales-y-cohesion-territorial",
+   "summary": "Debat sobre els pactes entre el camp i la ciutat, la sostenibilitat dels recursos i la innovació social. Modera Ricard Espelt (UOC). El centre anuncia format presencial i streaming.",
+   "score": 9.5,
+   "reasons": [
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Política",
+     "en": "Politics"
+    },
+    {
+     "ca": "Nivell acadèmic",
+     "en": "Academic level"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "73efac0e1630a5257301"
+  },
+  {
    "title": "The lives and afterlives of massive stars: black holes in the era of GWTC-6 and Gaia DR4",
    "organizer": "ICCUB",
    "date": "2027-01-13",
@@ -185,33 +212,6 @@
    "id": "e4c65b31627c6728fd3b"
   },
   {
-   "title": "Un model matemàtic per la epidemiologia",
-   "organizer": "La Lleialtat Santsenca, Ciència entre amigues",
-   "date": "2027-01-14",
-   "time": "18:30",
-   "venue": "La Lleialtat Santsenca",
-   "url": "https://lleialtat.cat/entrades/",
-   "summary": "Una xerrada sobre com es poden modelitzar els fenòmens epidemiològics. El cicle deixa espai per fer preguntes i conversar.",
-   "score": 7.5,
-   "reasons": [
-    {
-     "ca": "Matemàtiques",
-     "en": "Maths"
-    },
-    {
-     "ca": "Astronomia",
-     "en": "Astronomy"
-    },
-    {
-     "ca": "Amb preguntes",
-     "en": "With Q&A"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "70320dd880f13197690d"
-  },
-  {
    "title": "AI Leaders in Tech // Barcelona",
    "organizer": "Devworld Conference (AI Leaders in Tech)",
    "date": "2027-01-18",
@@ -237,6 +237,33 @@
    "sessions": 1,
    "highlight": false,
    "id": "75bf92ccb25d7d06cf40"
+  },
+  {
+   "title": "El futur del comerç urbà: propostes per a una nova política sobre comerç i ciutat",
+   "organizer": "Col·legi d’Economistes de Catalunya",
+   "date": "2027-01-20",
+   "time": "10:00",
+   "venue": "Auditori del Col·legi d’Economistes de Catalunya",
+   "url": "https://coleconomistes.cat/ca/formacio/jornada-el-futur-del-comerc-urba-propostes-per-una-nova-politica-sobre-comerc-i-ciutat-2027/detail",
+   "summary": "Dades de l’Observatori del Comerç Minorista i una xerrada de Vicent Molins sobre com el turisme transforma les botigues dels barris. Debat amb els assistents a les 13.15 h. També en línia.",
+   "score": 9.0,
+   "reasons": [
+    {
+     "ca": "Tecnologia",
+     "en": "Technology"
+    },
+    {
+     "ca": "Economia",
+     "en": "Economics"
+    },
+    {
+     "ca": "Debat",
+     "en": "Debate"
+    }
+   ],
+   "sessions": 1,
+   "highlight": false,
+   "id": "c8d8724eef26bf38cc7e"
   },
   {
    "title": "Cuando todos pueden programar: democratizar el código sin morir en el intento.",
@@ -318,33 +345,6 @@
    "sessions": 1,
    "highlight": false,
    "id": "2f7baa1399a48e24d969"
-  },
-  {
-   "title": "La seguretat europea en disputa: taula rodona (revista IDEES 66)",
-   "organizer": "ICIP · Revista IDEES",
-   "date": "2027-01-28",
-   "time": "18:30",
-   "venue": "CCCB",
-   "url": "https://www.icip.cat/ca/event/presentacio-del-numero-66-de-la-revista-idees/",
-   "summary": "Presentació del número 66 d’IDEES amb una taula rodona sobre la seguretat europea amb Mariano Aguirre, Dúnia Camps-Febrer i Rafael Grasa.",
-   "score": 8.0,
-   "reasons": [
-    {
-     "ca": "Economia",
-     "en": "Economics"
-    },
-    {
-     "ca": "Política",
-     "en": "Politics"
-    },
-    {
-     "ca": "Debat",
-     "en": "Debate"
-    }
-   ],
-   "sessions": 1,
-   "highlight": false,
-   "id": "04e7c174153fa1d7ddff"
   },
   {
    "title": "Com sona l’univers? Un diàleg entre jazz i física",
