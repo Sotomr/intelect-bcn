@@ -25,8 +25,8 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 
 /* Header */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:28px;height:var(--top);padding:0 var(--gutter);background:var(--bg)}
-.mark{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.logo{width:43px;height:34px;flex:none;stroke:none;color:var(--ink);--far:var(--acc);--hole:var(--bg)}
+.mark{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.logo{width:40px;height:40px;flex:none;display:block}
 .views{display:flex;gap:24px;margin-left:auto}
 .views button{flex:none;padding:6px 0 5px;color:var(--mute);font-weight:500;white-space:nowrap;border-bottom:2px solid transparent}
 .views button:hover{color:var(--ink)}
