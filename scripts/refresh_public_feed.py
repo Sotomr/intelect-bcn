@@ -238,7 +238,8 @@ def _robots(netloc):
     # (it used to sink whole sources such as the Ateneu for a run).
     for attempt in range(3):
         try:
-            rp.parse(get(f"https://{netloc}/robots.txt", timeout=8).splitlines())
+            # Give a slow host one longer attempt, still fail closed if unreadable.
+            rp.parse(get(f"https://{netloc}/robots.txt", timeout=20 if attempt == 2 else 8).splitlines())
             return longest_match(rp)
         except HTTPError as err:
             if err.code in (404, 410):

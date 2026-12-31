@@ -379,6 +379,8 @@
   function recoItem(p, big) {
     const e = recoEvent(p), on = e && saved.has(e.id);
     const g = recoGroup(p, e);
+    // The programme can have a newer room than a cached recommendation.
+    const venue = (e && placeOf(e.place).name) || p.venue;
     const title = e ? `<button type="button" class="title" data-open="${esc(e.id)}">${esc(clean(p.title))}</button>`
       : `<a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(clean(p.title))}</a>`;
     const when = p.date === TODAY ? (p.time ? `${t().today} · ${p.time}` : t().today)
@@ -389,7 +391,7 @@
       <div class="body">
         <p class="reco-when">${esc(when)}</p>
         ${title}
-        ${p.venue ? `<p class="where">${esc(clean(p.venue))}</p>` : ''}
+        ${venue ? `<p class="where">${esc(clean(venue))}</p>` : ''}
         ${p.summary ? `<p class="reco-sum">${esc(p.summary)}</p>` : ''}
         <p class="who">${esc(clean(p.organizer))}${p.sessions > 1 ? ` <span class="reco-more">${t().recoSessions(p.sessions - 1)}</span>` : ''}</p>
         ${why ? `<ul class="reco-why">${why}</ul>` : ''}
@@ -520,7 +522,9 @@
     openId = id;
     const p = placeOf(e.place);
     const when = t().when(t().daysLong[wdIndex(e.date)], dayNum(e.date), month(e.date), e.start, e.end);
-    const maps = p.addr || p.name ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([p.name, p.addr, 'Barcelona'].filter(Boolean).join(', ')) : '';
+    // Keep the room in the detail, out of the street address sent to Maps.
+    const destination = p.name.replace(/ · Aula [A-Z]?\d+(?:[.-]\d+)?[A-Z]?$/i, '');
+    const maps = p.addr || destination ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([destination, p.addr, /\bBarcelona$/i.test(p.addr || destination) ? '' : 'Barcelona'].filter(Boolean).join(', ')) : '';
     const extra = Object.entries(e.extra || {}).filter(([k, v]) => typeof v === 'string' && v && !/label|status/i.test(k)).slice(0, 2).map(([, v]) => clean(v));
     const auto = e.extra && e.extra.auto;
     if (auto && auto.doors) extra.unshift(t().doors(auto.doors));
@@ -669,6 +673,13 @@
   }
   function placeFor(sid, venue) {
     const v = norm(venue);
+    // CRM also lists off-campus venues. Its organiser address is not a fallback
+    // for explicit sites or rooms, even if a listing mentions the organiser.
+    if (sid === 'crm' && v && !v.startsWith('centre de recerca matematica bellaterra')) {
+      const key = 'external-crm-' + v;
+      places[key] = [/^https?:/.test(venue) ? '' : venue, '', ''];
+      return key;
+    }
     // A known venue named in the listing, keeping any room the listing adds.
     if (v) {
       for (const [key, p] of Object.entries(places)) {

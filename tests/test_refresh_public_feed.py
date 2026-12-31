@@ -195,3 +195,19 @@ def test_robots_most_specific_rule_wins():
     rp = f.longest_match(rp)
     assert not rp.can_fetch("VivereEtCogitareBCN-Radar/1.0", "https://itnig.net/api/events/calendar/")
     assert rp.can_fetch("VivereEtCogitareBCN-Radar/1.0", "https://itnig.net/events/abc/")
+
+
+def test_slow_robots_keeps_disallow_and_fails_closed():
+    from scripts import public_discovery as discovery
+    f._robots.cache_clear()
+    try:
+        with patch.object(f.time, "sleep"), patch.object(discovery, "get", side_effect=[
+            TimeoutError(), TimeoutError(), "User-agent: *\nDisallow: /agenda",
+        ]) as get:
+            assert not f.robots_allowed("https://slow.example/agenda")
+            assert [c.kwargs["timeout"] for c in get.call_args_list] == [8, 8, 20]
+        with patch.object(f.time, "sleep"), patch.object(discovery, "get", side_effect=TimeoutError()):
+            with pytest.raises(discovery.Restricted):
+                f.robots_allowed("https://unavailable.example/agenda")
+    finally:
+        f._robots.cache_clear()

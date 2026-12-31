@@ -281,3 +281,20 @@ def test_crm_venue_home_named_and_away():
     assert r.crm_venue("Venue : Centre de Recerca Matemàtica Room : Auditorium") == "Centre de Recerca Matemàtica, Bellaterra"
     assert r.crm_venue("Venue Poble Rural Puig Arnau Pubilló Ctra de Canalda") is None
     assert r.crm_venue("Schedule only, no venue line") == "Centre de Recerca Matemàtica, Bellaterra"
+
+
+def test_crm_explicit_external_venue_and_per_slot_rooms():
+    page = soup('<section id="schedule">' + ''.join(
+        f'<div class="crm-v3-day"><h3>{day}</h3>'
+        '<div class="crm-v3-slot"><span class="crm-v3-time">16:00–18:00</span>'
+        f'<div class="crm-v3-session"><strong>Session {i}</strong><span>Room {room}</span></div></div></div>'
+        for i, (day, room) in enumerate([("Wednesday 10 February", 103), ("Monday 15 February", 104)], 1)
+    ) + '</section><h3>Venue</h3> Room 103 School of Mathematics and Statistics (FME), '
+        'Universitat Politècnica de Catalunya (UPC) Building U, Campus Diagonal Sud '
+        'Carrer de Pau Gargallo, 14 08028 Barcelona <footer>Auditorium, Centre de Recerca Matemàtica</footer>')
+    a, b = date(2027, 1, 25), date(2027, 2, 15)
+    events = r.crm_grid(page, "https://www.crm.cat/course/", a, b, "Algebra", a, b)
+    assert [e.venue for e in events] == [
+        f"FME-UPC, Edifici U, Carrer de Pau Gargallo, 14, Barcelona · Aula {n}" for n in (103, 104)]
+    assert [e.title for e in events] == ["Algebra: Session 1", "Algebra: Session 2"]
+    assert r.crm_venue("Speaker from UPC and FME. Venue: Room 12 outside the city") is None

@@ -25,7 +25,7 @@ EXTRA = {
     "esade": ["Esade Barcelona", "Avinguda de Pedralbes, 60–62", "Pedralbes", 41.39372, 2.11448],
     "iec": ["Institut d’Estudis Catalans", "Carrer del Carme, 47", "Raval", 41.38138, 2.16888],
     "palau-macaya": ["Palau Macaya", "Passeig de Sant Joan, 108", "Eixample", 41.39985, 2.1694],
-    "lleialtat": ["La Lleialtat Santsenca", "Carrer de Premià, 31", "Sants", 41.37706, 2.13901],
+    "lleialtat": ["La Lleialtat Santsenca", "Carrer d’Olzinelles, 31", "Sants", 41.37290, 2.13668],
     "phenomena": ["Phenomena Experience", "Carrer de Sant Antoni Maria Claret, 168", "Sagrada Família", 41.40909, 2.17181],
 }
 # Names organisers write that mean one of the venues above.

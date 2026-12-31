@@ -710,15 +710,24 @@ CRM_HOME = re.compile(r"(?:Venue\s*:?\s*(?:Auditorium\s*)?|Auditorium\s*,\s*)Cen
 CRM_VENUE = re.compile(r"\bVenue\s*:?\s*([^\n]{3,90}?)(?=\s+(?:Room|On-site|Online|Registration|Ctra|Carrer|C/|Edifici)\b|$)")
 
 
+CRM_FME = "FME-UPC, Edifici U, Carrer de Pau Gargallo, 14, Barcelona"
+CRM_ROOM = re.compile(r"\b(?:room|aula)\s*:?\s*([A-Z]?\d{1,4}(?:[.-]\d+)?[A-Z]?)\b", re.I)
+
+
 def crm_venue(text):
-    """CRM's own building, a named Barcelona venue, or None for activities held elsewhere."""
+    """Match the venue block, not speaker affiliations or the organiser's footer."""
+    for heading in re.finditer(r"\bVenue\b\s*:?\s*", text, re.I):
+        block = fold(text[heading.end():heading.end() + 230])
+        if (re.search(r"\bfme\b", block) and re.search(r"\bupc\b", block)
+                and re.search(r"pau gargallo,?\s+14\b", block)):
+            return CRM_FME
     if CRM_HOME.search(text):
         return "Centre de Recerca Matemàtica, Bellaterra"
     named = CRM_VENUE.search(text)
     if named and re.search(r"barcelona|\biec\b|institut d.estudis|\bub\b|\bupc\b|\bupf\b", named[1], re.I):
         return clean(named[1])
-    # Retreats and schools away from Barcelona (e.g. a rural venue in Lleida) don't belong.
-    return None if named else "Centre de Recerca Matemàtica, Bellaterra"
+    # Never turn an unparsed or out-of-area venue into a trip to Bellaterra.
+    return None if re.search(r"\b(?:Venue|VENUE)\b", text) else "Centre de Recerca Matemàtica, Bellaterra"
 
 
 def crm_grid(doc, url, event_start, event_end, title, start, end):
@@ -738,10 +747,12 @@ def crm_grid(doc, url, event_start, event_end, title, start, end):
             session = txt(slot.select_one(".crm-v3-session strong"))
             if not hm or not session:
                 continue
+            room = CRM_ROOM.search(txt(slot))
+            slot_venue = f"{venue} · Aula {room[1]}" if room and not CRM_ROOM.search(venue) else venue
             full_title = f"{title}: {session}" if fold(session) != fold(title) else title
             e = make("Centre de Recerca Matemàtica", full_title, url, d, time=hm[0],
                      end_time=hm[1] if len(hm) == 2 else "",
-                     venue=venue,
+                     venue=slot_venue,
                      evidence="official CRM venue calendar and individual timetable slot")
             if e:
                 records.append(e)
