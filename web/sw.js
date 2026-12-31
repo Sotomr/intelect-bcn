@@ -1,5 +1,5 @@
 /* Vivere et Cogitare BCN: keep the app shell available offline; data always comes fresh when online. */
-const CACHE = 'intelect-v36';
+const CACHE = 'intelect-v37';
 const SHELL = ['./', 'index.html', 'programa-v25.css', 'cortina.js', 'programa-v25.js', 'places.js', 'icon-192.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

@@ -36,7 +36,7 @@
       calPick: 'Triat per a tu', calNone: 'Aquest dia no hi ha cap activitat.',
       sciPlaces: 'On seguir la ciència',
       sciNote: 'Activitats de centres de recerca i divulgació dels pròxims tres mesos. Les fonts es revisen cada dia.',
-      grpHead: 'Escena local', grpNote: 'Grups i cercles de l’escena local que val la pena seguir. Quan tenen una activitat anunciada, surt aquí.',
+      grpHead: 'Escena local',
       nextOne: 'Pròxima activitat', noNext: 'Sense data anunciada', sessions: n => `i ${n} ${n === 1 ? 'sessió' : 'sessions'} més`,
       footer: "Comprova sempre l’horari, l’aforament i la inscripció a la web de l’organitzador.",
       days: ['dl.', 'dt.', 'dc.', 'dj.', 'dv.', 'ds.', 'dg.'],
@@ -46,13 +46,23 @@
       count: n => `${n} ${n === 1 ? 'activitat' : 'activitats'}`,
       loading: 'Carregant el programa…', going: 'Hi vull anar', toCalendar: 'Afegeix al calendari', copyLink: 'Copia l’enllaç', copied: 'Enllaç copiat', copyFail: 'No s’ha pogut copiar', noDesc: 'L’organitzador encara no ha publicat cap resum. A la seva web hi ha els detalls i la inscripció.', whenLabel: 'Quan', orgLabel: 'Organitza',
       span: (a, b, m) => `${a}–${b} ${m}`, spanMonths: (a, m, b, n) => `${a} ${m} – ${b} ${n}`, grpCount: n => `${n} grups`,
+      navMore: 'Més', weekPrevShort: 'Anterior', weekNextShort: 'Següent', tomorrow: 'Demà', allTopics: 'Tots els temes', nothing: 'Cap activitat', until: h => `fins ${h}`, details: 'Detalls',
+      intro: {
+        perati: 'La tria automàtica d’activitats segons els teus interessos, dia per dia.',
+        lista: 'Totes les activitats, dia per dia. Toca un dia per anar-hi o baixa per la llista.',
+        calendari: 'Els pròxims tres mesos. Toca un dia per veure què hi ha.',
+        ciencia: 'Física, matemàtiques, astronomia i IA, i els centres que val la pena seguir.',
+        grups: 'Cercles de l’escena local que val la pena seguir, amb la seva pròxima activitat.',
+        expos: 'Què es pot veure ara als museus i centres d’art, i què tanca aviat.',
+        guardados: 'Les activitats que has desat. Es guarden en aquest dispositiu.',
+      },
       weekThis: 'Aquesta setmana', weekNext: 'Setmana vinent', weekGo: 'Setmana següent', weekBack: 'Setmana anterior',
       checked: d => `Fonts revisades automàticament el ${d}.`, lastKnown: 'Última dada confirmada. Comprova l’anunci original.', cacheNotice: 'No s’ha pogut actualitzar tota l’agenda. Algunes activitats provenen de l’última còpia verificada.', doors: h => `Obertura de portes a les ${h}.`, all: 'Tot', today: 'Avui', todayShort: 'avui',
       tags: { ideas: 'Idees', ciencia: 'Ciència', tech: 'Tecnologia', cultura: 'Cultura' },
       tbc: 'Hora per confirmar',
       dayHead: (d, m) => `${d} ${m}`,
       empty: 'No hi ha activitats amb aquests filtres.', reset: 'Mostra-ho tot',
-      emptySaved: 'Encara no has desat cap activitat.',
+      emptySaved: 'Encara no has desat res. Toca «Desa» en una activitat i la trobaràs aquí.',
       save: 'Desa', saved: 'Desat', unsave: 'Treu de desats',
       when: (wd, d, m, s, e) => `${cap(wd)} ${d} ${T.ca.monthOf(m)}${s ? (e ? `, de ${s} a ${e}` : `, a les ${s}`) : ''}`,
       place: 'Lloc', format: 'Format', language: 'Idioma', price: 'Entrada', note: 'Nota',
@@ -78,7 +88,7 @@
       calPick: 'Picked for you', calNone: 'Nothing on this day.',
       sciPlaces: 'Where to follow science',
       sciNote: 'Events at research and outreach centres over the next three months. Sources are checked every day.',
-      grpHead: 'Local scene', grpNote: 'Groups and circles from the local scene worth following. When one has an event announced, it shows here.',
+      grpHead: 'Local scene',
       nextOne: 'Next event', noNext: 'No date announced', sessions: n => `and ${n} more ${n === 1 ? 'session' : 'sessions'}`,
       footer: 'Always check times, capacity and registration on the organiser’s website.',
       days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
@@ -87,13 +97,23 @@
       count: n => `${n} ${n === 1 ? 'event' : 'events'}`,
       loading: 'Loading the programme…', going: 'I want to go', toCalendar: 'Add to calendar', copyLink: 'Copy link', copied: 'Link copied', copyFail: 'Could not copy', noDesc: 'The organiser has not published a summary yet. Details and registration are on their website.', whenLabel: 'When', orgLabel: 'Organiser',
       span: (a, b, m) => `${m} ${a}–${b}`, spanMonths: (a, m, b, n) => `${m} ${a} – ${n} ${b}`, grpCount: n => `${n} groups`,
+      navMore: 'More', weekPrevShort: 'Previous', weekNextShort: 'Next', tomorrow: 'Tomorrow', allTopics: 'All topics', nothing: 'No events', until: h => `to ${h}`, details: 'Details',
+      intro: {
+        perati: 'Events picked automatically for your interests, day by day.',
+        lista: 'Every event, day by day. Tap a day to jump to it, or scroll down the list.',
+        calendari: 'The next three months. Tap a day to see what is on.',
+        ciencia: 'Physics, maths, astronomy and AI, and the centres worth following.',
+        grups: 'Local circles worth following, each with its next event.',
+        expos: 'What is on at museums and art centres, and what closes soon.',
+        guardados: 'The events you saved. They are kept on this device.',
+      },
       weekThis: 'This week', weekNext: 'Next week', weekGo: 'Next week', weekBack: 'Previous week',
       checked: d => `Sources checked automatically on ${d}.`, lastKnown: 'Last confirmed listing. Check the original announcement.', cacheNotice: 'The full programme could not be refreshed. Some listings are from the last verified copy.', doors: h => `Doors open at ${h}.`, all: 'All', today: 'Today', todayShort: 'today',
       tags: { ideas: 'Ideas', ciencia: 'Science', tech: 'Tech', cultura: 'Culture' },
       tbc: 'Time to be confirmed',
       dayHead: (d, m) => `${m} ${d}`,
       empty: 'No events match these filters.', reset: 'Show everything',
-      emptySaved: 'You haven’t saved anything yet.',
+      emptySaved: 'Nothing saved yet. Tap “Save” on an event and you will find it here.',
       save: 'Save', saved: 'Saved', unsave: 'Remove from saved',
       when: (wd, d, m, s, e) => `${wd}, ${m} ${d}${s ? (e ? `, ${s} to ${e}` : ` at ${s}`) : ''}`,
       place: 'Venue', format: 'Format', language: 'Language', price: 'Admission', note: 'Note',
@@ -245,12 +265,13 @@
   const DATED = ['lista', 'perati', 'guardados', 'ciencia'];
   const FILTERED = ['lista', 'perati', 'guardados', 'calendari'];
   const light = window.Cortina({
-    stage: $('#stage'), stick: $('#stick'), header: $('.top'), chips: $('#topics'),
+    stage: $('#stage'), stick: $('#stick'), header: $('.top'), intro: $('#intro'), chips: $('#topics'),
     onPick(key) {
       if (state.view === 'calendari') { pickMonth(key); return; }
       const sec = sections().find(s => s.dataset.at === String(key));
       if (sec) { setOpen(sec.dataset.at); light.goTo(sec === sections()[0] ? null : sec); }
     },
+    onSwipe(step) { if (DATED.includes(state.view)) goWeek(step); },
     // The reader's position in the page opens the matching strip and turns the week.
     onScroll(y) {
       if (state.view === 'calendari') return;
@@ -270,11 +291,11 @@
     if (DATED.includes(state.view) && isDay(key) && weekOf(key) !== state.week) { state.week = weekOf(key); renderStrips(); return; }
     light.open(key);
   }
-  const weekLabel = () => {
-    const [first] = listDays(), last = listDays()[WEEK_DAYS - 1];
-    return state.week === 0 ? t().weekThis : state.week === 1 ? t().weekNext
-      : month(first) === month(last) ? t().span(dayNum(first), dayNum(last), month(last)) : t().spanMonths(dayNum(first), month(first), dayNum(last), month(last));
+  const spanOf = w => {
+    const first = addDays(TODAY, WEEK_DAYS * w), last = addDays(first, WEEK_DAYS - 1);
+    return month(first) === month(last) ? t().span(dayNum(first), dayNum(last), month(last)) : t().spanMonths(dayNum(first), short(month(first)), dayNum(last), short(month(last)));
   };
+  const weekName = w => w === 0 ? t().weekThis : w === 1 ? t().weekNext : '';
   const short = m => m.slice(0, 3);
   function renderStrips() {
     const v = state.view;
@@ -282,11 +303,12 @@
     if (DATED.includes(v)) {
       const n = d => counts.get(d) || 0;
       light.set(listDays().map((d, i) => ({
-        key: d, small: d === TODAY ? t().todayShort : t().days[wdIndex(d)].replace('.', ''), big: String(dayNum(d)),
+        key: d, small: d === TODAY ? t().today : innerWidth < 720 ? t().days[wdIndex(d)].replace('.', '') : cap(t().daysLong[wdIndex(d)]), big: String(dayNum(d)),
         title: cap(d === TODAY ? t().today : t().daysLong[wdIndex(d)]), note: v === 'perati' ? t().recoCount(n(d)) : t().count(n(d)),
-        label: `${t().daysLong[wdIndex(d)]} ${t().dayHead(dayNum(d), month(d))}, ${t().count(n(d))}`, on: n(d) > 0, at: state.week * WEEK_DAYS + i,
+        label: `${t().daysLong[wdIndex(d)]} ${t().dayHead(dayNum(d), month(d))}, ${t().count(n(d))}`, on: n(d) > 0, n: n(d), none: t().nothing, at: state.week * WEEK_DAYS + i,
       })), openKey, ready && !secs.length);
-      $('#week-label').textContent = weekLabel();
+      $('#week-label').innerHTML = weekName(state.week) ? `<b>${weekName(state.week)}</b> <span>${spanOf(state.week)}</span>` : `<b>${spanOf(state.week)}</b>`;
+      $('#week-today').hidden = state.week === 0;
       const dated = secs.filter(s => isDay(s.dataset.at));
       const before = state.week > 0, after = dated.some(s => weekOf(s.dataset.at) > state.week);
       $('#week-prev').disabled = !before; $('#week-next').disabled = !after;
@@ -296,28 +318,31 @@
     if (v === 'calendari') {
       light.set(calMonths().map((m, i) => {
         const c = calVisible().filter(e => e.date.startsWith(m)).length;
-        return { key: m, small: String(year(m + '-01')), big: cap(short(month(m + '-01'))), title: cap(month(m + '-01')), note: t().count(c), label: `${month(m + '-01')} ${year(m + '-01')}, ${t().count(c)}`, on: c > 0, at: i * 2 };
+        return { key: m, small: String(year(m + '-01')), big: cap(short(month(m + '-01'))), title: cap(month(m + '-01')), note: t().count(c), label: `${month(m + '-01')} ${year(m + '-01')}, ${t().count(c)}`, on: c > 0, n: c / 12, none: t().nothing, at: i * 2 };
       }), calDay ? calDay.slice(0, 7) : null, true);
     } else if (v === 'expos') {
       const b = expoBlocks();
-      light.set(b.length ? b.map(([head, list], i) => ({ key: String(i), small: head, big: String(list.length), title: head, note: t().expoCount(list.length), label: `${head}, ${t().expoCount(list.length)}`, on: true, at: i * 2 + 1 }))
+      light.set(b.length ? b.map(([head, list], i) => ({ key: String(i), small: head, big: String(list.length), title: head, note: t().expoCount(list.length), label: `${head}, ${t().expoCount(list.length)}`, on: true, n: 5, at: i * 2 + 1 }))
         : [{ key: '0', small: '', big: t().navExpo, title: '', note: '', label: t().navExpo, on: true, at: 1 }], openKey ?? '0', true);
     } else {
-      light.set([{ key: 'grups', small: '', big: t().navGroups, title: t().grpHead, note: t().grpCount(GROUPS.length), label: t().navGroups, on: true, at: 4 }], 'grups', true);
+      light.set([{ key: 'grups', small: '', big: t().navGroups, title: t().grpHead, note: t().grpCount(GROUPS.length), label: t().navGroups, on: true, n: 5, at: 4 }], 'grups', true);
     }
   }
   function renderControls() {
     $('#topics').hidden = !FILTERED.includes(state.view);
     $('#bar').hidden = !FILTERED.includes(state.view) && !DATED.includes(state.view);
     $('#topics').querySelectorAll('.chip').forEach(b => b.remove());
-    $('#topics').insertAdjacentHTML('beforeend', GROUP_KEYS.map(k => `<button type="button" class="chip" data-group="${k}" aria-pressed="${state.group === k}">${k === 'todos' ? t().all : t().tags[k]}</button>`).join(''));
+    $('#topics').insertAdjacentHTML('beforeend', GROUP_KEYS.map(k => `<button type="button" class="chip" data-group="${k}" aria-pressed="${state.group === k}">${k === 'todos' ? t().allTopics : t().tags[k]}</button>`).join(''));
     $('#topics').setAttribute('aria-label', t().filters);
-    $('#titular').textContent = `${t()[NAV[state.view]]}. Vivere et Cogitare`;
+    $('#topics').style.setProperty('--goo', state.group === 'todos' ? 'var(--ink)' : `var(--${state.group})`);
+    $('#titular').textContent = t()[NAV[state.view]];
+    $('#intro-text').textContent = t().intro[state.view];
   }
   const NAV = { perati: 'navForYou', lista: 'navList', calendari: 'navCal', ciencia: 'navScience', grups: 'navGroups', expos: 'navExpo', guardados: 'navSaved' };
 
   /* ── Rows ── */
   // A pick of the day that is not on the programme still opens, saves nothing and links out.
+  const MARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16L12 16l-5.5 4z"/></svg>';
   let PICK_OF = new Map();
   const linkPicks = () => { PICK_OF = new Map(); RECO.forEach(p => { const e = recoEvent(p); if (e) PICK_OF.set(e.id, p); }); };
   const same = (a, b) => { const x = norm(a), y = norm(b); return !y || x.includes(y) || (x.length > 5 && y.includes(x)); };
@@ -331,21 +356,29 @@
     const why = forYou && pick ? pick.reasons.map(r => r[lang] || r.ca).join(', ') : '';
     const more = e.more?.length ? t().sessions(e.more.length) + (e.more.some(Boolean) ? ': ' + e.more.filter(Boolean).join(', ') : '') : pick && forYou && pick.sessions > 1 ? t().recoSessions(pick.sessions - 1) : '';
     return `<li class="row${big ? ' big' : ''}" data-row="${esc(e.id)}"><div class="hd">
-      <time datetime="${e.date}T${e.start || '00:00'}">${e.start || '<span aria-label="' + t().tbc + '">–</span>'}</time>
+      <time datetime="${e.date}T${e.start || '00:00'}">${e.start || `<small>${t().tbc}</small>`}${e.start && e.end ? `<small>${t().until(e.end)}</small>` : ''}</time>
       <div class="tx">${big ? `<p class="top-pick">${t().recoTop}</p>` : ''}<button type="button" class="t" aria-expanded="false">${esc(clean(e.title))}</button>
         ${where ? `<p class="v">${esc(where)}</p>` : ''}${org && !same(where, org) ? `<p class="o">${esc(org)}</p>` : ''}
         ${more ? `<p class="o">${esc(more)}</p>` : ''}
         ${big && pick?.summary ? `<p class="sum">${esc(pick.summary)}</p>` : ''}
         ${pick && !forYou ? `<p class="mine">${t().calPick}</p>` : ''}${why ? `<p class="o why">${esc(why)}</p>` : ''}</div>
-      <span class="k ${g}">${esc(t().tags[g])}</span>
-      ${e.pick ? '<span></span>' : `<button type="button" class="s" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(e.title)}">${on ? t().saved : t().save}</button>`}
+      <span class="k"><span class="tag ${g}"><i>${esc(t().tags[g])}</i></span></span>
+      ${e.pick ? '<span></span>' : `<button type="button" class="s" data-save="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? t().unsave : t().save}: ${esc(e.title)}">${MARK}<span>${on ? t().saved : t().save}</span></button>`}
+      <span class="chev" aria-hidden="true"><span>${t().details}</span><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
     </div><div class="x"><div></div></div></li>`;
   }
-  const dayLine = d => (d === TODAY ? t().today + ', ' : '') + (x => d === TODAY ? x.charAt(0).toLowerCase() + x.slice(1) : x)(t().when(t().daysLong[wdIndex(d)], dayNum(d), month(d), '', ''));
+  // "Avui, dijous 31 de desembre": near days are named, the rest carry the full date.
+  const dayLine = d => {
+    const near = d === TODAY ? t().today : d === addDays(TODAY, 1) ? t().tomorrow : '', full = t().when(t().daysLong[wdIndex(d)], dayNum(d), month(d), '', '');
+    return near ? `${near}, ${lang === 'ca' ? full.charAt(0).toLowerCase() + full.slice(1) : full}` : full;
+  };
   function grouped(list, big) {
     const by = new Map();
     list.forEach(e => { if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); });
-    return [...by].map(([d, l]) => `<section class="sec" data-at="${d}"><h2>${dayLine(d)}</h2>${expoMarks(d)}
+    // A heavy rule and the week's name where one week ends and the next begins.
+    let week = list.length ? weekOf(list[0].date) : 0;
+    const turn = d => { const w = weekOf(d); if (state.view === 'calendari' || w === week) return ''; week = w; return `<p class="turn">${weekName(w) || spanOf(w)}</p>`; };
+    return [...by].map(([d, l]) => `${turn(d)}<section class="sec" data-at="${d}"><h2>${dayLine(d)} <small>${t().count(l.length)}</small></h2>${expoMarks(d)}
       <ol>${l.map(e => row(e, big && big(e))).join('')}</ol></section>`).join('');
   }
   const none = (text, extra = '') => `<div class="none"><p>${ready ? text : t().loading}</p>${ready ? extra : ''}</div>`;
@@ -369,7 +402,7 @@
   }
   function renderExpos() {
     if (!EXPOS.length) return none(t().expoEmpty);
-    return expoBlocks().map(([head, list, when], i) => `<section class="sec" data-at="${i}"><h2>${esc(head)}</h2>
+    return expoBlocks().map(([head, list, when], i) => `<section class="sec" data-at="${i}"><h2>${esc(head)} <small>${t().expoCount(list.length)}</small></h2>
       <ol>${list.map(x => `<li class="row wide"><div class="hd"><time datetime="${x.end}">${esc(when(x))}</time>
         <div class="tx"><a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><p class="v">${esc(x.venue)}</p></div></div></li>`).join('')}</ol></section>`).join('')
       + `<p class="note">${t().expoNote}</p>`;
@@ -450,7 +483,7 @@
   function renderList() {
     if (state.view === 'guardados') {
       const list = ALL.filter(e => saved.has(e.id)).filter(byGroup);
-      return list.length ? grouped(list) : none(state.group === 'todos' ? t().emptySaved : t().empty, resetBtn());
+      return list.length ? grouped(list) : none(state.group === 'todos' ? t().emptySaved : t().empty, resetBtn() || `<button type="button" class="link" data-view="lista">${t().recoSeeAll}</button>`);
     }
     const list = ALL.filter(byGroup);
     return list.length ? grouped(list) : none(t().empty, resetBtn());
@@ -493,7 +526,7 @@
       for (let i = from; i <= end.getUTCDate(); i++) {
         const d = m + '-' + String(i).padStart(2, '0'), n = (by.get(d) || []).length, out = d < TODAY || d > lastCal();
         const label = `${t().daysLong[wdIndex(d)]} ${i}, ${t().count(n)}${picks.has(d) ? ', ' + t().calPick : ''}`;
-        cells.push(`<button type="button" class="cal${n ? ' has' : ''}${d === TODAY ? ' now' : ''}${picks.has(d) && !out ? ' pick' : ''}" data-cal="${d}" aria-pressed="${d === calDay}" aria-label="${esc(label)}" ${out ? 'disabled' : ''}><b>${i}</b>${n ? `<i>${n}</i>` : ''}</button>`);
+        cells.push(`<button type="button" class="cal${n ? ' has h' + (n > 7 ? 3 : n > 3 ? 2 : 1) : ''}${d === TODAY ? ' now' : ''}${picks.has(d) && !out ? ' pick' : ''}" data-cal="${d}" aria-pressed="${d === calDay}" aria-label="${esc(label)}" ${out ? 'disabled' : ''}><b>${i}</b>${n ? `<i>${n}</i>` : ''}</button>`);
       }
       return `<section class="month" data-month="${m}"><h2>${esc(cap(month(first)))} ${year(first)}</h2><div class="grid">${head}${cells.join('')}</div></section>`;
     }).join('');
@@ -521,7 +554,7 @@
   }
   function renderGroups() {
     const list = ALL.filter(e => e.date <= lastCal());
-    return `<p class="note first">${t().grpNote}</p><section class="sec"><ol>${GROUPS.map(x => dirRow(x, list)).join('')}</ol></section>`;
+    return `<section class="sec"><ol>${GROUPS.map(x => dirRow(x, list)).join('')}</ol></section>`;
   }
 
   /* ── Detail: opens inside its own row ── */
@@ -617,6 +650,7 @@
     const el = viewEl();
     document.querySelectorAll('main > .view').forEach(s => { s.hidden = s !== el; if (s.hidden) { s.innerHTML = ''; s.painted = null; } });
     document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
+    $('#more').classList.toggle('here', ['ciencia', 'grups', 'expos'].includes(state.view)); $('#more').removeAttribute('aria-pressed');
     paint();
     if (state.view !== 'calendari' && !secs.some(s => s.dataset.at === openKey)) {
       const near = secs.find(s => openKey && s.dataset.at >= openKey) || secs[0];
@@ -641,6 +675,7 @@
   }
 
   /* ── Events ── */
+  function setMore(on) { $('.views').classList.toggle('open', on); $('#more').setAttribute('aria-expanded', on); }
   function toggleSave(id, ev) {
     saved.has(id) ? saved.delete(id) : saved.add(id);
     persist();
@@ -648,7 +683,7 @@
     document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach(b => {
       b.setAttribute('aria-pressed', on);
       b.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^[^:]+/, on ? t().unsave : t().save));
-      b.textContent = on ? t().saved : t().save;
+      b.querySelector('span').textContent = on ? t().saved : t().save;
     });
     updateSavedCount();
     if (on) { const b = ev.target.getBoundingClientRect(); light.wave(ev.clientX || b.left, ev.clientY || b.top); }
@@ -657,18 +692,20 @@
   document.addEventListener('click', ev => {
     const el = ev.target.closest('button,a,.hd');
     if (!ev.target.closest('.menu')) closeMenus();
+    if (!ev.target.closest('#more')) setMore(false);
     if (!el) return;
     if (el.dataset.lang) {
       lang = el.dataset.lang;
       try { localStorage.setItem(LANG_KEY, lang); } catch {}
       render(); return;
     }
+    if (el.id === 'more') { setMore(!$('.views').classList.contains('open')); return; }
+    if (el.hasAttribute('data-today')) { if (secs[0]) setOpen(secs[0].dataset.at); light.goTo(null); return; }
     if (el.dataset.view) {
       state.view = el.dataset.view;
       history.replaceState(null, '', state.view === 'perati' ? location.pathname : '#' + (state.view === 'lista' ? 'programa' : state.view));
       openRow = null; openKey = null;
       light.goTo(null, true); render(); light.nudge();
-      if (el.closest('.views')) el.scrollIntoView({ block: 'nearest', inline: 'center' });
       return;
     }
     if (el.dataset.week) { goWeek(Number(el.dataset.week)); return; }
@@ -702,6 +739,7 @@
   });
   document.addEventListener('keydown', ev => {
     if (ev.key !== 'Escape') return;
+    if ($('.views').classList.contains('open')) { setMore(false); $('#more').focus(); return; }
     const m = document.querySelector('.menu.on');
     if (m) { closeMenus(); m.firstElementChild.focus(); }
     else { const r = document.querySelector('.row.on'); if (r) { toggleRow(r, false); r.querySelector('[aria-expanded]')?.focus(); } }
