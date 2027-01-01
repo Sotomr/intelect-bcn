@@ -31,8 +31,3 @@ not work).
 
 To publish, copy these files into the Sites project's `dist/` (next to
 `data-v7.js`) and publish it from Codex with the Sites connector.
-
-
-`logo.jpg` and the icons are a developed crop of
-["Panots de Barcelona"](https://commons.wikimedia.org/wiki/File:Panots_de_Barcelona.jpg)
-by Francesc.bonnin (CC0).
