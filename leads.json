@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T18:54:38.885480+00:00",
+ "generated_at": "2027-01-01T22:28:47.941743+00:00",
  "sources": {
   "scfis-news": "ok",
   "tech-barcelona": "ok",
-  "ai-safety-bcn-substack": "failed",
-  "racab-news": "ok",
+  "ai-safety-bcn-substack": "ok",
+  "racab-news": "failed",
   "icip-news": "ok"
  },
  "leads": [
