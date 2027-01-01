@@ -1,0 +1,14 @@
+/* The web version: menu on top, days and topics on one line when there is room. */
+#find{margin-right:-8px}
+#find-close{display:none!important}
+.search #find{border-bottom:2px solid var(--ink)}
+.search #find input{width:min(260px,24vw);padding:4px 6px}
+.search #find-close{display:grid!important}
+@media (min-width:1180px){
+  /* Wide screens: days and topics share one line. */
+  #days{padding-right:calc(var(--gutter) + 480px)}
+  .has-days #bar:not([hidden]){position:sticky;top:var(--top);z-index:16;height:0;padding:0}
+  .has-days #topics{position:absolute;right:var(--gutter);top:14px;gap:4px 24px}
+}
+@media (max-width:1100px){.top{gap:16px}.views{gap:14px;font-size:16px}}
+@media (max-width:1360px){.search .tabs>*,.search .subs>*{display:none}.search #find input{width:min(420px,40vw)}}

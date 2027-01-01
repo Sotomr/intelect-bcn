@@ -22,7 +22,7 @@
   const T = {
     ca: {
       skip: 'Salta al programa', views: 'Vistes', filters: 'Filtres',
-      navList: 'Programa', navSaved: 'Desats', navExpo: 'Exposicions',
+      navList: 'Programa', navSaved: 'Desats', navFind: 'Cerca', findHint: 'Tema, lloc, ponent…', findNone: q => `Res amb «${q}».`, close: 'Tanca', webVersion: 'Versió web', navExpo: 'Exposicions',
       navCal: 'Calendari', navScience: 'Ciència', navGroups: 'Grups',
       expoClosing: 'Tanquen aviat', expoOpen: 'Obertes ara', expoSoon: 'Properament',
       expoOpens: 'Inaugura', expoLast: 'Últim dia',
@@ -54,7 +54,7 @@
     },
     en: {
       skip: 'Skip to programme', views: 'Views', filters: 'Filters',
-      navList: 'Programme', navSaved: 'Saved', navExpo: 'Exhibitions',
+      navList: 'Programme', navSaved: 'Saved', navFind: 'Search', findHint: 'Topic, place, speaker…', findNone: q => `Nothing for “${q}”.`, close: 'Close', webVersion: 'Web version', navExpo: 'Exhibitions',
       navCal: 'Calendar', navScience: 'Science', navGroups: 'Groups',
       expoClosing: 'Closing soon', expoOpen: 'On now', expoSoon: 'Opening soon',
       expoOpens: 'Opens', expoLast: 'Last day',
@@ -190,7 +190,7 @@
 
   // Lists run to the last day with data; the strip shows the seven days around the reader.
   const WEEK_DAYS = 7;
-  const state = { view: 'lista', group: 'todos', week: 0 };
+  const state = { view: 'lista', group: 'todos', week: 0, q: '', from: 'lista' };
   let ready = false; // the first load of the public feeds has finished
   let ALL = [];
   let EXPOS = [];
@@ -221,6 +221,7 @@
     document.title = t().title;
     document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t()[el.dataset.t]; });
     document.querySelectorAll('[data-t-label]').forEach(el => el.setAttribute('aria-label', t()[el.dataset.tLabel]));
+    $('#q').placeholder = t().findHint;
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   }
 
@@ -249,7 +250,7 @@
     $('#topics').setAttribute('aria-label', t().filters);
     $('#titular').textContent = t()[NAV[state.view]];
   }
-  const NAV = { perati: 'navForYou', lista: 'navList', calendari: 'navCal', ciencia: 'navScience', grups: 'navGroups', expos: 'navExpo', guardados: 'navSaved' };
+  const NAV = { perati: 'navForYou', lista: 'navList', calendari: 'navCal', ciencia: 'navScience', grups: 'navGroups', expos: 'navExpo', guardados: 'navSaved', cerca: 'navFind' };
   const barBottom = () => Math.max(0, ($('#days').hidden ? $('.top') : $('#days')).getBoundingClientRect().bottom);
   function markDay() {
     if (!DATED.includes(state.view) || !secs.length) return;
@@ -261,12 +262,21 @@
     here = at.dataset.at; state.week = weekOf(here); renderBar();
   }
   let ticking = false;
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; markDay(); }); } }, { passive: true });
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; markDay(); foldBar(); }); } }, { passive: true });
+  /* The mobile bar folds while reading down and comes back on the way up. */
+  let turn = 0;
+  function foldBar() {
+    const y = Math.max(0, scrollY), nav = $('.views'), small = nav.classList.contains('small');
+    if (y < 60) { nav.classList.remove('small'); turn = y; return; }
+    if (small ? y > turn : y < turn) turn = y;          // still going the same way
+    else if (Math.abs(y - turn) > 36) { nav.classList.toggle('small', !small); turn = y; if (!small) setMore(false); }
+  }
   // Jumps are cuts, not long scrolls: the page fades in at the new place.
   function goTo(el) {
     const m = $('main');
     if (el && el !== secs[0]) el.scrollIntoView({ block: 'start', behavior: 'instant' }); else scrollTo({ top: 0, behavior: 'instant' });
     m.classList.remove('cut'); void m.offsetWidth; m.classList.add('cut');
+    turn = scrollY;
     markDay();
   }
 
@@ -301,15 +311,16 @@
     const marks = EXPOS.filter(x => (x.start === d && x.start >= TODAY) || x.end === d).slice(0, 3);
     return marks.length ? `<ul class="marks">${marks.map(x => `<li>${x.end === d ? t().expoLast : t().expoOpens} <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('')}</ul>` : '';
   }
+  const expoSection = (head, l, when, seed) => `<section class="sec ${size(l.length)}">${frame(seed, l.length, l.length, esc(head).replace(' ', '<br>'))}<div class="on"><ol>
+      ${l.map(x => `<li class="row"><div class="hd ext"><time datetime="${when(x)}">${dayNum(when(x))} ${short(month(when(x)))}</time><div class="tx"><a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><p class="v">${esc(x.venue)}</p></div></div></li>`).join('')}</ol></div></section>`;
   function renderExpos() {
     if (!EXPOS.length) return none(t().expoEmpty);
-    const soonEnd = addDays(TODAY, 14), open = EXPOS.filter(x => x.start <= TODAY), day = d => `${dayNum(d)} ${short(month(d))}`;
+    const soonEnd = addDays(TODAY, 14), open = EXPOS.filter(x => x.start <= TODAY);
     return [
       [t().expoClosing, open.filter(x => x.end <= soonEnd), x => x.end, 11],
       [t().expoOpen, open.filter(x => x.end > soonEnd), x => x.end, 23],
       [t().expoSoon, EXPOS.filter(x => x.start > TODAY).sort((a, b) => a.start.localeCompare(b.start)), x => x.start, 38],
-    ].filter(([, l]) => l.length).map(([head, l, when, seed]) => `<section class="sec ${size(l.length)}">${frame(seed, l.length, l.length, esc(head).replace(' ', '<br>'))}<div class="on"><ol>
-      ${l.map(x => `<li class="row"><div class="hd ext"><time datetime="${when(x)}">${day(when(x))}</time><div class="tx"><a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><p class="v">${esc(x.venue)}</p></div></div></li>`).join('')}</ol></div></section>`).join('');
+    ].filter(([, l]) => l.length).map(s => expoSection(...s)).join('');
   }
   const EXPO_FEED = RAW + 'intelect-feed/current-exhibitions.json';
   const EXPO_API = API + 'current-exhibitions.json?ref=intelect-feed';
@@ -432,6 +443,16 @@
     return list.length ? grouped(list) : none(ALL.length ? t().empty : t().offline, resetBtn());
   }
 
+  /* ── Search: every word has to appear in the title, organiser, place, topic or description ── */
+  const findable = new WeakMap();
+  function renderFind() {
+    const words = norm(state.q).split(' ').filter(Boolean);
+    const hit = (x, parts) => { if (!findable.has(x)) findable.set(x, norm(parts().join(' '))); const s = findable.get(x); return words.every(w => s.includes(w)); };
+    const list = ALL.filter(e => hit(e, () => [clean(e.title), e.org, e.where || placeOf(e.place).name, e.topic, e.topic && topicLabel(e.topic), e.desc])).slice(0, 80);
+    const shows = EXPOS.filter(x => hit(x, () => [x.title, x.venue]));
+    return list.length || shows.length ? grouped(list) + (shows.length ? expoSection(t().navExpo, shows, x => x.end, 23) : '') : none(esc(t().findNone(state.q.trim())));
+  }
+
   /* ── Calendar: three months ahead, a day's events below the grid ── */
   const CAL_DAYS = 92;
   const lastCal = () => addDays(TODAY, CAL_DAYS - 1);
@@ -545,7 +566,7 @@
     const n = ALL.filter(e => saved.has(e.id)).length;
     const c = $('#saved-count'); c.textContent = n; c.hidden = !n;
   }
-  const VIEWS = { lista: renderList, guardados: renderList, perati: renderReco, expos: renderExpos, calendari: renderCal, ciencia: renderScience, grups: renderGroups };
+  const VIEWS = { lista: renderList, guardados: renderList, perati: renderReco, expos: renderExpos, calendari: renderCal, ciencia: renderScience, grups: renderGroups, cerca: renderFind };
   // Paint the view's list; an unchanged list keeps its open row and its place.
   function paint() {
     const el = viewEl(), html = VIEWS[state.view]();
@@ -564,8 +585,10 @@
     rank();
     const el = viewEl();
     document.querySelectorAll('main > .view').forEach(s => { s.hidden = s !== el; if (s.hidden) { s.innerHTML = ''; s.painted = null; } });
-    document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
-    $('#more').classList.toggle('here', ['ciencia', 'grups', 'expos'].includes(state.view)); $('#more').removeAttribute('aria-pressed');
+    const at = state.view === 'cerca' ? state.from : state.view, inMore = !['lista', 'perati', 'guardados'].includes(at);
+    document.querySelectorAll('.views [data-view]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.view === at); b.classList.toggle('at', b.dataset.view === at); });
+    $('#more').classList.toggle('at', inMore);
+    $('.tabs').style.setProperty('--at', inMore ? 3 : ['lista', 'perati', 'guardados'].indexOf(at));
     paint();
     if (!secs.some(s => s.dataset.at === here)) { const s = secs.find(x => here && x.dataset.at >= here) || secs[0]; here = s ? s.dataset.at : null; }
     state.week = here ? Math.max(0, weekOf(here)) : 0;
@@ -600,10 +623,45 @@
     if (!on && state.view === 'guardados') render();
   }
   function setMore(on) { $('.views').classList.toggle('open', on); $('#more').setAttribute('aria-expanded', on); }
+  /* Search: the results replace the page while there is something typed. */
+  function setFind(on) {
+    const nav = $('.views'), q = $('#q');
+    nav.classList.toggle('search', on);
+    q.tabIndex = on ? 0 : -1;
+    if (on) { setMore(false); q.focus({ preventScroll: true }); return; }
+    q.value = ''; q.blur(); nav.classList.remove('small'); find();
+  }
+  function find() {
+    state.q = $('#q').value;
+    const on = norm(state.q).length > 1, was = state.view === 'cerca';
+    if (!on && !was) return;
+    if (on && !was) state.from = state.view;
+    state.view = on ? 'cerca' : state.from;
+    openRow = null; render();
+    if (on !== was) goTo(null); else scrollTo({ top: 0, behavior: 'instant' });
+  }
+  $('#q').addEventListener('input', find);
+  $('#find').addEventListener('submit', ev => { ev.preventDefault(); $('#q').blur(); });
+  // Keep the bar above the on-screen keyboard.
+  if (window.visualViewport) for (const type of ['resize', 'scroll']) visualViewport.addEventListener(type, () => {
+    const kb = document.activeElement === $('#q') ? Math.max(0, innerHeight - visualViewport.height - visualViewport.offsetTop) : 0;
+    $('.views').style.setProperty('--kb', kb > 80 ? kb + 'px' : '0px');
+  });
+  $('#q').addEventListener('blur', () => $('.views').style.setProperty('--kb', '0px'));
+  const floating = () => getComputedStyle($('.views')).position === 'fixed';
+
   document.addEventListener('click', ev => {
-    const el = ev.target.closest('button,a,.hd');
+    const el = ev.target.closest('button,a,.hd'), nav = $('.views');
     if (!ev.target.closest('#more')) setMore(false);
     if (!el) return;
+    if (el.classList.contains('skip')) { ev.preventDefault(); $('#titular').tabIndex = -1; $('#titular').focus(); return; }
+    if (el.id === 'find-open') { setFind(!nav.classList.contains('search')); return; }
+    if (el.id === 'find-close') { setFind(false); return; }
+    // A folded bar opens first; leaving the search goes back to where the reader was.
+    if (floating() && el.closest('.tabs') && !el.closest('.subs')) {
+      if (nav.classList.contains('search')) { setFind(false); return; }
+      if (nav.classList.contains('small')) { nav.classList.remove('small'); turn = scrollY; return; }
+    }
     if (el.dataset.lang) {
       lang = el.dataset.lang;
       try { localStorage.setItem(LANG_KEY, lang); } catch {}
@@ -611,10 +669,11 @@
     }
     if (el.id === 'more') { setMore(!$('.views').classList.contains('open')); return; }
     if (el.dataset.view) {
+      if (nav.classList.contains('search')) setFind(false);
       const again = el.dataset.view === state.view;
       state.view = el.dataset.view;
       const hash = { lista: '', perati: '#recomanat' }[state.view] ?? '#' + state.view;
-      history.replaceState(null, '', hash || location.pathname);
+      history.replaceState(null, '', location.pathname + hash);
       if (!again) { openRow = null; here = null; }
       render(); goTo(null); return;
     }
@@ -646,6 +705,7 @@
     if (r && !el.closest('.x') && !String(getSelection())) toggleRow(r);
   });
   document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape' && $('.views').classList.contains('search')) { setFind(false); $('#find-open').focus(); return; }
     if (ev.key === 'Escape' && $('.views').classList.contains('open')) { setMore(false); $('#more').focus(); }
   });
   addEventListener('intelect-feed', () => { load(); render(); });
@@ -856,7 +916,7 @@
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
   const hash = location.hash.slice(1);
   if (hash === 'recomanat' || hash === 'perati') state.view = 'perati';
-  else if (Object.hasOwn(VIEWS, hash)) state.view = hash;
+  else if (Object.hasOwn(VIEWS, hash) && hash !== 'cerca') state.view = hash;
   function showEditions() {
     D.events = baseEvents.slice();
     places = { ...basePlaces };

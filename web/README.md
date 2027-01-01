@@ -6,6 +6,11 @@ day with data (the strip jumps to one of the next 7 days), a three-month calenda
 events plus the centres worth following), Grups (groups from the local scene with
 their next date), Exposicions and Desats.
 
+Two versions share the code and the data: `index.html` (the mobile app, with the floating bar) and
+`web/index.html` (the web version, menu on top; on a narrow screen it uses the mobile styles too).
+`programa-v25.css` is common, `mobil.css` and `web.css` hold what differs. Their `<body>` must stay
+the same (`tests/test_two_versions.py`).
+
 `cortina.js` draws one still per day (WebGL, with a plain fallback). `taste.js` is the on-device
 recommender: it re-ranks the daily server picks by what the reader saves, and keeps what it learns in
 the browser (`intelect-taste-v1`). Both must be published together with `programa-v25.js`.

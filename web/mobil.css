@@ -1,0 +1,86 @@
+/* The mobile app: one column and a floating glass bar. */
+:root{--top:0px;--gutter:16px}
+.top{position:static;height:auto;justify-content:space-between;padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:8px}
+.foot{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+body.has-days{--days:66px}
+/* On a computer the app keeps its phone width. */
+.app body{max-width:560px;margin:0 auto}
+@media (min-width:921px){.app .other{display:block;margin-bottom:10px;font-size:16px}}
+
+/* The bar: a glass pill with the tabs and a round search button. It folds into one
+   button while reading down, and the search button opens into a field. */
+.views{--s:60px;--ease:.32s cubic-bezier(.3,1,.4,1);position:fixed;z-index:30;left:max(12px,50% - 250px);right:max(12px,50% - 250px);bottom:calc(max(12px,env(safe-area-inset-bottom) - 6px) + var(--kb,0px));display:flex;justify-content:space-between;gap:0;margin:0;pointer-events:none}
+.views>*{pointer-events:auto}
+.tabs,#find{position:relative;display:flex;height:var(--s);transition:width var(--ease)}
+.tabs{width:calc(100% - var(--s) - 8px);padding:4px}
+#find{width:var(--s)}
+.tabs::before,#find::before,.subs::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:30px;background:rgba(238,243,244,.66);-webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),0 0 0 .5px rgba(27,33,30,.14),0 6px 18px rgba(27,33,30,.16)}
+/* No filter on these: it would stop the glass from blurring the page behind. */
+.tabs,#find,.subs{isolation:isolate}
+.tabs::after{content:"";position:absolute;z-index:-1;left:4px;top:4px;bottom:4px;width:calc((100% - 8px)/4);border-radius:26px;background:rgba(27,33,30,.11);transform:translateX(calc(var(--at,0)*100%));transition:transform var(--ease),width var(--ease)}
+.tabs>button,.tabs>.more{display:flex;flex:1 1 0;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;height:100%;padding:0;border:0;overflow:hidden;color:var(--ink);font-size:12px;font-weight:600;line-height:1.1;transition:flex-grow var(--ease),opacity .16s}
+.views .tabs svg{display:block;flex:none;width:23px;height:23px}
+.tabs>button>span{max-height:15px;transition:max-height .2s,opacity .16s}
+.tabs>.at{color:var(--acc)}
+.count{margin-left:3px}
+@media (max-width:350px){.tabs>button,.tabs>.more{font-size:10.5px;letter-spacing:-.01em}}
+/* folded */
+.small .tabs,.search .tabs{width:var(--s)}
+.small .tabs>button:not(.at),.search .tabs>button:not(.at){flex-grow:0;opacity:0;visibility:hidden}
+.small .tabs>button>span,.search .tabs>button>span{max-height:0;opacity:0;margin-top:-3px}
+.small .tabs::after,.search .tabs::after{width:calc(100% - 8px);transform:none}
+/* search */
+#find{align-items:center}
+#find button{flex:none;width:var(--s);height:var(--s)}
+#find svg{width:24px;height:24px}
+#find input{flex:1;width:auto;font-size:18px}
+#find-close{display:none}
+.search #find{width:calc(100% - var(--s) - 8px)}
+.search #find-close{display:grid}
+.search #find-open{width:50px;pointer-events:none}
+/* the rest of the pages */
+.subs{display:block;position:absolute;right:0;bottom:calc(100% + 8px);width:212px;padding:8px;visibility:hidden;opacity:0;transform:translateY(10px) scale(.94);transform-origin:85% 100%;transition:transform .22s cubic-bezier(.3,1,.4,1),opacity .15s,visibility .15s}
+.subs::before{background:rgba(238,243,244,.82)}
+.open .subs{visibility:visible;opacity:1;transform:none}
+.subs button{display:flex;align-items:center;gap:14px;width:100%;height:50px;padding:0 14px;border:0;border-radius:22px;color:var(--ink);font-size:18px;font-weight:600}
+.subs button[aria-pressed=true]{color:var(--acc);background:rgba(27,33,30,.08)}
+
+/* One column */
+#bar{padding:2px var(--gutter) 4px}
+#topics{flex-wrap:nowrap;justify-content:space-between;gap:0}
+.chip{gap:7px;height:38px;font-size:16px}
+.chip::before{width:7px;height:16px}
+.chip[aria-pressed=true]{padding-left:14px}
+.chip[aria-pressed=true]::before{inset:3px -8px 3px 4px}
+#days{grid-template-columns:30px repeat(7,1fr) 30px;padding:4px 6px 6px}
+.day i{font-size:12.5px}.day b{font-size:22px}
+.day::before{inset:0 calc(50% - 21px)}
+.arrow svg{width:23px;height:23px}
+.sec{display:block;padding-top:0}
+.sec+.sec{margin-top:14px}
+.frame{--h:132px;position:relative;top:0;margin:0 calc(var(--gutter)*-1) 18px}
+.h2 .frame{--h:150px}.h3 .frame,.h4 .frame{--h:176px}
+.frame h2{left:var(--gutter)}
+.frame b{font-size:calc(var(--h)*.54)}
+.frame span{font-size:17px}
+.hd{grid-template-columns:47px 7px minmax(0,1fr) 38px;gap:11px;padding:13px 0}
+.hd time{font-size:17px}
+.mk{width:7px;height:20px}
+.t{font-size:19px}
+.plus{grid-column:4;grid-row:1;align-self:end;width:44px;height:26px;margin:36px -8px -4px 0}
+.plus svg{width:19px;height:19px}
+.hd:not(.ext)>.tx{grid-column:3;grid-row:1}
+.s,.no{grid-column:4;grid-row:1;width:44px;height:44px;margin:-11px -8px 0 0}
+.ext{grid-template-columns:52px minmax(0,1fr)}
+.x,.dir .x{padding-left:0}
+.pick .hd{grid-template-columns:7px minmax(0,1fr) 38px}
+.pick .s,.pick .no{grid-column:3;grid-row:1}
+.pick .hd>.tx{grid-column:2;grid-row:1}.pick .mk{grid-column:1;grid-row:1}
+.pick .no{margin-top:38px}
+.pick .mk{height:26px}
+.pick .x{padding-left:18px}
+.mine{padding:14px 0 20px}
+.taste{gap:2px 22px}
+.months{gap:26px}
+.taste{font-size:32px}
+.pick .t{font-size:23px}

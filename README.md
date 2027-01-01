@@ -6,7 +6,7 @@ Web-App que recull esdeveniments amb densitat intel·lectual a la millor ciutat 
 
 ## Instal·la l'app al mòbil
 
-L'app és pública a **https://sotomr.github.io/vivere-et-cogitare-bcn/** (no cal cap compte). El codi és a https://github.com/Sotomr/vivere-et-cogitare-bcn.
+L'app és pública a **https://sotomr.github.io/vivere-et-cogitare-bcn/** (no cal cap compte). Aquest enllaç és la **versió mòbil**; per a l'ordinador hi ha la **versió web**: **https://sotomr.github.io/vivere-et-cogitare-bcn/web/**. El codi és a https://github.com/Sotomr/vivere-et-cogitare-bcn.
 
 **iPhone (Safari)**
 1. Obre l'enllaç amb Safari.

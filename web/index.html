@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ca">
+<html lang="ca" class="app">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="programa-v25.css">
+<link rel="stylesheet" href="mobil.css">
 </head>
 <body>
 <a href="#titular" class="skip" data-t="skip"></a>
@@ -22,16 +23,23 @@
 <header class="top">
   <a href="./" class="mark" aria-label="Vivere et Cogitare"><svg class="logo" viewBox="-46 -46 92 92" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M23.48 1.00A22.5 22.5 0 1 1 1.00 23.48A23.5 23.5 0 0 1 -1.00 23.48A22.5 22.5 0 1 1 -23.48 1.00A23.5 23.5 0 0 1 -23.48 -1.00A22.5 22.5 0 1 1 -1.00 -23.48A23.5 23.5 0 0 1 1.00 -23.48A22.5 22.5 0 1 1 23.48 -1.00A23.5 23.5 0 0 1 23.48 1.00ZM21.87 8.59A15 15 0 1 1 8.59 21.87A23.5 23.5 0 0 0 21.87 8.59ZM-8.59 21.87A15 15 0 1 1 -21.87 8.59A23.5 23.5 0 0 0 -8.59 21.87ZM-21.87 -8.59A15 15 0 1 1 -8.59 -21.87A23.5 23.5 0 0 0 -21.87 -8.59ZM8.59 -21.87A15 15 0 1 1 21.87 -8.59A23.5 23.5 0 0 0 8.59 -21.87ZM-15.3 0A15.3 15.3 0 1 0 15.3 0A15.3 15.3 0 1 0 -15.3 0Z"/></svg><span>Vivere et Cogitare</span></a>
   <nav class="views" data-t-label="views">
-    <button type="button" data-view="lista" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10.5 6H20M10.5 12H20M10.5 18H20"/></svg><span data-t="navList"></span></button>
-    <button type="button" data-view="perati" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4.5 15.5 4.5 9.8A4 4 0 0 1 12 7.6a4 4 0 0 1 7.5 2.2C19.5 15.5 12 20 12 20z"/></svg><span data-t="navForYou"></span></button>
-    <button type="button" data-view="calendari" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8.5 3.500V8M15.5 3.500V8"/></svg><span data-t="navCal"></span></button>
-    <div class="subs" id="subs">
-      <button type="button" data-view="ciencia" aria-pressed="false" data-t="navScience"></button>
-      <button type="button" data-view="grups" aria-pressed="false" data-t="navGroups"></button>
-      <button type="button" data-view="expos" aria-pressed="false" data-t="navExpo"></button>
+    <div class="tabs">
+      <button type="button" data-view="lista" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10.5 6H20M10.5 12H20M10.5 18H20"/></svg><span data-t="navList"></span></button>
+      <button type="button" data-view="perati" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4.5 15.5 4.5 9.8A4 4 0 0 1 12 7.6a4 4 0 0 1 7.5 2.2C19.5 15.5 12 20 12 20z"/></svg><span data-t="navForYou"></span></button>
+      <div class="subs" id="subs">
+        <button type="button" data-view="calendari" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8.5 3.500V8M15.5 3.500V8"/></svg><span data-t="navCal"></span></button>
+        <button type="button" data-view="ciencia" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 4h5M10.500 4v5.500L5 19.500h14L13.500 9.500V4M7.500 15h9"/></svg><span data-t="navScience"></span></button>
+        <button type="button" data-view="grups" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 19.500c0-3.500 2.800-5.500 6.500-5.500s6.500 2 6.500 5.500M15.500 4.800a3.500 3.500 0 0 1 0 6.400M18 14.600c2.200.8 3.500 2.500 3.500 4.900"/></svg><span data-t="navGroups"></span></button>
+        <button type="button" data-view="expos" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM7.500 8.500h9v7h-9z"/></svg><span data-t="navExpo"></span></button>
+      </div>
+      <button type="button" data-view="guardados" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16L12 16l-5.5 4z"/></svg><span><span data-t="navSaved"></span><span class="count" id="saved-count" hidden></span></span></button>
+      <button type="button" class="more" id="more" aria-expanded="false" aria-controls="subs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9.500l4-4 4 4M8 14.500l4 4 4-4"/></svg><span data-t="navMore"></span></button>
     </div>
-    <button type="button" data-view="guardados" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16L12 16l-5.5 4z"/></svg><span><span data-t="navSaved"></span><span class="count" id="saved-count" hidden></span></span></button>
-    <button type="button" class="more" id="more" aria-expanded="false" aria-controls="subs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-t="navMore"></span></button>
+    <form id="find" role="search">
+      <button type="button" id="find-open" data-t-label="navFind"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13zM15.300 15.300L20 20"/></svg></button>
+      <input type="search" id="q" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" tabindex="-1" data-t-label="navFind">
+      <button type="button" id="find-close" data-t-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></svg></button>
+    </form>
   </nav>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="ca" aria-pressed="true" title="Català">CA</button>
@@ -52,8 +60,9 @@
   <div id="calendari" class="view" hidden></div>
   <div id="ciencia" class="view" hidden></div>
   <div id="grups" class="view" hidden></div>
+  <div id="cerca" class="view" hidden></div>
 </main>
-<footer class="foot"><p id="feed-note" hidden></p></footer>
+<footer class="foot"><a class="other" href="web/" data-t="webVersion"></a><p id="feed-note" hidden></p></footer>
 
 <script src="places.js"></script>
 <script src="data-v7.js"></script>
