@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T22:14:06.592937+00:00",
+ "generated_at": "2027-01-01T01:54:23.290781+00:00",
  "timezone": "Europe/Madrid",
  "window": {
-  "start": "2026-12-31",
-  "end": "2027-02-14"
+  "start": "2027-01-01",
+  "end": "2027-02-15"
  },
  "picks": [
   {
@@ -315,7 +315,7 @@
      "en": "Research centre"
     }
    ],
-   "sessions": 6,
+   "sessions": 7,
    "highlight": false,
    "id": "4cb2c4058406eb5f2cda"
   },

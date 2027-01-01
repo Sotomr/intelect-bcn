@@ -1,54 +1,9 @@
 {
  "schema_version": 1,
- "checked_at": "2026-12-31T22:14:04.319112+00:00",
+ "checked_at": "2027-01-01T01:54:21.203222+00:00",
  "timezone": "Europe/Madrid",
  "status": "current",
  "exhibitions": [
-  {
-   "id": "57d6ff46e3d1965c360c",
-   "title": "Intramurs. El bressol de l’arquitectura moderna a Catalunya (1872-1962)",
-   "venue": "Edifici Històric de la Universitat de Barcelona",
-   "start": "2026-04-16",
-   "end": "2026-12-31",
-   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260304037",
-   "source_id": "gencat-agenda-bcn"
-  },
-  {
-   "id": "69ce2ec403b4c7f79159",
-   "title": "Latent structures",
-   "venue": "Casa Batlló",
-   "start": "2026-01-22",
-   "end": "2026-12-31",
-   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251024004",
-   "source_id": "gencat-agenda-bcn"
-  },
-  {
-   "id": "9d3e971a4b8f3a7ac897",
-   "title": "Milicià ferit: el rescat d'una obra insalvable",
-   "venue": "Museu Nacional d'Art de Catalunya",
-   "start": "2026-05-07",
-   "end": "2026-12-31",
-   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026072800020",
-   "source_id": "gencat-agenda-bcn"
-  },
-  {
-   "id": "f4a396815d42863c2c7d",
-   "title": "Ressonàncies. La ciutat que ressona",
-   "venue": "Museu del Disseny de Barcelona",
-   "start": "2026-12-02",
-   "end": "2026-12-31",
-   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120400019",
-   "source_id": "gencat-agenda-bcn"
-  },
-  {
-   "id": "740f48e6089b1b0d1dd1",
-   "title": "Sim, el dibuix i la guerra",
-   "venue": "Museu Nacional d'Art de Catalunya (MNAC)",
-   "start": "2026-05-08",
-   "end": "2026-12-31",
-   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20251007024",
-   "source_id": "gencat-agenda-bcn"
-  },
   {
    "id": "9417dbf16d36033c5701",
    "title": "Ciutats en trànsit. Repensar per regenerar",
