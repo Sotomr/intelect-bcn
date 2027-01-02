@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T01:57:49.090847+00:00",
+ "generated_at": "2027-01-02T13:53:05.578780+00:00",
  "sources": {
   "scfis-news": "ok",
   "tech-barcelona": "ok",
@@ -118,16 +118,6 @@
    "url": "https://www.techbarcelona.com/event/finnovation-night-party-ice-barcelona-2027/",
    "published": "2026-12-15T08:39:21+00:00",
    "text": "La entrada Finnovation Night Party @ ICE Barcelona 2027 se publicó primero en Tech Barcelona ."
-  },
-  {
-   "id": "4842e83b68b5b06129dc",
-   "kind": "rss",
-   "source_id": "icip-news",
-   "organizer": "ICIP (Institut Català Internacional per la Pau)",
-   "title": "«Quan la força s’imposa al dret»: BCN4Peace commemora el Dia dels Drets Humans amb veus d’Ucraïna i Palestina",
-   "url": "https://www.icip.cat/ca/bcn4peace-commemora-el-dia-dels-drets-humans-amb-veus-ducraina-i-palestina/",
-   "published": "2026-12-12T12:29:59+00:00",
-   "text": "El Saló de Cent de l’Ajuntament de Barcelona va acollir el 10 de desembre, Dia Internacional dels Drets Humans, la conversa «Quan la força s’imposa al dret. Pensar la pau en temps de guerra» , organitzada per BCN4Peace i l’Ajuntament de Barcelona. L’acte va reunir Oleksandra Romantsova , directora executiva del Center for Civil Liberties (Ucraïna), organització guardonada amb el Premi Nobel de la Pau 2022; Basel Sourani , del Palestinian Centre for Human Rights (Gaza), i Carme Colomina , investigadora sènior del CIDOB. La conversa la va moderar el sociòleg Miquel Missé . La benvinguda va anar a càrrec de la segona tinenta d’alcaldia, Maria Eugènia Gay, i del director de l’ICIP, Kristian Herbolzheimer. La cantautora Mar Pujol va obrir i tancar l’acte amb música. Sourani va intervenir en substitució de Shawan Jabarin, director de l’organització palestina Al-Haq, a qui Israel no permet viatjar. Totes dues organitzacions figuren entre les que els Estats Units van sancionar el setembre de 2025 per haver col·laborat amb la Cort Penal Internacional. Tot i les seves imperfeccions, Sourani va defensar la necessitat de protegir el sistema internacional de drets humans i va alertar que a Pale"
   }
  ]
 }
