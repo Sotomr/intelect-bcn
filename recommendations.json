@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T22:28:47.854833+00:00",
+ "generated_at": "2027-01-02T01:57:48.978149+00:00",
  "timezone": "Europe/Madrid",
  "window": {
-  "start": "2027-01-01",
-  "end": "2027-02-15"
+  "start": "2027-01-02",
+  "end": "2027-02-16"
  },
  "picks": [
   {
